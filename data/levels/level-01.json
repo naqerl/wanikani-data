@@ -1,0 +1,5992 @@
+[
+  {
+    "id": 1,
+    "type": "radical",
+    "level": 1,
+    "characters": "一",
+    "meanings": [
+      {
+        "meaning": "Ground",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "This radical consists of a single, horizontal stroke. What's the biggest, single, horizontal stroke? That's the <radical>ground</radical>. Look at the ground, look at this radical, now look at the ground again. Kind of the same, right?",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      440,
+      449,
+      450,
+      451,
+      468,
+      488,
+      531,
+      533,
+      568,
+      590,
+      609,
+      633,
+      635,
+      709,
+      710,
+      724,
+      783,
+      808,
+      885,
+      913,
+      932,
+      965,
+      971,
+      1000,
+      1020,
+      1085,
+      1119,
+      1126,
+      1137,
+      1178,
+      1198,
+      1241,
+      1249,
+      1310,
+      1326,
+      1340,
+      1367,
+      1372,
+      1376,
+      1379,
+      1428,
+      1431,
+      1463,
+      1491,
+      1521,
+      1559,
+      1591,
+      1655,
+      1769,
+      1851,
+      1855,
+      1869,
+      1888,
+      2085,
+      2104,
+      2128,
+      2138,
+      2148,
+      2171,
+      2172,
+      2182,
+      2212,
+      2277,
+      2334,
+      2375,
+      2419,
+      2437
+    ],
+    "character_images": [
+      "assets/character-images/1.svg"
+    ],
+    "slug": "ground",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/1.svg",
+      "alt": "The surface of the ground, corresponding to the horizontal line of the radical."
+    }
+  },
+  {
+    "id": 2,
+    "type": "radical",
+    "level": 1,
+    "characters": "ハ",
+    "meanings": [
+      {
+        "meaning": "Fins",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "These look like <radical>fins</radical>. What's a pair of disembodied fins doing here?! Some fish must have left them here by accident. Bet they're really missing these fins right about now.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      446,
+      471,
+      499,
+      501,
+      594,
+      671,
+      710,
+      756,
+      778,
+      889,
+      971,
+      975,
+      1000,
+      1126,
+      1196,
+      1289,
+      1367,
+      1376,
+      1491,
+      1567,
+      1769,
+      8858,
+      9012
+    ],
+    "character_images": [
+      "assets/character-images/2.svg"
+    ],
+    "slug": "fins",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/2.svg",
+      "alt": "Pair of fins shown side by side, matching the two diagonal strokes of the radical."
+    }
+  },
+  {
+    "id": 3,
+    "type": "radical",
+    "level": 1,
+    "characters": "丶",
+    "meanings": [
+      {
+        "meaning": "Drop",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "This little radical is a <radical>drop</radical>, maybe of water or some other liquid. Notice how it's only one drop? Sometimes radicals and kanji will have more than one drop in them, but don't let that throw you off.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      467,
+      489,
+      537,
+      585,
+      611,
+      613,
+      621,
+      653,
+      802,
+      805,
+      856,
+      913,
+      922,
+      1198,
+      1243,
+      1258,
+      1346,
+      1355,
+      1407,
+      1472,
+      1473,
+      1520,
+      1549,
+      1689,
+      1710,
+      1759,
+      1767,
+      2093,
+      2128,
+      2219,
+      2231,
+      2290,
+      2301,
+      2302,
+      2310,
+      2323,
+      2389,
+      2421,
+      2455,
+      8995,
+      9393
+    ],
+    "character_images": [
+      "assets/character-images/3.svg"
+    ],
+    "slug": "drop",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/3.svg",
+      "alt": "A drop of liquid, tapered at the top, tilted on its left side to match the short diagonal line of the radical."
+    }
+  },
+  {
+    "id": 4,
+    "type": "radical",
+    "level": 1,
+    "characters": "七",
+    "meanings": [
+      {
+        "meaning": "Seven",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "What does this radical look like? Hmm, nothing much. What about if you turn it upside down? Now does it look like a 7 with a line through it? Close enough to help you to remember that this radical is <radical>seven</radical>, right? Just remember, when you see this radical, flip it over and see what number it looks like. If you can do that, you can remember the meaning!",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      443,
+      502,
+      1207,
+      1701,
+      1884,
+      2367
+    ],
+    "character_images": [
+      "assets/character-images/4.svg"
+    ],
+    "slug": "seven",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/4.svg",
+      "alt": "Animation showing the radical being flipped upside down, revealing a shape that looks like the Arabic numeral 7 with a line through it."
+    }
+  },
+  {
+    "id": 5,
+    "type": "radical",
+    "level": 1,
+    "characters": "丿",
+    "meanings": [
+      {
+        "meaning": "Slide",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "Close your eyes and imagine you're a kid again. Now open them and... look! It's a <radical>slide</radical>! Imagine little you sliding down this slide over and over, having a great time. Imagination + emotion makes for good memorization!",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      468,
+      496,
+      503,
+      506,
+      539,
+      543,
+      588,
+      628,
+      654,
+      655,
+      682,
+      689,
+      846,
+      853,
+      1031,
+      1207,
+      1247,
+      1331,
+      1701,
+      1708,
+      1763,
+      1887,
+      1984,
+      2077,
+      2178,
+      2423,
+      2449,
+      8992
+    ],
+    "character_images": [
+      "assets/character-images/5.svg"
+    ],
+    "slug": "slide",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/5.svg",
+      "alt": "Very steep slide that curves down to the left, outlining the radical. A child is sliding down it."
+    }
+  },
+  {
+    "id": 6,
+    "type": "radical",
+    "level": 1,
+    "characters": "亅",
+    "meanings": [
+      {
+        "meaning": "Barb",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "This radical is shaped like a <radical>barb</radical>. Kind of like the barb you'd see on a barbed fishing hook. Imagine that thing getting stuck in your arm or something. Not exactly pleasant. Say out loud, \"Oh dang, I got a barb stuck in me!\" Alright, relax, it's only a little barb.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      465,
+      468,
+      689,
+      775,
+      2430
+    ],
+    "character_images": [
+      "assets/character-images/6.svg"
+    ],
+    "slug": "barb",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/6.svg",
+      "alt": "A barb, shown as a vertical line curling up to the left at the bottom, to match the radical overlay."
+    }
+  },
+  {
+    "id": 7,
+    "type": "radical",
+    "level": 1,
+    "characters": "二",
+    "meanings": [
+      {
+        "meaning": "Two",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "One line plus another line equals <radical>two</radical> lines. This radical represents the number two. Pretty simple, right? Can you guess what three looks like? I bet you can...",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      441,
+      449,
+      1506,
+      1572,
+      1797,
+      1932,
+      1970,
+      2091,
+      2284,
+      2294
+    ],
+    "character_images": [
+      "assets/character-images/7.svg"
+    ],
+    "slug": "two",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/7.svg",
+      "alt": "Two horizontal lines, a short one above a longer one, matching the radical shape. The lines are numbered to emphasize there are two of them."
+    }
+  },
+  {
+    "id": 8,
+    "type": "radical",
+    "level": 1,
+    "characters": "亠",
+    "meanings": [
+      {
+        "meaning": "Lid",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "This looks like something you'd put on a kettle or a pot, right? It even has a little handle to make sure you don't burn yourself. This is some kind of <radical>lid</radical>.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      471,
+      472,
+      522,
+      565,
+      658,
+      666,
+      897,
+      969,
+      1091,
+      1397,
+      1449,
+      1542,
+      1654,
+      1770,
+      1987,
+      2062,
+      2078,
+      2151,
+      2160,
+      2325,
+      2439,
+      9012
+    ],
+    "character_images": [
+      "assets/character-images/8.svg"
+    ],
+    "slug": "lid",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/8.svg",
+      "alt": "Lid of a pot or kettle, shown from the side as a thin horizontal line, with a short vertical line as its handle in the middle to match the radical."
+    }
+  },
+  {
+    "id": 9,
+    "type": "radical",
+    "level": 1,
+    "characters": "人",
+    "meanings": [
+      {
+        "meaning": "Person",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "This is a <radical>person</radical>. They're standing with their arms down at their sides and their legs spread out, which kind of makes them look like a torso with a pair of legs. Think of 人 as highlighting the bipedal nature of people. Walking on two legs? Probably a person.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      444,
+      500,
+      653,
+      687,
+      897,
+      1041,
+      1090,
+      1375,
+      1420,
+      1453,
+      1472,
+      2284,
+      2459,
+      9362
+    ],
+    "character_images": [
+      "assets/character-images/9.svg"
+    ],
+    "slug": "person",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/9.svg",
+      "alt": "A person facing you, standing with their arms at their sides and their legs spread out wide, with a radical overlay outlining their silhouette."
+    }
+  },
+  {
+    "id": 10,
+    "type": "radical",
+    "level": 1,
+    "characters": "ト",
+    "meanings": [
+      {
+        "meaning": "Toe",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "This radical kind of looks like a <radical>toe</radical>. See the one weird toe coming off the side of it? This also looks like the katakana character ト (to), which sounds like the word \"toe.\" So whenever you see ト, just think toe.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      450,
+      451,
+      521,
+      1278,
+      1478,
+      1928,
+      2144,
+      2264,
+      2268,
+      2270
+    ],
+    "character_images": [
+      "assets/character-images/10.svg"
+    ],
+    "slug": "toe",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/10.svg",
+      "alt": "A foot, toes pointed downward along the radical's vertical line, with a massive big toe growing as a diagonal line out of its right side."
+    }
+  },
+  {
+    "id": 11,
+    "type": "radical",
+    "level": 1,
+    "characters": "九",
+    "meanings": [
+      {
+        "meaning": "Nine",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "If you look at this radical in just the right way, you'll notice that it kind of looks like the letters \"n\" and \"i\" (the \"i\" comes from the little flippy-up stroke on the right side). What do the letters \"n\" and \"i\" start spelling? Why, the word <radical>nine</radical>.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      442,
+      467,
+      688,
+      1100,
+      1494,
+      1512,
+      1557,
+      1603,
+      1731,
+      1942,
+      1977,
+      2103
+    ],
+    "character_images": [
+      "assets/character-images/11.svg"
+    ],
+    "slug": "nine",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/11.svg",
+      "alt": "Uppercase N and lowercase I, written in cursive. The radical overlay is more angular, but roughly aligns with the N and bottom half of the I."
+    }
+  },
+  {
+    "id": 12,
+    "type": "radical",
+    "level": 1,
+    "characters": "入",
+    "meanings": [
+      {
+        "meaning": "Enter",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "Watch out! This isn't the person radical, it's something else. What's the difference? The right side is longer than the left. This radical also has that extra part sticking out at the top. See it? It kind of looks like a person lowering their head to go inside a tent or something. That's why this radical is <radical>enter</radical>.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      445,
+      496,
+      1504
+    ],
+    "character_images": [
+      "assets/character-images/12.svg"
+    ],
+    "slug": "enter",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/12.svg",
+      "alt": "Person walking to the left, legs spread mid stride, their head bowed in order to enter a tent. The radical overlays the person."
+    }
+  },
+  {
+    "id": 13,
+    "type": "radical",
+    "level": 1,
+    "characters": "力",
+    "meanings": [
+      {
+        "meaning": "Power",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "Imagine a guy flexing his arm downward to show off his steroid-pumped arm. It's huge. It's so full of <radical>power</radical>. RARRRWWWRRR!!",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      447,
+      680,
+      738,
+      787,
+      788,
+      806,
+      809,
+      813,
+      827,
+      898,
+      1057,
+      1129,
+      1167,
+      1185,
+      1267,
+      1297,
+      1352,
+      1518,
+      1570,
+      1648,
+      1723,
+      1976,
+      1982,
+      2035,
+      2041,
+      2080,
+      2081,
+      2230,
+      2320,
+      2452
+    ],
+    "character_images": [
+      "assets/character-images/13.svg"
+    ],
+    "slug": "power",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/13.svg",
+      "alt": "Upper body of a muscleman facing you and flexing his arm on your right. The radical overlays the sloping vertical line of his body, the horizontal line of his shoulders, with a sloping vertical line for his biceps on the right."
+    }
+  },
+  {
+    "id": 14,
+    "type": "radical",
+    "level": 1,
+    "characters": "勹",
+    "meanings": [
+      {
+        "meaning": "Prison",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "This looks like an enclosure of sorts — that's why it's a <radical>prison</radical>. Imagine a tiny prisoner curled up inside, staring off into space, completely convinced they're trapped forever. Ironically this prison is actually wide open. They're just so consumed with self-pity that they haven't realized they've been free to leave all along.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      533,
+      733,
+      775,
+      856,
+      970,
+      989,
+      1044,
+      1340,
+      1414,
+      1506,
+      1624,
+      1656,
+      1672,
+      1969,
+      1970,
+      2070,
+      2085,
+      2091,
+      2142,
+      2155,
+      2346,
+      2349,
+      2372,
+      2375,
+      2450,
+      8834
+    ],
+    "character_images": [
+      "assets/character-images/14.svg"
+    ],
+    "slug": "prison",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/14.svg",
+      "alt": "Prison walls in the shape of the radical, like an angular C, but rotated so the opening is on the bottom left. The shape partially surrounds a prisoner sitting on the curled up bottom edge."
+    }
+  },
+  {
+    "id": 15,
+    "type": "radical",
+    "level": 1,
+    "characters": "十",
+    "meanings": [
+      {
+        "meaning": "Cross",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "This radical looks like a <radical>cross</radical>. I mean, just look at it. Two bars going through each other = a cross!",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      448,
+      538,
+      547,
+      605,
+      648,
+      695,
+      708,
+      897,
+      898,
+      935,
+      991,
+      1091,
+      1113,
+      1194,
+      1200,
+      1230,
+      1300,
+      1355,
+      1375,
+      1389,
+      1410,
+      1429,
+      1446,
+      1476,
+      1557,
+      1597,
+      1603,
+      1660,
+      1670,
+      1710,
+      1731,
+      1759,
+      1808,
+      1977,
+      2024,
+      2111,
+      2164,
+      2188,
+      2205,
+      2214,
+      2323,
+      2330,
+      2373,
+      2390,
+      2421,
+      9343
+    ],
+    "character_images": [
+      "assets/character-images/15.svg"
+    ],
+    "slug": "cross",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/15.svg",
+      "alt": "Cross with arms of equal length to match the radical shape."
+    }
+  },
+  {
+    "id": 16,
+    "type": "radical",
+    "level": 1,
+    "characters": "口",
+    "meanings": [
+      {
+        "meaning": "Mouth",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "A big, gaping, square hole represents someone opening their giant <radical>mouth</radical> to tell you something stupid.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      452,
+      484,
+      485,
+      515,
+      520,
+      533,
+      538,
+      544,
+      569,
+      585,
+      594,
+      614,
+      621,
+      631,
+      648,
+      650,
+      666,
+      671,
+      682,
+      684,
+      708,
+      712,
+      722,
+      723,
+      764,
+      766,
+      785,
+      789,
+      812,
+      821,
+      859,
+      862,
+      866,
+      884,
+      901,
+      902,
+      960,
+      976,
+      983,
+      1001,
+      1002,
+      1010,
+      1011,
+      1031,
+      1055,
+      1057,
+      1059,
+      1076,
+      1085,
+      1086,
+      1093,
+      1105,
+      1177,
+      1178,
+      1185,
+      1193,
+      1213,
+      1250,
+      1289,
+      1326,
+      1340,
+      1369,
+      1449,
+      1452,
+      1459,
+      1483,
+      1517,
+      1535,
+      1550,
+      1558,
+      1567,
+      1598,
+      1624,
+      1724,
+      1746,
+      1751,
+      1807,
+      1808,
+      1884,
+      1892,
+      1919,
+      1930,
+      1949,
+      1955,
+      1976,
+      1987,
+      1988,
+      1991,
+      2002,
+      2038,
+      2054,
+      2061,
+      2088,
+      2091,
+      2097,
+      2104,
+      2142,
+      2151,
+      2164,
+      2168,
+      2204,
+      2220,
+      2228,
+      2242,
+      2250,
+      2251,
+      2252,
+      2257,
+      2311,
+      2320,
+      2328,
+      2349,
+      2361,
+      2381,
+      2384,
+      2407,
+      2415,
+      2442,
+      2457,
+      2459,
+      8836,
+      8838,
+      8839,
+      8858,
+      8910,
+      8922,
+      8923,
+      8966,
+      8968,
+      9343,
+      9394
+    ],
+    "character_images": [
+      "assets/character-images/16.svg"
+    ],
+    "slug": "mouth",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/16.svg",
+      "alt": "Open mouth with just the lips showing, not round but angular, to echo the square shape of the radical."
+    }
+  },
+  {
+    "id": 18,
+    "type": "radical",
+    "level": 1,
+    "characters": "大",
+    "meanings": [
+      {
+        "meaning": "Big",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "This radical looks just like a stick figure—more specifically, a really <radical>big</radical> guy with his arms stretched out nice and big. When you see this radical, just think big, because this guy is really BIG!",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      453,
+      732,
+      876,
+      899,
+      1010,
+      1034,
+      1055,
+      1111,
+      1195,
+      1304,
+      1483,
+      1620,
+      1624,
+      1653,
+      1669,
+      1689,
+      1727,
+      1883,
+      1897,
+      1970,
+      2005,
+      2079,
+      2105,
+      2142,
+      2207,
+      2346,
+      2373,
+      2400,
+      2415
+    ],
+    "character_images": [
+      "assets/character-images/18.svg"
+    ],
+    "slug": "big",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/18.svg",
+      "alt": "Big guy with long arms and legs stretched out wide. Short head above horizontal arms, and two long legs flaring out underneath to match the radical."
+    }
+  },
+  {
+    "id": 19,
+    "type": "radical",
+    "level": 1,
+    "characters": "女",
+    "meanings": [
+      {
+        "meaning": "Woman",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "This radical looks like a curtsying <radical>woman</radical>. Another way to think of it could be as two stacked Xs, since women generally have XX chromosomes. That's why this is the woman radical. ",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      454,
+      612,
+      623,
+      624,
+      703,
+      713,
+      737,
+      779,
+      787,
+      925,
+      1096,
+      1104,
+      1113,
+      1125,
+      1179,
+      1228,
+      1311,
+      1330,
+      1362,
+      1364,
+      1403,
+      1404,
+      1416,
+      1485,
+      1551,
+      1612,
+      1680,
+      1681,
+      1852,
+      1885,
+      1899,
+      1920,
+      1936,
+      1991,
+      1992,
+      2082,
+      2099,
+      2143,
+      2379,
+      2415,
+      2454,
+      2463,
+      8835,
+      8909,
+      9335
+    ],
+    "character_images": [
+      "assets/character-images/19.svg"
+    ],
+    "slug": "woman",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/19.svg",
+      "alt": "Woman curtsying, facing to the left, with arms raised to hold up the hem of her skirt. The radical lines roughly match her head, horizontal arms, and crossed legs."
+    }
+  },
+  {
+    "id": 20,
+    "type": "radical",
+    "level": 1,
+    "characters": "山",
+    "meanings": [
+      {
+        "meaning": "Mountain",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "This is a <radical>mountain</radical>. See the big peak in the middle and the smaller ones on either side? This totally looks like a mountain.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      455,
+      483,
+      609,
+      790,
+      822,
+      929,
+      1137,
+      1195,
+      1301,
+      1339,
+      1366,
+      1382,
+      1463,
+      1505,
+      1651,
+      1711,
+      1720,
+      1793,
+      1855,
+      1858,
+      1895,
+      1961,
+      1993,
+      2084,
+      2340,
+      2396,
+      2402,
+      2409,
+      2411
+    ],
+    "character_images": [
+      "assets/character-images/20.svg"
+    ],
+    "slug": "mountain",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/20.svg",
+      "alt": "Mountain with three peaks shown as three vertical lines, middle one longer than the others. The peaks are joined at the base by the horizontal line of the radical."
+    }
+  },
+  {
+    "id": 21,
+    "type": "radical",
+    "level": 1,
+    "characters": "川",
+    "meanings": [
+      {
+        "meaning": "River",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "This radical already looks like a <radical>river</radical>. See how the lines represent the flow of the river? There's even a slight bend in this river. So when you see this radical, you should think \"river.\"",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      456,
+      613,
+      818,
+      1028,
+      1060,
+      1835,
+      2231,
+      2365
+    ],
+    "character_images": [
+      "assets/character-images/21.svg"
+    ],
+    "slug": "river",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/21.svg",
+      "alt": "Overhead view of a river flowing vertically, its banks shown on either side. The three lines of the radical match the banks and the center line of the river flow."
+    }
+  },
+  {
+    "id": 22,
+    "type": "radical",
+    "level": 1,
+    "characters": "日",
+    "meanings": [
+      {
+        "meaning": "Sun",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "Since there are no circles in Japanese characters, sometimes rectangles or squares have to make do. In this case, this big rectangle is the <radical>sun</radical>. The middle line is a cloud, moving across the sun. Picture it, but don't actually look at the sun and burn your eyes!",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      476,
+      547,
+      549,
+      605,
+      606,
+      638,
+      662,
+      695,
+      701,
+      774,
+      792,
+      797,
+      838,
+      842,
+      864,
+      872,
+      893,
+      931,
+      932,
+      933,
+      947,
+      958,
+      961,
+      962,
+      992,
+      1015,
+      1067,
+      1077,
+      1078,
+      1081,
+      1112,
+      1181,
+      1251,
+      1256,
+      1279,
+      1322,
+      1331,
+      1349,
+      1404,
+      1414,
+      1416,
+      1419,
+      1441,
+      1448,
+      1508,
+      1527,
+      1611,
+      1636,
+      1644,
+      1656,
+      1665,
+      1672,
+      1746,
+      1791,
+      1819,
+      1826,
+      1863,
+      1921,
+      1922,
+      1933,
+      1994,
+      2001,
+      2019,
+      2078,
+      2095,
+      2099,
+      2100,
+      2115,
+      2131,
+      2179,
+      2182,
+      2216,
+      2237,
+      2285,
+      2328,
+      2334,
+      2349,
+      2387,
+      2392,
+      2419,
+      2450,
+      9012
+    ],
+    "character_images": [
+      "assets/character-images/22.svg"
+    ],
+    "slug": "sun",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/22.svg",
+      "alt": "A shining sun with a thin cloud passing across its middle, outlined by the radical."
+    }
+  },
+  {
+    "id": 23,
+    "type": "radical",
+    "level": 1,
+    "characters": "木",
+    "meanings": [
+      {
+        "meaning": "Tree",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "Do you see the <radical>tree</radical> in here? It has branches, and then it has the foliage coming down diagonally from it, spreading out like a tree would. That's why this radical is a tree.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      478,
+      542,
+      554,
+      600,
+      649,
+      658,
+      693,
+      704,
+      730,
+      750,
+      754,
+      768,
+      770,
+      817,
+      831,
+      840,
+      857,
+      861,
+      865,
+      866,
+      879,
+      880,
+      909,
+      911,
+      920,
+      957,
+      972,
+      983,
+      1006,
+      1007,
+      1051,
+      1054,
+      1069,
+      1086,
+      1090,
+      1102,
+      1130,
+      1134,
+      1143,
+      1145,
+      1163,
+      1172,
+      1247,
+      1263,
+      1264,
+      1296,
+      1340,
+      1380,
+      1399,
+      1432,
+      1457,
+      1469,
+      1477,
+      1484,
+      1485,
+      1494,
+      1509,
+      1512,
+      1574,
+      1596,
+      1626,
+      1716,
+      1731,
+      1745,
+      1782,
+      1810,
+      1820,
+      1821,
+      1823,
+      1859,
+      1864,
+      1879,
+      1889,
+      1900,
+      1921,
+      1929,
+      1945,
+      1948,
+      1952,
+      1976,
+      1983,
+      2020,
+      2028,
+      2036,
+      2057,
+      2064,
+      2069,
+      2075,
+      2090,
+      2124,
+      2149,
+      2234,
+      2251,
+      2257,
+      2259,
+      2264,
+      2265,
+      2289,
+      2322,
+      2329,
+      2334,
+      2360,
+      2375,
+      2379,
+      2383,
+      2393,
+      2410,
+      2418,
+      2433,
+      2453,
+      2458,
+      8861,
+      8910,
+      8965
+    ],
+    "character_images": [
+      "assets/character-images/23.svg"
+    ],
+    "slug": "tree",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/23.svg",
+      "alt": "Fir tree. Branches stick out to the sides along the radical’s horizontal line, while under them more branches fan out in two diagonal lines."
+    }
+  },
+  {
+    "id": 25,
+    "type": "radical",
+    "level": 1,
+    "characters": "工",
+    "meanings": [
+      {
+        "meaning": "Construction",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "You know those big steel girders that are used for the frame of big buildings? This is like the end of one of those, and has a very distinct shape, just like this radical. These girders are used in construction, which is why this radical means <radical>construction</radical>. Funny thing is, you use these girders to put together buildings just like you're going to use this radical to put together kanji!",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      457,
+      486,
+      601,
+      806,
+      939,
+      1029,
+      1235,
+      1378,
+      1385,
+      1452,
+      1560,
+      1740,
+      1841,
+      1985,
+      2011,
+      2085,
+      2183,
+      9338
+    ],
+    "character_images": [
+      "assets/character-images/25.svg"
+    ],
+    "slug": "construction",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/25.svg",
+      "alt": "Construction girders in the shape of the radical, which looks like the capital letter H, but rotated 90 degrees."
+    }
+  },
+  {
+    "id": 8761,
+    "type": "radical",
+    "level": 1,
+    "characters": "丨",
+    "meanings": [
+      {
+        "meaning": "Stick",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "This is a <radical>stick</radical>, sticking straight up. It even looks like a stick.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      507,
+      586,
+      588,
+      990,
+      1107,
+      1262,
+      1349,
+      1360,
+      1611,
+      2238,
+      2256,
+      2343,
+      8862
+    ],
+    "character_images": [
+      "assets/character-images/8761.svg"
+    ],
+    "slug": "stick",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/8761.svg",
+      "alt": "A thin wooden stick shown vertically, matching the single straight line of the radical."
+    }
+  },
+  {
+    "id": 8762,
+    "type": "radical",
+    "level": 1,
+    "characters": "𠂉",
+    "meanings": [
+      {
+        "meaning": "Gun",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "This looks a lot like a <radical>gun</radical> pointing to the right. You have a handle on the left, and the barrel pointing to the right. Imagine it hanging in a case on the wall in a museum.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      546,
+      572,
+      640,
+      816,
+      830,
+      1002,
+      1007,
+      1210,
+      1379,
+      1381,
+      1417,
+      1418,
+      1428,
+      1438,
+      1499,
+      1667,
+      1698,
+      2280,
+      2332
+    ],
+    "character_images": [
+      "assets/character-images/8762.svg"
+    ],
+    "slug": "gun",
+    "mnemonic_image": {
+      "src": "assets/mnemonic-images/8762.svg",
+      "alt": "Handgun pointing to the right, its handle and barrel lining up with the radical."
+    }
+  },
+  {
+    "id": 440,
+    "type": "kanji",
+    "level": 1,
+    "characters": "一",
+    "meanings": [
+      {
+        "meaning": "One",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "いち",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "いつ",
+        "type": "onyomi",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "reading": "ひと",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      },
+      {
+        "reading": "かず",
+        "type": "nanori",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "Lying on the <radical>ground</radical> is something that looks just like the ground, the number <kanji>One</kanji>. Why is this One lying down? It's been shot by the number two. It's lying there, bleeding out and dying. The number One doesn't have long to live.",
+    "reading_mnemonic": "As you're sitting there next to <kanji>One</kanji>, holding him up, you start feeling a weird sensation all over your skin. From the wound comes a fine powder (obviously coming from the special bullet used to kill One) that causes the person it touches to get extremely <reading>itchy</reading> (いち).",
+    "meaning_hint": "To remember the meaning of <kanji>One</kanji>, imagine yourself there at the scene of the crime. You grab <kanji>One</kanji> in your arms, trying to prop it up, trying to hear its last words. Instead, it just splatters some blood on your face. \"Who did this to you?\" you ask. The number One points weakly, and you see number Two running off into an alleyway. He's always been jealous of number One and knows he can be number one now that he's taken the real number one out.",
+    "reading_hint": "Make sure you feel the ridiculously <reading>itchy</reading> sensation covering your body. It climbs from your hands, where you're holding the number <kanji>One</kanji> up, and then goes through your arms, crawls up your neck, goes down your body, and then covers everything. It becomes uncontrollable, and you're scratching everywhere, writhing on the ground. It's so itchy that it's the most painful thing you've ever experienced (you should imagine this vividly, so you remember the reading of this kanji).",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      1
+    ],
+    "amalgamation_subject_ids": [
+      2467,
+      2468,
+      2477,
+      2510,
+      2544,
+      2588,
+      2627,
+      2660,
+      2665,
+      2672,
+      2679,
+      2721,
+      2730,
+      2751,
+      2959,
+      3048,
+      3256,
+      3335,
+      3348,
+      3349,
+      3372,
+      3481,
+      3527,
+      3528,
+      3656,
+      3663,
+      4133,
+      4173,
+      4258,
+      4282,
+      4563,
+      4615,
+      4701,
+      4823,
+      4906,
+      5050,
+      5224,
+      5237,
+      5349,
+      5362,
+      5838,
+      6010,
+      6029,
+      6150,
+      6169,
+      6209,
+      6210,
+      6346,
+      6584,
+      6614,
+      6723,
+      6811,
+      6851,
+      7037,
+      7293,
+      7305,
+      7451,
+      7561,
+      7617,
+      7734,
+      7780,
+      7927,
+      8209,
+      8214,
+      8414,
+      8456,
+      8583,
+      8709,
+      8896,
+      8921,
+      9056,
+      9103,
+      9166,
+      9268,
+      9286,
+      9305,
+      9306,
+      9331
+    ],
+    "slug": "一"
+  },
+  {
+    "id": 441,
+    "type": "kanji",
+    "level": 1,
+    "characters": "二",
+    "meanings": [
+      {
+        "meaning": "Two",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "に",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "ふた",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "The kanji <kanji>two</kanji> and the radical <radical>two</radical> are the exact same things. Therefore, you know the kanji for two already!",
+    "reading_mnemonic": "How do you count to <vocabulary>two</vocabulary>? Just use someone's <reading>knee</reading> (に), and then their other knee. There — two knees!",
+    "meaning_hint": "More simply put, you can just know that this kanji is the double of one. It's two lines, that's not all that hard to remember!",
+    "reading_hint": "Imagine asking to borrow the two knees of a stranger in the street, just so you can count to two. They're confused at first, but then they present each knee to you in a loving sort of way. Yep, that's two knees alright. ",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      7
+    ],
+    "amalgamation_subject_ids": [
+      2473,
+      2474,
+      2476,
+      2545,
+      2589,
+      2628,
+      2683,
+      2712,
+      2960,
+      3049,
+      3153,
+      3237,
+      3339,
+      3347,
+      3373,
+      3374,
+      4141,
+      4826,
+      5238,
+      6048,
+      6615,
+      6992,
+      7515,
+      7565,
+      8897
+    ],
+    "slug": "二"
+  },
+  {
+    "id": 442,
+    "type": "kanji",
+    "level": 1,
+    "characters": "九",
+    "meanings": [
+      {
+        "meaning": "Nine",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "く",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "きゅう",
+        "type": "onyomi",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "reading": "ここの",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "Nice! This kanji is the same as the radical that looks just like it (down to the meaning, even!). The radical is <radical>nine</radical> and the kanji is <kanji>nine</kanji>, making the meaning of this kanji really easy to remember as long as you know the radical first.",
+    "reading_mnemonic": "Although this kanji has two on'yomi to learn, the pronunciations of those two on'yomi are very similar, so that should make them easier to remember.\n\nWhen you were <kanji>nine</kanji> your favorite foods were <reading>coo</reading>kies (く) and <reading>cu</reading>cumbers (きゅう). Yum yum!",
+    "meaning_hint": "If you know your radicals well, this kanji will be a breeze!",
+    "reading_hint": "Picture nine-year-old you, lining up nine cookies and nine cucumbers. You dip a cookie in milk and bite into it, then dip a cucumber in and take a bite. Nine bites each until they're all gone. Ah, you miss being nine.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      11
+    ],
+    "amalgamation_subject_ids": [
+      2471,
+      2472,
+      2864,
+      7614
+    ],
+    "slug": "九"
+  },
+  {
+    "id": 443,
+    "type": "kanji",
+    "level": 1,
+    "characters": "七",
+    "meanings": [
+      {
+        "meaning": "Seven",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "しち",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "なな",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      },
+      {
+        "reading": "なの",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "Lucky for you (as is the case with many of the lower-stroke kanji), this kanji is the same as the radical you've already learned. The radical that makes up this kanji is <radical>seven</radical> and the kanji (which is exactly the same) is also <kanji>seven</kanji>. So, if you know the radical, you know the meaning of the kanji as well.",
+    "reading_mnemonic": "You know this kanji means <kanji>seven</kanji>, so let's use that to remember the reading too. <kanji>Seven</kanji> is a lucky number, usually, but this time it isn't so good: \n\n<kanji>Seven</kanji> percent is all she got on her test after <reading>she chea</reading>ted (しち) on it.",
+    "meaning_hint": "Make sure you know your radicals well and you'll be A-Okay on this one!",
+    "reading_hint": "How unbelievable is it that someone got <kanji>seven</kanji> percent on a test, especially if you try to cheat? Imagine the girl you loathe the most from school, and imagine her cheating on the test (it's important it's a girl, because of the \"she\" part in <reading>she chea</reading>ted (しち). Then, imagine your happiness when she's super upset about getting seven percent on it. Serves her right, obviously.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      4
+    ],
+    "amalgamation_subject_ids": [
+      2469,
+      2470,
+      7562,
+      9055
+    ],
+    "slug": "七"
+  },
+  {
+    "id": 444,
+    "type": "kanji",
+    "level": 1,
+    "characters": "人",
+    "meanings": [
+      {
+        "meaning": "Person",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "にん",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "じん",
+        "type": "onyomi",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "reading": "ひと",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      },
+      {
+        "reading": "と",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "Remember how the radical version of this kanji meant <radical>person</radical> because it looks like a person with their arms down and their legs spread out? Well this is a <kanji>person</kanji> too!",
+    "reading_mnemonic": "Only one <kanji>person</kanji> at <reading>Nin</reading>tendo (にん) complained about the new <reading>jean</reading>s (じん) policy, and that person was you.",
+    "meaning_hint": "Know the radicals, and you shall know the kanji.",
+    "reading_hint": "Imagine how angry you were about the policy. You'll have to come up with something to be angry about yourself (pick something that would actually make you angry, like maybe you're only allowed to wear cut off short-shorts jeans at Nintendo now), but if you pick something good, you'll definitely remember the two readings for this. Just remember you're working at Nintendo, and the policy has to be something about jeans. Then, imagine yourself as the only person complaining and everyone else in their dumb jeans (or lack-thereof) shaking their head at you because you're being a fool.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      9
+    ],
+    "amalgamation_subject_ids": [
+      2475,
+      2476,
+      2477,
+      2478,
+      2479,
+      2488,
+      2502,
+      2582,
+      2604,
+      2632,
+      2655,
+      2674,
+      2691,
+      2715,
+      2719,
+      2782,
+      2887,
+      2989,
+      2995,
+      3014,
+      3061,
+      3069,
+      3141,
+      3202,
+      3232,
+      3254,
+      3264,
+      3356,
+      3358,
+      3402,
+      3407,
+      3412,
+      3420,
+      3452,
+      3540,
+      3606,
+      3621,
+      3699,
+      3708,
+      3724,
+      3748,
+      3793,
+      3862,
+      3898,
+      3899,
+      3907,
+      3936,
+      4130,
+      4153,
+      4158,
+      4203,
+      4257,
+      4305,
+      4344,
+      4365,
+      4385,
+      4433,
+      4909,
+      4964,
+      4982,
+      4985,
+      5014,
+      5144,
+      5224,
+      5474,
+      5510,
+      5524,
+      5733,
+      6029,
+      6154,
+      6209,
+      6260,
+      6283,
+      6450,
+      6613,
+      6870,
+      7218,
+      7462,
+      7465,
+      7517,
+      7560,
+      7757,
+      7783,
+      8005,
+      8255,
+      8384,
+      8551,
+      8604,
+      8659,
+      8735,
+      8805,
+      8987,
+      9042,
+      9155,
+      9309
+    ],
+    "slug": "人"
+  },
+  {
+    "id": 445,
+    "type": "kanji",
+    "level": 1,
+    "characters": "入",
+    "meanings": [
+      {
+        "meaning": "Enter",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "にゅう",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "はい",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      },
+      {
+        "reading": "い",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "The kanji and the radical are the same, so remembering the meaning of this kanji is as simple as making sure you know the radical for <radical>enter</radical> first! If you know the radical, you know this kanji means <kanji>enter</kanji> as well.",
+    "reading_mnemonic": "Turns out, after you <kanji>enter</kanji> the tent (remember how the person in the radical is entering one?), you're given a <reading>new</reading> (にゅう) one! Why? No idea, but hey — it's new!",
+    "meaning_hint": "Make sure you know those radicals, yo!",
+    "reading_hint": "Imagine lights turning on and flashing, and an entire audience inside. You're at a game show, and the announcer announces the neeeeew tent in his announcey voice. Feel the surprise. Feel the happiness. Feel the excitement. A beautiful new tent all for you! ",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      12
+    ],
+    "amalgamation_subject_ids": [
+      2480,
+      2481,
+      2498,
+      2671,
+      2790,
+      2831,
+      3036,
+      3039,
+      3592,
+      3869,
+      4105,
+      4180,
+      4312,
+      4354,
+      4590,
+      4976,
+      5212,
+      5248,
+      5370,
+      5388,
+      5507,
+      5674,
+      5880,
+      5914,
+      6553,
+      6850,
+      6966,
+      6995,
+      7116,
+      7267,
+      7628,
+      8733,
+      9269
+    ],
+    "slug": "入"
+  },
+  {
+    "id": 446,
+    "type": "kanji",
+    "level": 1,
+    "characters": "八",
+    "meanings": [
+      {
+        "meaning": "Eight",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "はち",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "や",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      },
+      {
+        "reading": "よう",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "This isn't exactly the same as the <radical>fins</radical> radical, but it's close. Sometimes this will happen (where we have to use a slightly \"modified radical\" version of the original), so it's good to understand that now, early on. In this case, we have fins. How many fins? <kanji>Eight</kanji> fins. How do you know that? Because you caught four fish with two fins each.",
+    "reading_mnemonic": "After you count and smell all <kanji>eight</kanji> of your fins, it's time to put them away. You open a large <reading>hatch</reading> (はち) and put them in. This is where you keep your fins, always putting in eight at a time because that's what the boss wants.",
+    "meaning_hint": "Count the fins out in front of you, all the way from one to eight. It'll help if you actually do this. Now smell each fin, and think \"Wow, I have to smell all eight of these?\" Yes, you do.",
+    "reading_hint": "You've asked him why you can only put eight fins at a time in the hatch, but he never wants to answer. What could be down in the hole that the hatch covers? Why is there a hatch at all? What's with numbers and hatches being mysterious?",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      2
+    ],
+    "amalgamation_subject_ids": [
+      2482,
+      2483,
+      4172,
+      7615
+    ],
+    "slug": "八"
+  },
+  {
+    "id": 447,
+    "type": "kanji",
+    "level": 1,
+    "characters": "力",
+    "meanings": [
+      {
+        "meaning": "Power",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Strength",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Ability",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "りょく",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "りき",
+        "type": "onyomi",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "reading": "ちから",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "The radical and the meaning of this kanji are the same. Both are <kanji>power</kanji>.",
+    "reading_mnemonic": "Who has the most power of anyone? It's the <kanji>Power</kanji> Rangers. They are battling their arch enemy <reading>Ricky</reading> (りき). They defeat him and <reading>lock</reading> (りょく) him up, so that he can't hurt anyone ever again.",
+    "meaning_hint": "If you know the radical, you should be feeling fine… No, you should feel powerful!",
+    "reading_hint": "Know anyone named <reading>Ricky</reading> (りき), even a famous person like Ricky Ricardo or Ricky Gervais? Imagine that person's face on the monster the <kanji>Power</kanji> Rangers are fighting. Now, imagine the Power Rangers <reading>lock</reading>ing (りょく) him up. He looks much less scary once he's locked up. Phew.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      13
+    ],
+    "amalgamation_subject_ids": [
+      2484,
+      2807,
+      2855,
+      2970,
+      2991,
+      2998,
+      3081,
+      3104,
+      3269,
+      3536,
+      3661,
+      3722,
+      4018,
+      4176,
+      4211,
+      4266,
+      4397,
+      4523,
+      4808,
+      5135,
+      5296,
+      6100,
+      6597,
+      7197,
+      8689,
+      8733,
+      8958
+    ],
+    "slug": "力"
+  },
+  {
+    "id": 448,
+    "type": "kanji",
+    "level": 1,
+    "characters": "十",
+    "meanings": [
+      {
+        "meaning": "Ten",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "じゅう",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "とお",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "This <radical>cross</radical> is the symbol for the number <kanji>ten</kanji>. A good way to remember this is to think about all the religions that have crosses and also important sets of tens. ",
+    "reading_mnemonic": "This cross in particular has <kanji>ten</kanji> <reading>jew</reading>els (じゅう) on it. Two on each arm and two in the middle. That's ten jewels!",
+    "meaning_hint": "If you're familiar with Christianity, they have a cross and ten commandments. Cross = ten, you see?",
+    "reading_hint": "Picture the jewels on this cross. Maybe draw it out on a piece of paper so the visual really sticks. Each cross is really a symbol for different sets of ten things, and in this case, it's ten jewels.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      15
+    ],
+    "amalgamation_subject_ids": [
+      2485,
+      2524,
+      2530,
+      2543,
+      2566,
+      2590,
+      2630,
+      3237,
+      3374,
+      4253,
+      6992,
+      7565,
+      7616,
+      9255,
+      9282,
+      9300
+    ],
+    "slug": "十"
+  },
+  {
+    "id": 449,
+    "type": "kanji",
+    "level": 1,
+    "characters": "三",
+    "meanings": [
+      {
+        "meaning": "Three",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "さん",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "み",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "This kanji is made up of the ground radical (which also happens to be the kanji for \"one\") and the radical for two. Combine <radical>one</radical> and <radical>two</radical> together and what do you get? <kanji>Three</kanji>!",
+    "reading_mnemonic": "<kanji>Three</kanji> is the number of chances you get with <reading>San</reading>ta-san (さん). He has a list, and when you get to three \"naughty things\" lines, that's it. You're on Santa-san's three strikes and you're out list.",
+    "meaning_hint": "This one should be pretty self explanatory! Even easier, you can look at this kanji and see it has three straight lines. You know what one looks like. You know what two looks like. So... this is three!",
+    "reading_hint": "Picture Santa-san sitting at his desk at the North Pole, eating cookies, and marking one, two, then finally three lines next to names. Once the third line appears, the kid doesn't get presents anymore.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      1,
+      7
+    ],
+    "amalgamation_subject_ids": [
+      2486,
+      2487,
+      2488,
+      2713,
+      2836,
+      3553,
+      4171,
+      4260,
+      5239,
+      5844,
+      7456,
+      7563,
+      7678,
+      9159,
+      9169,
+      9255
+    ],
+    "slug": "三"
+  },
+  {
+    "id": 450,
+    "type": "kanji",
+    "level": 1,
+    "characters": "上",
+    "meanings": [
+      {
+        "meaning": "Above",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Up",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Over",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "じょう",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "うえ",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      },
+      {
+        "reading": "あ",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      },
+      {
+        "reading": "のぼ",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      },
+      {
+        "reading": "うわ",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      },
+      {
+        "reading": "かみ",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "You find a <radical>toe</radical> on the <radical>ground</radical>. It's weird, because it's <kanji>above</kanji> the ground, not where toes belong.",
+    "reading_mnemonic": "Of course when you find a toe <kanji>above</kanji> the ground, you want to know where the toe came from. When you examine it, you see a name written on there. This toe belongs to the local clumsy farmhand, <reading>Joe</reading> (じょう).",
+    "meaning_hint": "Focus your imagination on how body parts should be buried, not above ground like this. Sure, finding a toe is a little strange, but finding a toe above the ground? Downright silly.",
+    "reading_hint": "Try to remember Joe, the local farmhand. He is a recurring character that will come up anytime the reading for a kanji is じょう.\n\nHe is a very big man, and he wears farmer's clothes. It's important to imagine your version of Joe as very big, because it will help us to differentiate him from Jo-Anne, who is the character associated with the similar, but shorter reading (and character) じょ. Although Joe will develop as you go through all the じょう reading kanji, for now, just imagine him as a big, kinda slow dude, who works for a local farmer. Also, he only has nine or fewer toes, apparently.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      10,
+      1
+    ],
+    "amalgamation_subject_ids": [
+      2489,
+      2490,
+      2491,
+      2492,
+      2539,
+      2817,
+      2939,
+      3304,
+      3441,
+      3461,
+      3745,
+      4051,
+      4743,
+      4825,
+      4910,
+      5841,
+      6038,
+      6086,
+      6544,
+      7087,
+      7459,
+      7577,
+      7598,
+      7968,
+      8959,
+      9238
+    ],
+    "slug": "上"
+  },
+  {
+    "id": 451,
+    "type": "kanji",
+    "level": 1,
+    "characters": "下",
+    "meanings": [
+      {
+        "meaning": "Below",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Down",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Under",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Beneath",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "か",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "げ",
+        "type": "onyomi",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "reading": "した",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      },
+      {
+        "reading": "さ",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      },
+      {
+        "reading": "くだ",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      },
+      {
+        "reading": "お",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      },
+      {
+        "reading": "しも",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      },
+      {
+        "reading": "もと",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "There's the <radical>ground</radical>, and there's a <radical>toe</radical> just <kanji>below</kanji> it. Yep, you know this means \"below\" because the ground has a toe below it in this kanji.",
+    "reading_mnemonic": "You keep digging in the ground for the toe <kanji>below</kanji>, but instead you hit something hard and metallic. You try to dig around it, but it's huge. Turns out it's a <reading>car</reading> (か). Keep digging until you unearth the car below. (Inside, you find the toe you were looking for.)",
+    "meaning_hint": "Where's that toe again? Below the ground. Maybe it's your toe. Imagine digging it out and thinking, Ugh, why does it have to be under the ground like this? So irritating. Will I be able to sew it back on in time to save it?",
+    "reading_hint": "There's another useful on'yomi reading that just isn't useful enough for you to learn now. That reading is げ, but we're only going to worry about that much, much later when you have to learn one or two vocab words that read 下 as げ. That's the problem with really common kanji — too many readings.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      1,
+      10
+    ],
+    "amalgamation_subject_ids": [
+      2493,
+      2494,
+      2495,
+      2496,
+      2538,
+      2848,
+      3201,
+      3396,
+      3410,
+      3446,
+      3818,
+      4104,
+      4824,
+      5099,
+      5428,
+      5441,
+      6087,
+      6185,
+      7004,
+      7086,
+      7329,
+      7371,
+      8640,
+      8663,
+      8960,
+      8977,
+      9249,
+      9261
+    ],
+    "slug": "下"
+  },
+  {
+    "id": 452,
+    "type": "kanji",
+    "level": 1,
+    "characters": "口",
+    "meanings": [
+      {
+        "meaning": "Mouth",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "こう",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "く",
+        "type": "onyomi",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "reading": "くち",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "The <radical>mouth</radical> radical and the <kanji>mouth</kanji> kanji are exactly the same!",
+    "reading_mnemonic": "Do you remember seeing the construction worker こういち earlier in the 工 mnemonic? If you haven't yet, not to worry!\n\nFor kanji with こう readings (there are a lot of them!) we will use the character こういち every time. He's one of the people who started this website, so we'll do our best in the mnemonics to embarrass him as much as possible. Anyways, remember that whenever you see こう, think こういち.\n\nEveryone agrees, the <kanji>mouth</kanji> is <reading>こう</reading>いち's best feature. You stare at it lovingly as he whispers sweet kanji readings to you.",
+    "meaning_hint": "If you learned your radicals — which the WaniKani system forces you to do (unless you're cheating) — you'll already know the meaning of the kanji.",
+    "reading_hint": "You just can't forget all the cool things about kanji learning he said from that mouth. What a great mouth こういち has. How are the lips of his mouth both so skinny and fat at the same time?",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      16
+    ],
+    "amalgamation_subject_ids": [
+      2497,
+      2498,
+      2558,
+      2611,
+      3402,
+      3432,
+      3439,
+      3458,
+      3891,
+      4246,
+      4360,
+      5622,
+      5690,
+      5942,
+      6938,
+      7021,
+      7685,
+      8812,
+      8961,
+      9148,
+      9158,
+      9299
+    ],
+    "slug": "口"
+  },
+  {
+    "id": 453,
+    "type": "kanji",
+    "level": 1,
+    "characters": "大",
+    "meanings": [
+      {
+        "meaning": "Big",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Large",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "たい",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "だい",
+        "type": "onyomi",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "reading": "おお",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      },
+      {
+        "reading": "ひろ",
+        "type": "nanori",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "The <radical>big</radical> radical and the <kanji>big</kanji> kanji are exactly the same!",
+    "reading_mnemonic": "There's this big guy (that's how you remember the radical, remember?), and he's wearing a huge <reading>Tie Dye</reading> (たい, だい) shirt. Because he's so huge, the tie dye shirt is also super huge. Everything about him is pretty big, but the tie dye stands out more than anything.",
+    "meaning_hint": "So, if you know the radical, you know the meaning of this kanji as well.",
+    "reading_hint": "When you look at the big guy in your head, imagine him covered in tie dye head to toe. Think about how ridiculous it looks on him, especially since he's such a big guy. Shirt. Sweatpants. Hat. Shoes... it goes on and on.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      18
+    ],
+    "amalgamation_subject_ids": [
+      2499,
+      2500,
+      2501,
+      2502,
+      2602,
+      2661,
+      2741,
+      2792,
+      2812,
+      2815,
+      3001,
+      3016,
+      3085,
+      3332,
+      3436,
+      3581,
+      3731,
+      3751,
+      3918,
+      3952,
+      4052,
+      4129,
+      4206,
+      4249,
+      4405,
+      4525,
+      4536,
+      4727,
+      4842,
+      4868,
+      4987,
+      5013,
+      5045,
+      5193,
+      5202,
+      5259,
+      5274,
+      5424,
+      5425,
+      5481,
+      5518,
+      5642,
+      5823,
+      5961,
+      6085,
+      6822,
+      7035,
+      7077,
+      7151,
+      7224,
+      7304,
+      7416,
+      7528,
+      7609,
+      7676,
+      7784,
+      7915,
+      7974,
+      8270,
+      8401,
+      8559,
+      8574,
+      8576,
+      8659,
+      8661,
+      8666,
+      8668,
+      8694,
+      9029,
+      9102,
+      9358
+    ],
+    "slug": "大"
+  },
+  {
+    "id": 454,
+    "type": "kanji",
+    "level": 1,
+    "characters": "女",
+    "meanings": [
+      {
+        "meaning": "Woman",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "じょ",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "にょ",
+        "type": "onyomi",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "reading": "にょう",
+        "type": "onyomi",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "reading": "おんな",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      },
+      {
+        "reading": "め",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "The radical for <radical>woman</radical> and the kanji for <kanji>woman</kanji> are exactly the same.",
+    "reading_mnemonic": "When you think of a <kanji>woman</kanji>, think of <reading>Jo</reading>-Anne (じょ), though she usually goes by just \"Jo.\"",
+    "meaning_hint": "That means if you know your radicals well, you know the meaning of this kanji as well! How swell.",
+    "reading_hint": "Whenever the reading じょ comes up, we will use the character Jo-Anne. She's quite a short woman, which is to help us differentiate じょ from じょう (who is the giant, oafish farmhand Joe). じょ is a smaller lady, じょう is a giant man.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      19
+    ],
+    "amalgamation_subject_ids": [
+      2503,
+      2512,
+      2514,
+      2554,
+      2555,
+      3678,
+      4435,
+      4872,
+      6030,
+      6978,
+      7518,
+      7583,
+      8475,
+      8515,
+      8735
+    ],
+    "slug": "女"
+  },
+  {
+    "id": 455,
+    "type": "kanji",
+    "level": 1,
+    "characters": "山",
+    "meanings": [
+      {
+        "meaning": "Mountain",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "さん",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "やま",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "The <radical>mountain</radical> radical and the <kanji>mountain</kanji> kanji are the same.",
+    "reading_mnemonic": "Think about <kanji>mountains</kanji> talking to each other, calling each other by their names and adding the Japanese name-ender <reading>san</reading> (さん) to each of their names. \"Hello, Everest-<reading>san</reading>.\" \"Oh hi, Fuji-<reading>san</reading>.\"",
+    "meaning_hint": "Make sure you're studying your radicals. If you are, then you're studying your kanji as well!",
+    "reading_hint": "Be sure to imagine this vividly. The more absurdly you can imagine it, the more likely you are to remember the reading, <reading>san</reading>.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      20
+    ],
+    "amalgamation_subject_ids": [
+      2504,
+      2505,
+      2549,
+      3392,
+      3652,
+      4440,
+      5475,
+      5490,
+      5923,
+      5925,
+      6534,
+      6708,
+      7858,
+      8140,
+      8233,
+      8410,
+      8678,
+      8957,
+      8962,
+      9041
+    ],
+    "slug": "山"
+  },
+  {
+    "id": 456,
+    "type": "kanji",
+    "level": 1,
+    "characters": "川",
+    "meanings": [
+      {
+        "meaning": "River",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "かわ",
+        "type": "kunyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "せん",
+        "type": "onyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "The <radical>river</radical> radical and the <kanji>river</kanji> kanji are the same as each other!",
+    "reading_mnemonic": "You're standing next to a <kanji>river</kanji> that's actually used as a <reading>ca</reading>r <reading>wa</reading>sh (かわ). ",
+    "meaning_hint": "So, if you know the radical you know the kanji as well.",
+    "reading_hint": "Imagine standing by the river, watching all those cars floating by. They start off really dirty, but the river washes them all clean.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      21
+    ],
+    "amalgamation_subject_ids": [
+      2506,
+      3993,
+      4620,
+      5495,
+      5978,
+      6117,
+      6930,
+      7073,
+      7413,
+      9120,
+      9174
+    ],
+    "slug": "川"
+  },
+  {
+    "id": 457,
+    "type": "kanji",
+    "level": 1,
+    "characters": "工",
+    "meanings": [
+      {
+        "meaning": "Construction",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Industry",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "こう",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "く",
+        "type": "onyomi",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The <radical>construction</radical> radical and the <kanji>construction</kanji> kanji are the same!\n\nThis kanji also means <kanji>industry</kanji>, which is what construction is, if you think about it. It's all part of the construction industry.",
+    "reading_mnemonic": "Every time a kanji uses the こう reading (there are a lot!), we'll use the character こういち. He's one of the people who started this website, so we'll do our best in the mnemonics to embarrass him as much as possible. Like this:\n\nYou see some <kanji>construction</kanji> in front of you. There, standing shirtless (only suspenders and a hard hat) is <reading>こう</reading>いち, looking back at you.",
+    "meaning_hint": "Know your radicals and you'll know this kanji's meaning.",
+    "reading_hint": "If こういち as a construction worker somehow doesn't make your legs tremble, that's okay. Just make sure you take this story to a ridiculous enough level to construct a memory in that brain of yours. Be mad at him for not following construction site regulations — where's his shirt, shoes, and pants, and why is he using the bulldozer like that?!\n\nAlternatively, say you really like what you see (you're going to have to imagine a much better-looking version of こういち's face, though). You and こういち make eye contact a little too long. He nods, puts his cigarette out, and takes off his hard hat, letting his long Fabio-esque locks flow. You beckon him over and he comes. What happens next is up to you and your own imagination. My guess is you have a very deep conversation about kanji and the best ways to learn it.\n\nAnyway, when you see 工 in a kanji, it will often take the こう reading. Make sure to remember that, because it comes up quite a bit!",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      25
+    ],
+    "amalgamation_subject_ids": [
+      2791,
+      2811,
+      3033,
+      3037,
+      3084,
+      3193,
+      7560,
+      8855
+    ],
+    "slug": "工"
+  },
+  {
+    "id": 2467,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "一",
+    "meanings": [
+      {
+        "meaning": "One",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "いち",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "As is the case with most vocab words that consist of a single kanji, this vocab word has the same meaning as the kanji it parallels, which is <vocabulary>one</vocabulary>.",
+    "reading_mnemonic": "When a vocab is a single kanji and all alone like this, it's usually going to use the kun'yomi. Numbers are an exception, however. When a number is all alone, with no kanji or okurigana, it is going to be the on'yomi reading, which you learned with the kanji.  Just remember this exception for alone numbers and you'll be able to read future number-related vocab to come.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "numeral"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "This lemon weighs a kilogram!? That's big!",
+        "ja": "このレモン、一キログラム！？大きいですね！"
+      },
+      {
+        "en": "It's level 1.",
+        "ja": "レベル一です。"
+      },
+      {
+        "en": "This is the largest size melon in the United States.",
+        "ja": "このメロンはアメリカ一の大きさです。"
+      }
+    ],
+    "component_subject_ids": [
+      440
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "一",
+    "collocations": [
+      {
+        "ja": "一ドル",
+        "en": "one dollar"
+      },
+      {
+        "ja": "一ページ",
+        "en": "one page"
+      },
+      {
+        "ja": "一グラム",
+        "en": "one gram"
+      }
+    ]
+  },
+  {
+    "id": 2468,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "一つ",
+    "meanings": [
+      {
+        "meaning": "One Thing",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ひとつ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "This word follows the \"number of things\" pattern where there's a kanji for a number plus つ on the end. Whenever you see this, you know the word means \"____ things.\" Knowing that, as long as you know the kanji (which you do) you can figure out what number of things it is. For this one, it's the kanji for <kanji>one</kanji> plus つ. So, this one is <vocabulary>one thing</vocabulary>.",
+    "reading_mnemonic": "Since all of the \"number of things\" words all follow the same pattern (number plus つ), you really just have to remember the part before the つ (and then remember that the つ is in all of these). All of the readings are the kun'yomi reading, which means we'll have to use a mnemonic to remember them (you know the on'yomi reading of the kanji portion).\n\nSo, you have <vocabulary>one thing</vocabulary>. What one thing do you have? You have one of He-Man's Toes, aka a single <reading>He-Toe</reading> (ひと). So what's the thing you have only one of? You have one He-Toe. Imagine He-Man walking around with one missing toe, trying to find you so he can get it back. At least you'll be able to run faster than him now.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "numeral"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "A lemon, please.",
+        "ja": "レモン、一つ下さい。"
+      },
+      {
+        "en": "The two rivers become one big river.",
+        "ja": "二つの川が、一つの大きな川になる。"
+      },
+      {
+        "en": "Please make one a vanilla.",
+        "ja": "一つだけバニラにして下さい。"
+      }
+    ],
+    "component_subject_ids": [
+      440
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "一つ",
+    "collocations": [
+      {
+        "ja": "一つ一つ",
+        "en": "one by one"
+      },
+      {
+        "ja": "その一つ",
+        "en": "one of them"
+      },
+      {
+        "ja": "もう一つ",
+        "en": "one more thing"
+      }
+    ]
+  },
+  {
+    "id": 2469,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "七",
+    "meanings": [
+      {
+        "meaning": "Seven",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "なな",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "しち",
+        "type": null,
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "When a vocab is alone with no okurigana (that's hiragana attached to a kanji) it usually has the same meaning as the kanji too. That goes for this word as well. So, if you know the kanji's meaning (<kanji>seven</kanji>) you'll know the vocab's meaning (<vocabulary>seven</vocabulary>).",
+    "reading_mnemonic": "Most single-kanji all-alone vocab words like this use the kun'yomi reading. Numbers are an exception to this rule. That being said, four and seven are exceptions to this exception to the rule (because the on'yomi readings sound too much like the word for \"death\"). You should learn both readings for this word, though we're going to go with なな for the main one here. You can remember that because you had seven <reading>nana</reading>s after you.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "numeral"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Koichi's lucky number is seven.",
+        "ja": "コウイチのラッキーナンバーは七です。"
+      },
+      {
+        "en": "You can make this pasta in just seven steps.",
+        "ja": "このパスタは、たったの七ステップでできますよ。"
+      },
+      {
+        "en": "I would like a seven-carat diamond.",
+        "ja": "七カラットのダイアモンドを下さい。"
+      }
+    ],
+    "component_subject_ids": [
+      443
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "七",
+    "collocations": [
+      {
+        "ja": "七人",
+        "en": "seven people"
+      },
+      {
+        "ja": "七パーセント",
+        "en": "seven percent"
+      },
+      {
+        "ja": "七キロ",
+        "en": "seven kilos, seven kilometers"
+      }
+    ]
+  },
+  {
+    "id": 2470,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "七つ",
+    "meanings": [
+      {
+        "meaning": "Seven Things",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ななつ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "This word follows the \"number of things\" pattern where there's a kanji for a number plus つ on the end. Whenever you see this, you know the word means \"____ things.\" Knowing that, as long as you know the kanji (which you do) you can figure out what number of things it is. For this one, it's the kanji for <kanji>seven</kanji> plus つ. So, this one is <vocabulary>seven things</vocabulary>.",
+    "reading_mnemonic": "Since all of the \"number of things\" words all follow the same pattern (number plus つ), you really just have to remember the part before the つ (and then remember that the つ is in all of these). All of the readings are the kun'yomi reading, which means we'll have to use a mnemonic to remember them (you know the on'yomi reading of the kanji portion).\n\nWhat thing do you have seven of? The <vocabulary>seven things</vocabulary> that you have are seven <reading>Nana</reading>s (なな). These are your grandmas, cloned. Just think, \"It's lucky to have seven nanas. They can all cook my favorite foods for me!\" What's more, you have one nana for every day of the week, so you'll get your favorite food every day.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "numeral"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Seven of those cookies, please.",
+        "ja": "そのクッキー、七つ下さい。"
+      },
+      {
+        "en": "I ordered seven udon to-go.",
+        "ja": "テイクアウトで、うどんを七つオーダーしました。"
+      },
+      {
+        "en": "There are seven Dragon Balls.",
+        "ja": "ドラゴンボールは七つある。"
+      }
+    ],
+    "component_subject_ids": [
+      443
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "七つ",
+    "collocations": [
+      {
+        "ja": "七つのルール",
+        "en": "seven rules"
+      },
+      {
+        "ja": "七つの山",
+        "en": "seven mountains"
+      },
+      {
+        "ja": "七つのカテゴリー",
+        "en": "seven categories"
+      }
+    ]
+  },
+  {
+    "id": 2471,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "九",
+    "meanings": [
+      {
+        "meaning": "Nine",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "きゅう",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "く",
+        "type": null,
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "When a vocab is made up of a single kanji with no okurigana (hiragana attached to the kanji), it often has the same meaning as the kanji it's based off of. Same goes for the word <vocabulary>九</vocabulary>, as well. It has the same meaning as its kanji counterpart.",
+    "reading_mnemonic": "When a vocab is a single kanji and all alone like this, it's usually going to use the kun'yomi. Numbers are the exception, as you might already know. When they're alone with no okurigana they're the on'yomi reading, which you should already know from learning the kanji that makes up this word.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "numeral"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "It is nine miles to the gas station.",
+        "ja": "ガソリンスタンドまで九マイルです。"
+      },
+      {
+        "en": "Please open to page 9.",
+        "ja": "九ページをひらいてください。"
+      },
+      {
+        "en": "There are nine floors in this building.",
+        "ja": "このビルには九フロアあります。"
+      }
+    ],
+    "component_subject_ids": [
+      442
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "九",
+    "collocations": [
+      {
+        "ja": "九インチ",
+        "en": "nine inches"
+      },
+      {
+        "ja": "九ドル",
+        "en": "nine dollars"
+      },
+      {
+        "ja": "九セット",
+        "en": "nine sets"
+      }
+    ]
+  },
+  {
+    "id": 2472,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "九つ",
+    "meanings": [
+      {
+        "meaning": "Nine Things",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ここのつ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "This word follows the \"number of things\" pattern where there's a kanji for a number plus つ on the end. Whenever you see this, you know the word means \"____ things.\" Knowing that, as long as you know the kanji (which you do) you can figure out what number of things it is. For this one, it's the kanji for <kanji>nine</kanji> plus つ. So, this one is <vocabulary>nine things</vocabulary>.",
+    "reading_mnemonic": "Since all of the \"number of things\" words all follow the same pattern (number plus つ), you really just have to remember the part before the つ (and then remember that the つ is in all of these). All of the readings are the kun'yomi reading, which means we'll have to use a mnemonic to remember them (you know the on'yomi reading of the kanji portion).\n\nWhat thing do you have nine of? The <vocabulary>nine things</vocabulary> you have are nine <reading>cocono</reading>ts (ここの). As you can guess from the spelling, coconots are <em>not</em> coconuts. Think of them as… fake coconuts. Imagine yourself juggling nine coconots in the air. Try counting them as you do, arriving at nine things. Then arrange them into a square on the ground. Three coconots by three. Now you should remember how to read 九つ.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "numeral"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "There are nine mountains in this area.",
+        "ja": "このエリアに九つの山がある。"
+      },
+      {
+        "en": "I got nine donuts.",
+        "ja": "ドーナツを九つもらった。"
+      },
+      {
+        "en": "There are only three of us, but I accidentally ordered nine large beds.",
+        "ja": "三人しかいないのに、大きいベッドを九つもオーダーしてしまった。"
+      }
+    ],
+    "component_subject_ids": [
+      442
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "九つ",
+    "collocations": [
+      {
+        "ja": "九つ下",
+        "en": "nine years younger"
+      },
+      {
+        "ja": "九つ上",
+        "en": "nine years older"
+      },
+      {
+        "ja": "九つくらい",
+        "en": "nine or so"
+      },
+      {
+        "ja": "九つのグループ",
+        "en": "nine groups"
+      },
+      {
+        "ja": "九つの山",
+        "en": "nine mountains"
+      },
+      {
+        "ja": "九つのジャンル",
+        "en": "nine genres"
+      }
+    ]
+  },
+  {
+    "id": 2473,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "二",
+    "meanings": [
+      {
+        "meaning": "Two",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "に",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "When a vocab word is a single kanji without okurigana (hiragana attached to the kanji) it usually has the same meaning as the kanji it's spawned from. If you know the kanji meaning you'll also know the vocab meaning. It's <vocabulary>two</vocabulary>!",
+    "reading_mnemonic": "When a vocab is a single kanji and all alone like this, it's usually going to use the kun'yomi. Numbers are an exception to this though. Numbers use the on'yomi reading, which you've already learned by learning the kanji's reading! How nice!",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "numeral"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "The entry number is two.",
+        "ja": "エントリーナンバーは二です。"
+      },
+      {
+        "en": "The United States got points in both games.",
+        "ja": "二ゲームとも、アメリカにポイントが入った。"
+      },
+      {
+        "en": "Oh, my. We only have two meters of toilet paper left.",
+        "ja": "どうしよう。トイレットペーパーが二メートルしかないよ。"
+      }
+    ],
+    "component_subject_ids": [
+      441
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "二",
+    "collocations": [
+      {
+        "ja": "二パターン",
+        "en": "two patterns"
+      },
+      {
+        "ja": "二セント",
+        "en": "two cents"
+      },
+      {
+        "ja": "二ドル",
+        "en": "two dollars"
+      }
+    ]
+  },
+  {
+    "id": 2474,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "二つ",
+    "meanings": [
+      {
+        "meaning": "Two Things",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ふたつ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "This word follows the \"number of things\" pattern where there's a kanji for a number plus つ on the end. Whenever you see this, you know the word means \"____ things.\" Knowing that, as long as you know the kanji (which you do) you can figure out what number of things it is. For this one, it's the kanji for <kanji>two</kanji> plus つ. So, this one is <vocabulary>two things</vocabulary>.",
+    "reading_mnemonic": "Since all of the \"number of things\" words all follow the same pattern (number plus つ), you really just have to remember the part before the つ (and then remember that the つ is in all of these). All of the readings are the kun'yomi reading, which means we'll have to use a mnemonic to remember them (you know the on'yomi reading of the kanji portion). \n\nSo what thing do you have two of? The <vocabulary>two things</vocabulary> you have are 2-<reading>foo</reading>t <reading>ta</reading>cos (ふた). How lucky are you, that your two things are 2-foot tacos? Other people only have two foot-tacos... And trust me, you don't want to eat those.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "numeral"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "There are two buildings.",
+        "ja": "ビルが二つあります。"
+      },
+      {
+        "en": "Two melons went into the river.",
+        "ja": "メロンが二つ川に入った。"
+      },
+      {
+        "en": "Three of us shared two bowls of ramen.",
+        "ja": "二つのラーメンを三人でシェアした。"
+      }
+    ],
+    "component_subject_ids": [
+      441
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "二つ",
+    "collocations": [
+      {
+        "ja": "二つのグループ",
+        "en": "two groups"
+      },
+      {
+        "ja": "二つのタイプ",
+        "en": "two types"
+      },
+      {
+        "ja": "二つのパターン",
+        "en": "two patterns"
+      },
+      {
+        "ja": "二つ上",
+        "en": "two years older"
+      },
+      {
+        "ja": "二つとも",
+        "en": "both things"
+      },
+      {
+        "ja": "二つ下",
+        "en": "two years younger"
+      }
+    ]
+  },
+  {
+    "id": 2475,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "人",
+    "meanings": [
+      {
+        "meaning": "Person",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ひと",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "When a vocab is a single kanji all alone, it usually has the same meaning as its kanji parent. That goes for this vocab word as well. <kanji>Person</kanji> is <vocabulary>person</vocabulary>.",
+    "reading_mnemonic": "When a vocab is a single kanji and all alone like this, it's usually going to use the kun'yomi. Since you don't know the kun'yomi reading for this kanji yet, let's use a mnemonic to learn it.\n\nWhat does a <vocabulary>person</vocabulary> hate more than anything? They hate extreme <reading>heat</reading> (ひと). You can always put on more clothes to stay warm, but when the heat gets too high, you can only take off so much.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "This person is Koichi.",
+        "ja": "この人がコウイチです。"
+      },
+      {
+        "en": "Is that person a cleaning person?",
+        "ja": "あの人はクリーニングの人ですか？"
+      },
+      {
+        "en": "There were many people on Mt. Fuji.",
+        "ja": "ふじ山の上には、たくさん人がいましたよ。"
+      }
+    ],
+    "component_subject_ids": [
+      444
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "人",
+    "collocations": [
+      {
+        "ja": "あそこの人",
+        "en": "the person over there"
+      },
+      {
+        "ja": "ほとんどの人",
+        "en": "most people"
+      },
+      {
+        "ja": "たくさんの人",
+        "en": "many people"
+      },
+      {
+        "ja": "人がいない",
+        "en": "there are no people"
+      },
+      {
+        "ja": "人がいる",
+        "en": "there are people"
+      },
+      {
+        "ja": "人がいい",
+        "en": "good-natured"
+      },
+      {
+        "ja": "人それぞれ",
+        "en": "each to their own"
+      }
+    ]
+  },
+  {
+    "id": 2476,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "二人",
+    "meanings": [
+      {
+        "meaning": "Two People",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Pair",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Couple",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Two Persons",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ふたり",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "When you have <kanji>two</kanji> and <kanji>person</kanji> and then put them together, what do you get? You get a <vocabulary>pair</vocabulary> or <vocabulary>two people</vocabulary>.",
+    "reading_mnemonic": "The reading for this word is quite strange. If you know 二つ's reading, you can use that to remember the 二 part (ふた). But, the り that is the 人 is a total exception, something you won't see too often (though you may have seen it in 一人). If you can use the reading of 一人 (aka if you've learned it already) then definitely use that. If not, do your best to remember the reading on your own. It's a strange one that doesn't connect to much else.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "This apartment is too big for two people.",
+        "ja": "このアパートは二人には大きい。"
+      },
+      {
+        "en": "Those two people are badminton doubles partners.",
+        "ja": "あの二人はバドミントンのダブルスのパートナーです。"
+      },
+      {
+        "en": "Why did you eat it alone when I ordered a cake for the two of us?",
+        "ja": "せっかく二人のためにオーダーしたケーキなのに、なんで一人でたべちゃったの？"
+      }
+    ],
+    "component_subject_ids": [
+      441,
+      444
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "二人",
+    "collocations": [
+      {
+        "ja": "二人のむすめ",
+        "en": "two daughters, the couple's daughter"
+      },
+      {
+        "ja": "二人のむすこ",
+        "en": "two sons, the couple's son"
+      },
+      {
+        "ja": "二人のため",
+        "en": "for the two people, for the two of us"
+      },
+      {
+        "ja": "二人きり",
+        "en": "just the two of them, just the two of us"
+      },
+      {
+        "ja": "二人いっしょ",
+        "en": "two of them together, two of us together"
+      },
+      {
+        "ja": "二人づつ",
+        "en": "two by two people"
+      }
+    ]
+  },
+  {
+    "id": 2477,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "一人",
+    "meanings": [
+      {
+        "meaning": "Alone",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "One Person",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ひとり",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "When there's <kanji>one</kanji> <kanji>person</kanji>, what are they? Well, they're either just going to be simply <vocabulary>one person</vocabulary> or <vocabulary>alone</vocabulary>.",
+    "reading_mnemonic": "The reading for this vocab doesn't follow any rules you learned previously. It's an exception, which means you have to learn the reading separately too. Spend a few moments trying to remember this word, look away for 10 seconds, and then try to recall its reading. Could you do it? Try again, this time in thirty seconds. Did you do it again? Okay, go ahead and move on. You may know it now, though you'll need to recall it again in the next 5-10 minutes if you want to remember it for good.\n\nAlternatively, if you know the reading for the vocab word 一つ (in the same level as this word), you can know that it uses the same reading!",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I went to karaoke alone.",
+        "ja": "一人でカラオケにいきました。"
+      },
+      {
+        "en": "I'm by myself, so I'm fine with a counter seat.",
+        "ja": "一人なので、カウンターでもいいですよ。"
+      },
+      {
+        "en": "For the first time, I went for a drive alone.",
+        "ja": "はじめて一人でドライブにいった。"
+      }
+    ],
+    "component_subject_ids": [
+      440,
+      444
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "一人",
+    "collocations": [
+      {
+        "ja": "一人でいる",
+        "en": "to be by oneself"
+      },
+      {
+        "ja": "一人でできる",
+        "en": "to be able to do something alone"
+      },
+      {
+        "ja": "一人でする",
+        "en": "to do something alone"
+      },
+      {
+        "ja": "一人の人",
+        "en": "one person"
+      },
+      {
+        "ja": "一人の力",
+        "en": "the strength of one person"
+      },
+      {
+        "ja": "一人の女",
+        "en": "one woman"
+      }
+    ]
+  },
+  {
+    "id": 2480,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "入る",
+    "meanings": [
+      {
+        "meaning": "To Enter",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Go In",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "はいる",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "This vocab word has okurigana, which is the hiragana part that comes after the kanji. When a vocab's okurigana makes an \"う/oo\" sound (in this case, we have a る), it's often going to be a verb. So in this case, the kanji 入 is <kanji>enter</kanji>. The vocab 入る is <vocabulary>to enter</vocabulary>. We're just taking the kanji and using it in a verb! ",
+    "reading_mnemonic": "When a vocab is a single kanji with okurigana, chances are it's going to be the kun'yomi reading, which you don't usually learn in the kanji (you usually learn the on'yomi reading). So, let's learn the kun'yomi reading for this word using its meaning.\n\nWhen you <vocabulary>enter</vocabulary> the room, what do you do? You say \"<reading>Hi</reading>\" (はい) to everyone to the point of absurdity. \"Hi there. Oh hi Frank. Oh hi there Susan. Oh hi there lamp.\"",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "intransitive verb",
+      "godan verb"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Jenny will go to an international school soon.",
+        "ja": "ジェニーはもうすぐインターナショナルスクールに入る。"
+      },
+      {
+        "en": "Michael went into karaoke alone.",
+        "ja": "マイケルは一人でカラオケに入った。"
+      },
+      {
+        "en": "I joined the ski club.",
+        "ja": "スキーのクラブに入ったんです。"
+      }
+    ],
+    "component_subject_ids": [
+      445
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "入る",
+    "collocations": [
+      {
+        "ja": "プールに入る",
+        "en": "to get into the pool"
+      },
+      {
+        "ja": "コンビニに入る",
+        "en": "to go into a convenience store"
+      },
+      {
+        "ja": "うちに入る",
+        "en": "to go inside"
+      },
+      {
+        "ja": "ひびが入る",
+        "en": "to crack"
+      },
+      {
+        "ja": "人が入る",
+        "en": "people enter"
+      },
+      {
+        "ja": "力が入る",
+        "en": "to be filled with strength"
+      }
+    ]
+  },
+  {
+    "id": 2482,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "八",
+    "meanings": [
+      {
+        "meaning": "Eight",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "はち",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "When a vocab is a single kanji it usually steals its meaning from its kanji as well. Same goes for this vocab word. It means <vocabulary>eight</vocabulary>.",
+    "reading_mnemonic": "When a vocab is a single kanji and all alone like this, it's usually going to use the kun'yomi. But, because this is a number (exception) it uses the on'yomi instead, meaning you already know the reading from when you learned the kanji!",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "numeral"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "This is an eight-page essay.",
+        "ja": "これは八ページのエッセイです。"
+      },
+      {
+        "en": "There are only eight rolls of toilet paper.",
+        "ja": "トイレットペーパーが八ロールしかない。"
+      },
+      {
+        "en": "Dad is an eight-ton truck driver.",
+        "ja": "パパは八トントラックのドライバーなんです。"
+      }
+    ],
+    "component_subject_ids": [
+      446
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "八",
+    "collocations": [
+      {
+        "ja": "八人",
+        "en": "eight people"
+      },
+      {
+        "ja": "八ミリ",
+        "en": "eight millimeters"
+      },
+      {
+        "ja": "八メートル",
+        "en": "eight meters"
+      }
+    ]
+  },
+  {
+    "id": 2483,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "八つ",
+    "meanings": [
+      {
+        "meaning": "Eight Things",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "やっつ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "This word follows the \"number of things\" pattern where there's a kanji for a number plus つ on the end. Whenever you see this, you know the word means \"____ things.\" Knowing that, as long as you know the kanji (which you do) you can figure out what number of things it is. For this one, it's the kanji for <kanji>eight</kanji> plus つ. So, this one is <vocabulary>eight things</vocabulary>.",
+    "reading_mnemonic": "Since all the \"number of things\" words follow the same pattern (number + つ), you just have to remember the part before the つ. All their readings use kun'yomi. So far you've only seen the on'yomi reading for this kanji though, so here's a mnemonic to help you remember it:\n\nCan you think of <vocabulary>eight things</vocabulary> that start with the sound \"ya\"? <reading>Yah</reading> (や), you can. Try listing them out loud. Even if you don't manage it, you'll remember the connection between eight and \"ya.\" \n\nOh, and see that small っ in the middle of the reading (やっつ)? It puts a little emphasis on the consonant that follows it, like <em>yattttttsu</em>. OK, not that much emphasis. More like <em>yattsu</em>.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "numeral"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "This curry has eight potatoes in it.",
+        "ja": "このカレーにはじゃがいもが八つ入っています。"
+      },
+      {
+        "en": "There are eight KitKats in my mouth.",
+        "ja": "キットカットが八つ、口に入ってます。"
+      },
+      {
+        "en": "My grandma has eight accounts on Instagram alone.",
+        "ja": "うちのおばあちゃんはインスタグラムだけで八つもアカウントをもってるんだ。"
+      }
+    ],
+    "component_subject_ids": [
+      446
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "八つ",
+    "collocations": [
+      {
+        "ja": "八つの山",
+        "en": "eight mountains"
+      },
+      {
+        "ja": "八つのキーワード",
+        "en": "eight keywords"
+      },
+      {
+        "ja": "八つのタイプ",
+        "en": "eight types"
+      }
+    ]
+  },
+  {
+    "id": 2484,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "力",
+    "meanings": [
+      {
+        "meaning": "Power",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Strength",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Ability",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ちから",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "When a vocab word is made up of a single kanji and that's it, it almost always takes the meaning from its parent kanji. So, this vocab word also means <vocabulary>power</vocabulary>.",
+    "reading_mnemonic": "When a vocab is a single kanji and all alone like this, it usually uses the kun'yomi reading. You didn't learn the kun'yomi reading with the kanji, so for this vocab word, we'll use a mnemonic:\n\nThe martial art that requires the most <vocabulary>power</vocabulary> is <reading>chee</reading>se <reading>kara</reading>te (ちから). Practitioners of cheese karate channel all their power into karate chopping large blocks of cheese. Cheese doesn't break as easily as bricks or tiles, so this actually requires a lot of <vocabulary>strength</vocabulary> and <vocabulary>ability</vocabulary> to do well.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "The size of the forces is different.",
+        "ja": "力の大きさが、ちがう。"
+      },
+      {
+        "en": "At my house, my mom has a lot of power.",
+        "ja": "うちではママが大きな力をもってるんですよ。"
+      },
+      {
+        "en": "I want to relax, but I somehow get tense.",
+        "ja": "リラックスしたいのに、どうしても力が入ってしまう。"
+      }
+    ],
+    "component_subject_ids": [
+      447
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "力",
+    "collocations": [
+      {
+        "ja": "力がつく",
+        "en": "to gain strength"
+      },
+      {
+        "ja": "力が入る",
+        "en": "to be filled with strength"
+      },
+      {
+        "ja": "力がある",
+        "en": "to be strong"
+      },
+      {
+        "ja": "力をつける",
+        "en": "to build up strength, to acquire ability"
+      },
+      {
+        "ja": "力をいれる",
+        "en": "to put in effort"
+      },
+      {
+        "ja": "力をもらう",
+        "en": "to get strength"
+      },
+      {
+        "ja": "みんなの力",
+        "en": "everyone's power"
+      },
+      {
+        "ja": "人の力",
+        "en": "people's strength, people's ability"
+      },
+      {
+        "ja": "一人一人の力",
+        "en": "the power of each person"
+      }
+    ]
+  },
+  {
+    "id": 2485,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "十",
+    "meanings": [
+      {
+        "meaning": "Ten",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "じゅう",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "When a vocab is alone like this with no okurigana (hiragana attached to the kanji) it tends to steal its meaning from the kanji it came from. That means this vocab word also means <vocabulary>ten</vocabulary>.",
+    "reading_mnemonic": "When a vocab is alone and consists of a single kanji like this, usually it uses the kun'yomi reading for the kanji. But, numbers are an exception and they use the on'yomi reading (which you learned when you learned the kanji). That means you know that this word's reading is <reading>じゅう</reading> already.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "numeral"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Ten grams of butter, please.",
+        "ja": "バターを十グラム下さい。"
+      },
+      {
+        "en": "I'll count to ten. One, two, three...",
+        "ja": "十までカウントするよ。一、二、三..."
+      },
+      {
+        "en": "At the river, I flew a kite up to ten meters high.",
+        "ja": "川で、たこを十メートルまで上げた。"
+      }
+    ],
+    "component_subject_ids": [
+      448
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "十",
+    "collocations": [
+      {
+        "ja": "十マイル",
+        "en": "ten miles"
+      },
+      {
+        "ja": "十リットル",
+        "en": "ten liters"
+      },
+      {
+        "ja": "十ドル",
+        "en": "ten dollars"
+      }
+    ]
+  },
+  {
+    "id": 2486,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "三",
+    "meanings": [
+      {
+        "meaning": "Three",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "さん",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "When a vocab is a single kanji and alone like this, it usually steals its meaning from the parent kanji. That goes for this word too, making the meaning of this word <vocabulary>three</vocabulary>.",
+    "reading_mnemonic": "When a vocab is a single kanji and all alone like this, it's usually going to use the kun'yomi. Numbers are an exception, though, and use the on'yomi reading. You learned the on'yomi reading when you learned this kanji, so you already know that the reading for this vocab is <reading>さん</reading>.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "numeral"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "It's three dollars.",
+        "ja": "三ドルです。"
+      },
+      {
+        "en": "Up to the first three lessons is a trial.",
+        "ja": "はじめの三レッスンまではトライアルです。"
+      },
+      {
+        "en": "There are three types of this kitchen model.",
+        "ja": "このキッチンには三タイプあります。"
+      }
+    ],
+    "component_subject_ids": [
+      449
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "三",
+    "collocations": [
+      {
+        "ja": "三チーム",
+        "en": "three teams"
+      },
+      {
+        "ja": "三パック",
+        "en": "three packs"
+      },
+      {
+        "ja": "三グラム",
+        "en": "three grams"
+      }
+    ]
+  },
+  {
+    "id": 2487,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "三つ",
+    "meanings": [
+      {
+        "meaning": "Three Things",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "みっつ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "This word follows the \"number of things\" pattern where there's a kanji for a number plus つ on the end. Whenever you see this, you know the word means \"____ things.\" Knowing that, as long as you know the kanji (which you do) you can figure out what number of things it is. For this one, it's the kanji for <kanji>three</kanji> plus つ. So, this one is <vocabulary>three things</vocabulary>.",
+    "reading_mnemonic": "Since all of the \"number of things\" words all follow the same pattern (number plus つ), you really just have to remember the part before the つ (and then remember that the つ is in all of these). All of the readings are the kun'yomi reading, which means we'll have to use a mnemonic to remember them (you know the on'yomi reading of the kanji portion).\n\nWhat thing do you have three of? The <vocabulary>three things</vocabulary> that you have are actually three versions of yourself. \"Who is the real one?\" you ask yourself. \"It's <reading>me</reading>!\" \"Wait, no, it's <reading>me</reading>!\" Just remember that there are three of you, and they're all saying \"me me me me me\" to try and prove that they're the real you.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "numeral"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "This suitcase can fit three melons.",
+        "ja": "このスーツケースにはメロンが三つ入る。"
+      },
+      {
+        "en": "You can fit three balls in here.",
+        "ja": "ここにボールを三つ入るよ。"
+      },
+      {
+        "en": "I ordered three cheeseburgers, and I will eat all three of them by myself.",
+        "ja": "チーズバーガーを三つオーダーしたけど、一人で三つたべます。"
+      }
+    ],
+    "component_subject_ids": [
+      449
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "三つ",
+    "collocations": [
+      {
+        "ja": "三つのグループ",
+        "en": "three groups"
+      },
+      {
+        "ja": "三つのポイント",
+        "en": "three points"
+      },
+      {
+        "ja": "三つのタイプ",
+        "en": "three types"
+      }
+    ]
+  },
+  {
+    "id": 2488,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "三人",
+    "meanings": [
+      {
+        "meaning": "Three People",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Three Persons",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "さんにん",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "You have the kanji for <kanji>three</kanji> and <kanji>person</kanji>. Common sense will tell you what this word is. It's <vocabulary>three people</vocabulary>.",
+    "reading_mnemonic": "This is a jukugo (kanji compound) word, which usually means on'yomi readings from the kanji. Since 人 has two on'yomi readings, here's a mnemonic to help you remember which one to use:\n\nApparently, there are <vocabulary>three people</vocabulary> working as <reading>San</reading>ta-san at <reading>Nin</reading>tendo (さんにん)! It's a big company, so obviously they need three Santas.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I have three roommates.",
+        "ja": "三人のルームメイトがいます。"
+      },
+      {
+        "en": "Is there a table for three?",
+        "ja": "三人のテーブルありますか？"
+      },
+      {
+        "en": "Nicholas Cage, Keanu Reeves, and Tom Cruise. Out of these three, who's your type?",
+        "ja": "ニコラス・ケイジ、キアヌ・リーブス、トム・クルーズ。この三人で、だれがタイプ？"
+      }
+    ],
+    "component_subject_ids": [
+      449,
+      444
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "三人",
+    "collocations": [
+      {
+        "ja": "三人のおじさん",
+        "en": "three middle-aged men"
+      },
+      {
+        "ja": "三人のため",
+        "en": "for the three people, for the three of us"
+      },
+      {
+        "ja": "三人のランナー",
+        "en": "three runners"
+      }
+    ]
+  },
+  {
+    "id": 2489,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "上",
+    "meanings": [
+      {
+        "meaning": "Above",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Up",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Over",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "うえ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "When a vocab word is a single kanji and alone, it tends to steal the meaning from the kanji. Same goes for this one too. It means <vocabulary>above</vocabulary> or <vocabulary>up</vocabulary>.",
+    "reading_mnemonic": "When a vocab is a single kanji and all alone like this, it's usually going to use the kun'yomi. Since you learned the on'yomi reading of the kanji, we'll need to use a mnemonic to learn the reading of this vocabulary word. \n\n<vocabulary>Above</vocabulary> you is a huge weight. You're holding it up and struggling (it's heavy!). You look up and try to crane your neck to see how much it <reading>weigh</reading>s (うえ), but you can't see the numbers on the side of it. How long can you hold it above your head like this?",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "suffix"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I want to do yoga on top of a mountain.",
+        "ja": "山の上でヨガをしたいね。"
+      },
+      {
+        "en": "There is a kitchen on the floor above.",
+        "ja": "上のフロアにキッチンがあります。"
+      },
+      {
+        "en": "There is a loft above the living room.",
+        "ja": "リビングルームの上にロフトがあります。"
+      }
+    ],
+    "component_subject_ids": [
+      450
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "上",
+    "collocations": [
+      {
+        "ja": "上にある",
+        "en": "to be on top, to be upstairs"
+      },
+      {
+        "ja": "上にいる",
+        "en": "to be upstairs"
+      },
+      {
+        "ja": "上におく",
+        "en": "to put on top"
+      },
+      {
+        "ja": "テーブルの上",
+        "en": "on the table"
+      },
+      {
+        "ja": "ベッドの上",
+        "en": "on the bed"
+      },
+      {
+        "ja": "人の上",
+        "en": "superior to other people"
+      },
+      {
+        "ja": "上の二つ",
+        "en": "the top two"
+      },
+      {
+        "ja": "上のレベル",
+        "en": "the level above"
+      },
+      {
+        "ja": "上の人",
+        "en": "superior, person who lives upstairs"
+      }
+    ]
+  },
+  {
+    "id": 2490,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "上げる",
+    "meanings": [
+      {
+        "meaning": "To Lift Something",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Raise Something",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Increase Something",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "あげる",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "This word consists of kanji with hiragana attached. Because the hiragana ends with an う sound, you know this word is a verb. The kanji itself means <kanji>above</kanji> and this verb is related to that meaning. It means <vocabulary>to lift something</vocabulary> or <vocabulary>to raise something</vocabulary>. It's a transitive verb, meaning that you do something to something else. You raise something. Like your hands!",
+    "reading_mnemonic": "Since this word has okurigana (hiragana attached to the kanji) you know that it's probably going to use the kun'yomi reading, which you didn't learn with the kanji. Here's a mnemonic to help you:\n\nWhen you want <vocabulary>to lift something</vocabulary>, you always shout \"<reading>Ah</reading> (あ)!\" to get the extra power you need. Especially when you want to lift something over your head. Go ahead, try it now. Lift something up and shout \"Ah!\" Makes you feel powerful, right? ",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "transitive verb",
+      "ichidan verb"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I lift a large blanket up to the loft.",
+        "ja": "大きいブランケットをロフトに上げる。"
+      },
+      {
+        "en": "\"Should I turn up the volume on the speaker?\" \"Yeah.\"",
+        "ja": "「スピーカーのボリューム、上げる？」「うん。」"
+      },
+      {
+        "en": "What can I do to raise Pikachu's level?",
+        "ja": "ピカチュウのレベルを上げるには、どうしたらいいですか？"
+      }
+    ],
+    "component_subject_ids": [
+      450
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "上げる",
+    "collocations": [
+      {
+        "ja": "スピードを上げる",
+        "en": "to increase speed"
+      },
+      {
+        "ja": "モチベーションを上げる",
+        "en": "to increase motivation"
+      },
+      {
+        "ja": "レベルを上げる",
+        "en": "to raise the level"
+      }
+    ]
+  },
+  {
+    "id": 2493,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "下",
+    "meanings": [
+      {
+        "meaning": "Below",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Under",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Beneath",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Down",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "した",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "When a vocab is a single kanji with no okurigana (that's hiragana attached to the kanji) it tends to steal the meaning of the kanji it comes from. So, this one is <vocabulary>below</vocabulary> or <vocabulary>under</vocabulary>.",
+    "reading_mnemonic": "When a vocab is a single kanji and is alone it tends to use the kun'yomi reading. You learned the on'yomi reading for this kanji, so now it's time to learn the kun'yomi reading to learn this vocabulary word.\n\nWhat's <vocabulary>below</vocabulary> you? What's below your foot? Oh no. The worst thing possible: It's <reading>した</reading>.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Oh, there's a hamster under the table!",
+        "ja": "あ、テーブルの下にハムスターがいる！"
+      },
+      {
+        "en": "Please come downstairs.",
+        "ja": "下のフロアに、きてください。"
+      },
+      {
+        "en": "There's a large restaurant down the mountain.",
+        "ja": "山の下に大きいレストランがあるよ。"
+      }
+    ],
+    "component_subject_ids": [
+      451
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "下",
+    "collocations": [
+      {
+        "ja": "ベッドの下",
+        "en": "under the bed"
+      },
+      {
+        "ja": "ページの下",
+        "en": "bottom of the page"
+      },
+      {
+        "ja": "テーブルの下",
+        "en": "under the table"
+      },
+      {
+        "ja": "下にある",
+        "en": "to be under, to be downstairs"
+      },
+      {
+        "ja": "下にいる",
+        "en": "to be under, to be downstairs"
+      },
+      {
+        "ja": "下におく",
+        "en": "to put something under something, to put something on the ground"
+      },
+      {
+        "ja": "下のほう",
+        "en": "the lower part"
+      },
+      {
+        "ja": "下のイメージ",
+        "en": "the image below"
+      },
+      {
+        "ja": "下のグラフ",
+        "en": "the graph below"
+      }
+    ]
+  },
+  {
+    "id": 2495,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "下げる",
+    "meanings": [
+      {
+        "meaning": "To Lower Something",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Hang Something",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "さげる",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "This word consists of kanji with hiragana attached. Because the hiragana ends with an う sound, you know this word is a verb. The kanji itself means <kanji>below</kanji> so the verb version of that is when you put something below you. It's <vocabulary>to lower something</vocabulary>. It can also mean <vocabulary>to hang something</vocabulary>, such as a lamp from the ceiling.\n\nThis is a transitive verb, which means that the verb is done by one entity onto another. In other words, you lower <i>something</i>. Like your impossibly high expectations for yourself. Take it easy!",
+    "reading_mnemonic": "Since this word has okurigana (hiragana attached to the kanji) you know that it's probably going to be the kun'yomi reading, which you didn't learn with the kanji. Here's a mnemonic to help you:\n\nYou want <vocabulary>to lower something</vocabulary>. In this case, it's a tree, so you need a <reading>saw</reading> (さ). Lower the tree to the ground gently while you slowly saw it down!",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "transitive verb",
+      "ichidan verb"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Lower the lever as hard as you can!",
+        "ja": "力いっぱいレバーを下げて！"
+      },
+      {
+        "en": "Let's lower it one level.",
+        "ja": "一つレベルを下げよう。"
+      },
+      {
+        "en": "Oh, this rope is perfect for hanging bacon.",
+        "ja": "あっ、このロープ、ベーコンを下げるのにちょうどいい。"
+      }
+    ],
+    "component_subject_ids": [
+      451
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "下げる",
+    "collocations": [
+      {
+        "ja": "ボリュームを下げる",
+        "en": "to lower the volume"
+      },
+      {
+        "ja": "コストを下げる",
+        "en": "to lower the cost"
+      },
+      {
+        "ja": "レベルを下げる",
+        "en": "to lower the level"
+      }
+    ]
+  },
+  {
+    "id": 2496,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "下さい",
+    "meanings": [
+      {
+        "meaning": "Please Give Me",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Please",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ください",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "You know that the kanji 下 means <kanji>down</kanji>, and さい sounds like the word \"sigh.\" You need to ask someone for something, so you look down, sigh, and say <vocabulary>please give me</vocabulary> that thing. You're ashamed that you have to ask. But you still need it. <vocabulary>Please</vocabulary>, please give it to me!\n\nYou only use this kanji version of ください when asking for something, which is why this is \"please give me.\" If you're just saying \"please,\" you don't need the kanji at all!",
+    "reading_mnemonic": "The reading for 下 here is one you haven't learned. Just think about how it kind of sounds like you're saying <vocabulary>please</vocabulary>, <reading>could I</reading> (くだ) have this thing? Pretty please, could I have it? \n\nAlternatively, if you already knew the word ください beforehand, this shouldn't be too hard!",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "expression"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "A miso ramen, please.",
+        "ja": "みそラーメン下さい。"
+      },
+      {
+        "en": "May I have seven apples?",
+        "ja": "りんごを七つ下さい。"
+      },
+      {
+        "en": "Please, give me some help.",
+        "ja": "どうか、力を下さい。"
+      }
+    ],
+    "component_subject_ids": [
+      451
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "下さい",
+    "collocations": [
+      {
+        "ja": "メールを下さい",
+        "en": "please email me"
+      },
+      {
+        "ja": "それを下さい",
+        "en": "please give me that one"
+      },
+      {
+        "ja": "アドバイスを下さい",
+        "en": "please give me advice"
+      }
+    ]
+  },
+  {
+    "id": 2497,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "口",
+    "meanings": [
+      {
+        "meaning": "Mouth",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "くち",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "When a vocab is made up of a single kanji with no okurigana (hiragana attached to the kanji) it's generally going to have the same meaning as the kanji it came from. From that, you know this word's meaning is <vocabulary>mouth</vocabulary>.",
+    "reading_mnemonic": "When a vocab is a single kanji and all alone like this, it's usually going to use the kun'yomi, which you did not learn from learning the kanji. To remember this word, you should use a mnemonic. With your <vocabulary>mouth</vocabulary>, make a \"<reading>kuchi</reading> kuchi kou\" (くち) sound. Go ahead, make it. Focus on your mouth and try to imagine each shape it makes while zooming in on it. You're talking to a baby, which is why you're making all these ridiculous noises. Also, instead of \"coo\" at the end, you're saying \"kou,\" because that's the reading of the kanji (こう).\n\nくちくちこう！くちくちこう！ Sounds like something from Arrested Development, actually.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "There is some sauce on your mouth.",
+        "ja": "口にソースがついていますよ。"
+      },
+      {
+        "en": "Please put this in your mouth.",
+        "ja": "これを口に入れてください。"
+      },
+      {
+        "en": "The mouth of this plastic bottle is too large.",
+        "ja": "このペットボトルは口が大きすぎる。"
+      },
+      {
+        "en": "If you don't take good care of your mouth, you won't have much luck with women.",
+        "ja": "ちゃんと口のケアをしないと、女にモテないだろ。"
+      }
+    ],
+    "component_subject_ids": [
+      452
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "口",
+    "collocations": [
+      {
+        "ja": "口にくわえる",
+        "en": "to put something in one's mouth"
+      },
+      {
+        "ja": "口に入る",
+        "en": "to enter one's mouth, to get something in one's mouth"
+      },
+      {
+        "ja": "口にする",
+        "en": "to mention, to eat, to drink"
+      },
+      {
+        "ja": "口をそろえる",
+        "en": "to protest in chorus, to speak in unison"
+      },
+      {
+        "ja": "口をあける",
+        "en": "to open one's mouth"
+      },
+      {
+        "ja": "口をひらく",
+        "en": "to open one's mouth to speak"
+      },
+      {
+        "ja": "ワニの口",
+        "en": "crocodile's mouth"
+      },
+      {
+        "ja": "バッグの口",
+        "en": "the opening of a bag"
+      },
+      {
+        "ja": "ペットボトルの口",
+        "en": "the mouth of a plastic bottle"
+      },
+      {
+        "ja": "口のまわり",
+        "en": "around one's mouth"
+      },
+      {
+        "ja": "口のケア",
+        "en": "oral care"
+      },
+      {
+        "ja": "口のトラブル",
+        "en": "oral problems"
+      }
+    ]
+  },
+  {
+    "id": 2498,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "入り口",
+    "meanings": [
+      {
+        "meaning": "Entrance",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "いりぐち",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <kanji>mouth</kanji> that you <kanji>enter</kanji> is an <vocabulary>entrance</vocabulary>.",
+    "reading_mnemonic": "This word is really two separate words put together to form one, so let's look at it in two parts:\n\nThe kanji 入 has り attached to it as okurigana (hiragana that comes after a kanji), so you can bet that 入り will use a kun'yomi reading for the kanji. You haven't learned this reading yet, so here's a mnemonic to help you:\n\nThe <vocabulary>entrance</vocabulary> you're going through is really <reading>eerie</reading> (いり). It has cobwebs and creepy figures carved into it, and it just gives you a really eerie feeling.\n\nSince 入り uses the kun'yomi, you can guess that 口 will follow suit. You learned this reading with the vocabulary, but the く in くち changes to ぐ due to something called rendaku. Think of it as an eerie entrance into the <reading>Gucci</reading> (ぐち) store.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Where is the entrance?",
+        "ja": "入り口は、どこ？"
+      },
+      {
+        "en": "There are three entrances.",
+        "ja": "入り口が三つあります。"
+      },
+      {
+        "en": "First, tell me the size of the entryway door of your apartment.",
+        "ja": "まず、あなたのアパートの入り口のドアの大きさをおしえて。"
+      }
+    ],
+    "component_subject_ids": [
+      445,
+      452
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "入り口",
+    "collocations": [
+      {
+        "ja": "トンネルの入り口",
+        "en": "entrance to the tunnel"
+      },
+      {
+        "ja": "ビルの入り口",
+        "en": "entrance to the building"
+      },
+      {
+        "ja": "ホテルの入り口",
+        "en": "entrance to the hotel"
+      },
+      {
+        "ja": "入り口にある",
+        "en": "to be at the entrance"
+      },
+      {
+        "ja": "入り口におく",
+        "en": "to put something at the entrance"
+      },
+      {
+        "ja": "入り口にいる",
+        "en": "to be at the entrance"
+      },
+      {
+        "ja": "入り口の一つ",
+        "en": "one of the entrances"
+      },
+      {
+        "ja": "入り口のドア",
+        "en": "entrance door"
+      },
+      {
+        "ja": "入り口の人",
+        "en": "the person at the entrance"
+      }
+    ]
+  },
+  {
+    "id": 2499,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "大きい",
+    "meanings": [
+      {
+        "meaning": "Big",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Large",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "おおきい",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "This is the adjective form of <kanji>big</kanji>. It has the same meaning, though it is a word for describing. Words that end with い are often adjectives, remember that for future words as well. So, as long as you know the meaning of this kanji, you can transfer that to the meaning of this word. It's the adjective <vocabulary>big</vocabulary>, or <vocabulary>large</vocabulary>.",
+    "reading_mnemonic": "What do you do when you see something really, really <vocabulary>big</vocabulary>? You say <reading>おお</reading> because you can't believe your eyes. Imagine something really large and say おお out loud to help seal the memory in that brain of yours.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "い adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "A large melon, please.",
+        "ja": "大きいメロンを下さい。"
+      },
+      {
+        "en": "These sandals are too big.",
+        "ja": "このサンダルは大きすぎる。"
+      },
+      {
+        "en": "Does this come in a larger size?",
+        "ja": "これよりも大きいサイズありますか？"
+      }
+    ],
+    "component_subject_ids": [
+      453
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "大きい",
+    "collocations": [
+      {
+        "ja": "大きいヌイグルミ",
+        "en": "a big stuffed animal"
+      },
+      {
+        "ja": "大きいサイズ",
+        "en": "a large size"
+      },
+      {
+        "ja": "大きいレモン",
+        "en": "a big lemon"
+      },
+      {
+        "ja": "サイズが大きい",
+        "en": "the size is large"
+      },
+      {
+        "ja": "メリットが大きい",
+        "en": "the benefits are great"
+      },
+      {
+        "ja": "リスクが大きい",
+        "en": "the risk is high"
+      }
+    ]
+  },
+  {
+    "id": 2500,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "大きさ",
+    "meanings": [
+      {
+        "meaning": "Size",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "おおきさ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "In Japanese, さ on the end of a word is often the equivalent of \"-ness\" in English. In other words, if you replace the い on the end of an い-adjective with さ, you have a noun. In this case, the adjective is 大きい (big) and the noun 大きさ means \"bigness\", aka <vocabulary>size</vocabulary>.",
+    "reading_mnemonic": "When a vocab has okurigana (hiragana attached to the kanji) it is probably going to be the kun'yomi reading. Since you learned the on'yomi reading with the kanji 大, we'll have to use a mnemonic to remember this word.\n\nWhen you saw the size of (pick something surprising), you said \"<reading>おお</reading>*#$@!\" Really imagine something surprising. Say the おお part out loud, as well. Think about the size of whatever you're looking at, too, and how <vocabulary>big</vocabulary> it is.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "These sandals are size 28 cm.",
+        "ja": "このサンダルの大きさは、28センチです。"
+      },
+      {
+        "en": "What surprised me about the United States? The size of the drinks.",
+        "ja": "アメリカでビックリしたこと？それはドリンクの大きさですよ。"
+      },
+      {
+        "en": "This chest freezer is big enough for two people or so.",
+        "ja": "このチェストフリーザーは二人くらい入る大きさですよ。"
+      }
+    ],
+    "component_subject_ids": [
+      453
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "大きさ",
+    "collocations": [
+      {
+        "ja": "ベッドの大きさ",
+        "en": "the size of the bed"
+      },
+      {
+        "ja": "スーツケースの大きさ",
+        "en": "the size of the suitcase"
+      },
+      {
+        "ja": "アメリカの大きさ",
+        "en": "the size of the USA"
+      }
+    ]
+  },
+  {
+    "id": 2501,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "大した",
+    "meanings": [
+      {
+        "meaning": "Great",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Considerable",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Important",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Big Deal",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "たいした",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "した is the past tense form of する (which means \"to do\"). So, essentially this word is \"did big.\" What is something that \"did big\"? It's something that's <vocabulary>great</vocabulary> or <vocabulary>considerable</vocabulary>.",
+    "reading_mnemonic": "The reading for the 大 part is actually the on'yomi reading you learned when learning this kanji. Since 大 has two on'yomi readings, here's a mnemonic to help you remember which one to use:\n\nWhen something's <vocabulary>great</vocabulary> and <vocabulary>important</vocabulary>, you'd better wear a <reading>tie</reading> (たい) for it. No showing up without a tie to anything that's a <vocabulary>big deal</vocabulary>, okay?",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "It's no big deal.",
+        "ja": "大したことじゃないよ。"
+      },
+      {
+        "en": "What!? Koichi's entering the major league? That's a big deal!",
+        "ja": "えっ！？コウイチが、メジャーリーグに入る？ それは、大したものだ！"
+      },
+      {
+        "en": "She had considerable nerve, dumping me.",
+        "ja": "このオレをふるなんて、大した女だったよ。"
+      }
+    ],
+    "component_subject_ids": [
+      453
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "大した",
+    "collocations": [
+      {
+        "ja": "大したことはない",
+        "en": "not a big deal"
+      },
+      {
+        "ja": "大した女だ",
+        "en": "she's a great woman, you're a great woman"
+      },
+      {
+        "ja": "大したものだ",
+        "en": "quite a feat"
+      }
+    ]
+  },
+  {
+    "id": 2502,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "大人",
+    "meanings": [
+      {
+        "meaning": "Adult",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Mature",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "おとな",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "This word combines <kanji>big</kanji> and <kanji>person</kanji>. If you're a child, how do you think of adults? You just think of them like big people. That's why this combination of kanji means <vocabulary>adult</vocabulary>, and when used like an adjective, it means <vocabulary>mature</vocabulary>.",
+    "reading_mnemonic": "Sometimes kanji have exceptional readings that are neither on’yomi, nor kun’yomi, and this is one of them. So here’s a mnemonic to help you remember this reading:\n\n\"I'm an <vocabulary>adult</vocabulary>, which means I have adult responsibilities, like… <reading>oh, toner</reading> (おとな)!\" Are you an adult with your own toner printer? Ohhhh, toner…",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "な adjective",
+      "の adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "A ticket for an adult, please.",
+        "ja": "大人のチケット下さい。"
+      },
+      {
+        "en": "PG-18 is content for adults.",
+        "ja": "PG-18は大人のためのコンテンツです。"
+      },
+      {
+        "en": "I am a model for a fashion magazine that caters to \"mature women.\" ",
+        "ja": "わたしは「大人の女」をテーマにしたファッションマガジンのモデルです。"
+      }
+    ],
+    "component_subject_ids": [
+      453,
+      444
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "大人",
+    "collocations": [
+      {
+        "ja": "大人になりたい",
+        "en": "want to become an adult, want to become mature"
+      },
+      {
+        "ja": "大人になる",
+        "en": "become an adult, become mature"
+      },
+      {
+        "ja": "大人のマナー",
+        "en": "adult manners"
+      },
+      {
+        "ja": "大人の人",
+        "en": "an adult"
+      },
+      {
+        "ja": "大人の女",
+        "en": "an adult woman"
+      },
+      {
+        "ja": "大人なイメージ",
+        "en": "a mature impression"
+      },
+      {
+        "ja": "大人な女",
+        "en": "a mature woman"
+      },
+      {
+        "ja": "大人な人",
+        "en": "a mature person"
+      },
+      {
+        "ja": "大人だけ",
+        "en": "adults only"
+      },
+      {
+        "ja": "大人たち",
+        "en": "adults"
+      },
+      {
+        "ja": "大人っぽい",
+        "en": "adult-like, mature"
+      }
+    ]
+  },
+  {
+    "id": 2503,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "女",
+    "meanings": [
+      {
+        "meaning": "Woman",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Female",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "おんな",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "When a kanji is alone and doesn't have any okurigana (hiragana attached to the kanji) it's usually going to take the same meaning as the kanji it comes from. So in this case, you know that this word means <vocabulary>woman</vocabulary>.\n\nBut watch out! Using 女 on its own can often come off as blunt and disrespectful, especially in casual chats. We’ll introduce you to neutral equivalents soon!",
+    "reading_mnemonic": "When a vocab is a single kanji and all alone like this, it's usually going to use the kun'yomi. You didn't learn the kun'yomi reading when you learned the kanji itself, so let's use a mnemonic to remember it:\n\nThink about how this <vocabulary>woman</vocabulary> is <reading>onna</reading> (おんな) roll. She's winning left, right and center. She's unstoppable. Yep, she's truly onna roll!",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "There are three women at the bar.",
+        "ja": "バーに三人の女がいる。"
+      },
+      {
+        "en": "Since \"く + ノ + 一 = 女,\" a female ninja is called \"kunoichi.\"",
+        "ja": "「く + ノ + 一 = 女」なので、女のニンジャのことを「クノイチ」というんです。"
+      },
+      {
+        "en": "That woman is a very powerful female spy.",
+        "ja": "あの女は、とても力のある女スパイだ。"
+      }
+    ],
+    "component_subject_ids": [
+      454
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "女",
+    "collocations": [
+      {
+        "ja": "女の人",
+        "en": "a woman"
+      },
+      {
+        "ja": "女のコスメ",
+        "en": "women's cosmetics"
+      },
+      {
+        "ja": "女の力",
+        "en": "the power of women"
+      },
+      {
+        "ja": "女ともだち",
+        "en": "female friends"
+      },
+      {
+        "ja": "女スパイ",
+        "en": "a female spy"
+      },
+      {
+        "ja": "女どうし",
+        "en": "between women"
+      }
+    ]
+  },
+  {
+    "id": 2504,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "山",
+    "meanings": [
+      {
+        "meaning": "Mountain",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "やま",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A vocab made of a single kanji all alone with no okurigana (hiragana attached to the kanji) usually has the same exact meaning as the kanji it's made from. So by that you know that this vocab's meaning is <vocabulary>mountain</vocabulary>.",
+    "reading_mnemonic": "When a vocab is a single kanji and all alone like this, it's usually going to use the kun'yomi, which you didn't learn when you learned the kanji. To remember this word's reading we'll use a mnemonic.\n\nWhat are you doing going up into the <vocabulary>mountain</vocabulary>s? You're hunting for <reading>yam</reading>s (やま). Go ahead, imagine yourself doing just that, climbing up the mountain (it's hard work!) and then digging in the ground with your hands, then pulling up that sweet, delicious yam! Mmm!",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "This is an artificial mountain.",
+        "ja": "これは人工の山だ。"
+      },
+      {
+        "en": "France's number one biggest mountain is Mont Blanc.",
+        "ja": "フランス一大きい山はモンブランです。"
+      },
+      {
+        "en": "I thought it was a mountain of trash, then I realized there was a bed underneath..",
+        "ja": "ゴミの山かとおもったら、下にベッドがあった。"
+      }
+    ],
+    "component_subject_ids": [
+      455
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "山",
+    "collocations": [
+      {
+        "ja": "山ガール",
+        "en": "a young woman who likes mountain climbing"
+      },
+      {
+        "ja": "山ぶどう",
+        "en": "wild grapes"
+      },
+      {
+        "ja": "山のぼり",
+        "en": "mountain climbing"
+      },
+      {
+        "ja": "山のむこう",
+        "en": "over the mountain"
+      },
+      {
+        "ja": "山のふもと",
+        "en": "the foot of a mountain"
+      },
+      {
+        "ja": "山のなまえ",
+        "en": "the name of the mountain"
+      },
+      {
+        "ja": "山にのぼる",
+        "en": "to climb a mountain"
+      },
+      {
+        "ja": "山に入る",
+        "en": "to go into the mountains"
+      },
+      {
+        "ja": "山にいる",
+        "en": "to be in the mountains"
+      },
+      {
+        "ja": "カードの山",
+        "en": "a pile of cards"
+      },
+      {
+        "ja": "ゴミの山",
+        "en": "a heap of garbage"
+      },
+      {
+        "ja": "がれきの山",
+        "en": "a heap of rubble"
+      },
+      {
+        "ja": "山をのぼる",
+        "en": "to climb a mountain"
+      },
+      {
+        "ja": "山をこえる",
+        "en": "to cross a mountain, to surmount a difficulty"
+      },
+      {
+        "ja": "山をあるく",
+        "en": "to walk in the mountains"
+      }
+    ]
+  },
+  {
+    "id": 2505,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "ふじ山",
+    "meanings": [
+      {
+        "meaning": "Mt Fuji",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Mount Fuji",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Mt. Fuji",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ふじさん",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Just look at this word. What do you think it means? That's right - it's a name (Fuji) plus the kanji for <kanji>mountain</kanji>. Put those together, and you have <vocabulary>Mount Fuji</vocabulary>. In English the \"Mount(ain)\" part comes first. In Japanese, it comes at the end, sort of like the name ender さん, ちゃん, and so on. You can add 山 to the end of any mountain's name too, not just Mount Fuji.",
+    "reading_mnemonic": "Normally ふじ would be in kanji, but I wanted you to see this kanji use in action since it's more useful than just being used on Mount Fuji. This is treated like a jukugo word (combo kanji word). In the case of jukugo, usually the on'yomi reading is used, meaning you just have to remember the on'yomi reading of 山. Luckily, you learned this when you were learning the kanji, so you should already know it! ",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "proper noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Oh, it's Mt. Fuji!",
+        "ja": "あっ、ふじ山だ！"
+      },
+      {
+        "en": "Is Mt. Everest bigger than Mt. Fuji?",
+        "ja": "エベレスト山は、ふじ山より大きいですか？"
+      },
+      {
+        "en": "I want to propose to my girlfriend on the top of Mt. Fuji someday.",
+        "ja": "いつかガールフレンドにふじ山の上でプロポーズをしたいんです。"
+      }
+    ],
+    "component_subject_ids": [
+      455
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "ふじ山",
+    "collocations": [
+      {
+        "ja": "ふじ山のふもと",
+        "en": "the foot of Mt. Fuji"
+      },
+      {
+        "ja": "ふじ山のイラスト",
+        "en": "an illustration of Mt. Fuji"
+      },
+      {
+        "ja": "ふじ山のポストカード",
+        "en": "a postcard of Mt. Fuji"
+      },
+      {
+        "ja": "ふじ山について",
+        "en": "about Mt. Fuji"
+      },
+      {
+        "ja": "ふじ山にいる",
+        "en": "to be at Mt. Fuji"
+      },
+      {
+        "ja": "ふじ山にのぼる",
+        "en": "to climb Mt. Fuji"
+      }
+    ]
+  },
+  {
+    "id": 2506,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "川",
+    "meanings": [
+      {
+        "meaning": "River",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "かわ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "When a vocab is made up of a single kanji with no okurigana (hiragana attached to the kanji) it will usually take the same meaning as the kanji it comes from. So, from that you know that this word means <vocabulary>river</vocabulary>.",
+    "reading_mnemonic": "You're in luck — the reading you learned with the kanji is the same as the one you have to learn for this vocab!",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "This river is the Amazon River.",
+        "ja": "この川はアマゾン川です。"
+      },
+      {
+        "en": "I want to BBQ by the river.",
+        "ja": "川でバーベキューしたいなぁ。"
+      },
+      {
+        "en": "Oh. Are you going into the river in that bikini?",
+        "ja": "えっ。そのビキニで川に入るの？"
+      }
+    ],
+    "component_subject_ids": [
+      456
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "川",
+    "collocations": [
+      {
+        "ja": "川のながれ",
+        "en": "the current of a river"
+      },
+      {
+        "ja": "川のせせらぎ",
+        "en": "the gurgling of a river"
+      },
+      {
+        "ja": "川のむこう",
+        "en": "the other side of the river"
+      },
+      {
+        "ja": "川に入る",
+        "en": "to get into a river"
+      },
+      {
+        "ja": "川にいる",
+        "en": "to be in a river"
+      },
+      {
+        "ja": "川にながす",
+        "en": "to float something on a river"
+      },
+      {
+        "ja": "川をのぼる",
+        "en": "to go upstream"
+      },
+      {
+        "ja": "川をわたる",
+        "en": "to cross a river"
+      },
+      {
+        "ja": "川をくだる",
+        "en": "to go downstream"
+      }
+    ]
+  },
+  {
+    "id": 3402,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "人口",
+    "meanings": [
+      {
+        "meaning": "Population",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "じんこう",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The amount of people with mouths (that you have to feed) is the <vocabulary>population</vocabulary> that you have to feed.",
+    "reading_mnemonic": "This is a jukugo word, which usually means on'yomi readings from the kanji. Since 人 has two on'yomi readings, here's a mnemonic to help you remember which one to use:\n\nHere at Tofugu, we measure <vocabulary>population</vocabulary> in <reading>jean</reading>s (じん). Each of us has just one pair of jeans, so if you know the jean count you know the population.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "The population of this area is only one person.",
+        "ja": "このエリアの人口は、たったの一人です。"
+      },
+      {
+        "en": "How large is the population around here?",
+        "ja": "こちらの人口はどのくらいですか？"
+      },
+      {
+        "en": "Apparently, about 70% of the population is shy.",
+        "ja": "人口の70%くらいはシャイなんだって。"
+      }
+    ],
+    "component_subject_ids": [
+      444,
+      452
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "人口",
+    "collocations": [
+      {
+        "ja": "人口の二人に一人",
+        "en": "one out of two of the population"
+      },
+      {
+        "ja": "人口のほとんど",
+        "en": "most of the population"
+      },
+      {
+        "ja": "人口の三パーセント",
+        "en": "three percent of the population"
+      },
+      {
+        "ja": "人口がおおい",
+        "en": "the population is large"
+      },
+      {
+        "ja": "人口がへる",
+        "en": "the population decreases"
+      },
+      {
+        "ja": "人口がふえる",
+        "en": "the population increases"
+      }
+    ]
+  },
+  {
+    "id": 7560,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "人工",
+    "meanings": [
+      {
+        "meaning": "Artificial",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Man Made",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Human Made",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "じんこう",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <kanji>person</kanji> of <kanji>industry</kanji> makes a lot of things by hand, so everything they make is <vocabulary>artificial</vocabulary>, and also means it's <vocabulary>man made</vocabulary>.",
+    "reading_mnemonic": "This is a jukugo word, which usually means on'yomi readings from the kanji. Since 人 has two on'yomi readings, here's a mnemonic to help you remember which one to use:\n\nRemember this by thinking about how <reading>jean</reading>s (じん) are <vocabulary>artificial</vocabulary>. You've never seen jeans growing on trees, right? Nope, jeans are 100% <vocabulary>man made</vocabulary>.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "の adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Is this really an artificial koala?",
+        "ja": "これ、ほんとうに人工コアラ？"
+      },
+      {
+        "en": "This river is man-made.",
+        "ja": "この川は、人工の川です。"
+      },
+      {
+        "en": "With this quality it's unbelievable that these are artificial roses!",
+        "ja": "このクオリティ、人工のバラだとはおもえない！"
+      }
+    ],
+    "component_subject_ids": [
+      444,
+      457
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "人工",
+    "collocations": [
+      {
+        "ja": "人工の山",
+        "en": "artificial mountain"
+      },
+      {
+        "ja": "人工のダム",
+        "en": "man-made dam"
+      },
+      {
+        "ja": "人工の川",
+        "en": "man-made river"
+      }
+    ]
+  },
+  {
+    "id": 8958,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "力いっぱい",
+    "meanings": [
+      {
+        "meaning": "With All One's Strength",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Full Power",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "As Hard As One Can",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ちからいっぱい",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "You've hopefully already learned that 力 means \"power.\" You might have also heard the word いっぱい, because it's used a lot in conversation. It has a few meanings (you'll learn more of them later) but the important one here is \"full\" or \"a lot.\" Put these two words together and you have <vocabulary>full power</vocabulary>, <vocabulary>with all one's strength</vocabulary>, and <vocabulary>as hard as one can</vocabulary>. Remember this one with all your strength!\n\nJust a side note: いっぱい can also be written in kanji, which you'll learn later on! However, in simple words like this one it's usually written in kana.",
+    "reading_mnemonic": "力 uses the same reading as you learned with the vocabulary. That's because this is basically two separate words stuck together.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "adverb",
+      "expression"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "We did our best!",
+        "ja": "力いっぱいがんばりました！"
+      },
+      {
+        "en": "Please push on the door as hard as you can.",
+        "ja": "ドアを力いっぱいおしてください。"
+      },
+      {
+        "en": "I ran as fast as I could in the relay.",
+        "ja": "リレーでは力いっぱいはしりました。"
+      }
+    ],
+    "component_subject_ids": [
+      447
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "力いっぱい",
+    "collocations": [
+      {
+        "ja": "力いっぱいハグをする",
+        "en": "to give a big hug"
+      },
+      {
+        "ja": "力いっぱいがんばる",
+        "en": "to do one's best"
+      },
+      {
+        "ja": "力いっぱいひっぱる",
+        "en": "to pull with all one's strength"
+      }
+    ]
+  },
+  {
+    "id": 900461,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "入口",
+    "meanings": [
+      {
+        "meaning": "entrance",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "いりぐち",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The kanji are 入 (enter) and 口 (mouth). You *enter* through a *mouth* (opening) – that's the **entrance**.",
+    "reading_mnemonic": "For いりぐち (iriguchi), imagine you're trying to **enter** a dark cave, and you have to **iri**-tate a torch. Once inside, you find a **guchi** (goochie) monster guarding the way out.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "ja": "デパートの入口はどこですか？",
+        "en": "Where is the department store entrance?"
+      },
+      {
+        "ja": "こちらが建物の入口です。",
+        "en": "This is the building's entrance."
+      }
+    ],
+    "component_subject_ids": [
+      445,
+      2497
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "入口"
+  },
+  {
+    "id": 900491,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "大きな",
+    "meanings": [
+      {
+        "meaning": "big",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "おおきな",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The kanji 大 means \"big\". When it's followed by な, it's still **big**. Think of a **big** \"O\" and a **big** \"ki\" sound.",
+    "reading_mnemonic": "The reading is おおきな (ookina). Imagine a very **big** person named \"Oh-Ki-Na\" (O-o-ki-na) who is so large, they take up the whole room.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "adjectival noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "ja": "大きな犬を飼っています。",
+        "en": "I have a big dog."
+      },
+      {
+        "ja": "彼女は大きな声で歌った。",
+        "en": "She sang in a loud (big) voice."
+      }
+    ],
+    "component_subject_ids": [
+      453
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "大きな"
+  },
+  {
+    "id": 900716,
+    "type": "vocabulary",
+    "level": 1,
+    "characters": "～人",
+    "meanings": [
+      {
+        "meaning": "counter for people",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "～じん",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The kanji 人 means \"person.\" When used as a suffix with the reading じん, it's a **counter for people**, often indicating nationality or a group of people.",
+    "reading_mnemonic": "The reading is じん (jin). Imagine a **gin** bottle with a label showing many **people** on it, like a party. Each **gin** bottle represents a group of **people**.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "suffix"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "ja": "クラスには何人いますか？",
+        "en": "How many people are in the class?"
+      },
+      {
+        "ja": "彼は日本人です。",
+        "en": "He is Japanese."
+      }
+    ],
+    "component_subject_ids": [
+      2475
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "～人"
+  }
+]

@@ -1,0 +1,1677 @@
+[
+  {
+    "id": 9176,
+    "type": "kana_vocabulary",
+    "level": 2,
+    "characters": "ちょっと",
+    "meanings": [
+      {
+        "meaning": "A Little",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "A Moment",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "You <reading>chort</reading>le (ちょっと) <vocabulary>a little</vocabulary> at a silly joke. You can’t help chortling <vocabulary>for a moment</vocabulary>. Go ahead, chortle just a little, for just a moment, to help you remember this word.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "ちょっと"
+  },
+  {
+    "id": 9177,
+    "type": "kana_vocabulary",
+    "level": 2,
+    "characters": "おはよう",
+    "meanings": [
+      {
+        "meaning": "Good Morning",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "From <reading>Ohio</reading> (おはよう), you shout <vocabulary>good morning</vocabulary>. Why Ohio? Because that's where you woke up this morning. Imagine yourself waking up in Ohio, and wishing everyone \"good morning\" at the top of your lungs.\n\nおはよう is a casual way to say \"good morning.\" It can also be written in kanji, but hiragana is much more common.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "おはよう"
+  },
+  {
+    "id": 9180,
+    "type": "kana_vocabulary",
+    "level": 2,
+    "characters": "する",
+    "meanings": [
+      {
+        "meaning": "To Do",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "It's only <reading>through</reading> (する) doing things that we get better at them, so you need <vocabulary>to do</vocabulary> them as much as you can.\n\nする basically means <vocabulary>to do</vocabulary>, but it’s incredibly versatile and goes beyond its English equivalent. Besides being used alone, it can be put together with a whole range of nouns to turn them into verbs. We call these する verbs and you'll learn a lot of them as we go along!",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "する"
+  },
+  {
+    "id": 9186,
+    "type": "kana_vocabulary",
+    "level": 2,
+    "characters": "テレビ",
+    "meanings": [
+      {
+        "meaning": "Television",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "TV",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "テレビ comes from the English word <vocabulary>television</vocabulary>. It’s been shortened, which is really common with loanwords in Japanese. The \"vi\" sound becomes ビ, too.\n\nテレビ is sometimes written as \"TV\", but even then it’s usually pronounced テレビ.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "テレビ"
+  },
+  {
+    "id": 9188,
+    "type": "kana_vocabulary",
+    "level": 2,
+    "characters": "はい",
+    "meanings": [
+      {
+        "meaning": "Yes",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "Want me to write a <reading>hai</reading>ku (はい)? <vocabulary>Yes</vocabulary>, of course!\n\nはい is a formal word for \"yes\". You can use it to let someone know they’re right, or simply that you’re listening, as well as to respond if someone says your name.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "はい"
+  },
+  {
+    "id": 9189,
+    "type": "kana_vocabulary",
+    "level": 2,
+    "characters": "ノート",
+    "meanings": [
+      {
+        "meaning": "Notebook",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Notes",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "ノート is a shortened form of <vocabulary>notebook</vocabulary>, with an extra \"o\" on the end since you can’t end a word with \"t\" in Japanese.\n\nYou can also use this to mean <vocabulary>notes</vocabulary>, in the context of taking down notes in a class.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "ノート"
+  },
+  {
+    "id": 9207,
+    "type": "kana_vocabulary",
+    "level": 2,
+    "characters": "でも",
+    "meanings": [
+      {
+        "meaning": "But",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "However",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "I want to show you my <reading>demo</reading> (でも), <vocabulary>but</vocabulary> you don't want to see it. <vocabulary>However</vocabulary>, I'm going to show it to you anyway. So there.\n\nSomething to watch out for with でも is that it always goes at the beginning of a sentence, not in the middle, like \"but\" usually does in English. It’s also a fairly casual word, so it’s not normally used in formal situations.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "でも"
+  },
+  {
+    "id": 9215,
+    "type": "kana_vocabulary",
+    "level": 2,
+    "characters": "そこ",
+    "meanings": [
+      {
+        "meaning": "There",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "Remember how words beginning with そ are either close to the person you're talking to, or fairly close to both of you? And how words ending in こ refer to places? This one's no exception. そこ means <vocabulary>there</vocabulary>.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "そこ"
+  },
+  {
+    "id": 9181,
+    "type": "kana_vocabulary",
+    "level": 3,
+    "characters": "リンゴ",
+    "meanings": [
+      {
+        "meaning": "Apple",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "<reading>Ringo</reading> (リンゴ) just ate your <vocabulary>apple</vocabulary>! You were about to take a bite, and he grabbed it. What is Ringo doing snatching apples? Surely he can afford his own.\n\nDid you know that Ringo Starr once appeared in a Japanese TV commercial for <vocabulary>apple</vocabulary> juice? That might help you remember this word, too!\n\nリンゴ is also commonly written in hiragana, and even in kanji, but you’ll probably see it in katakana the most.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "リンゴ"
+  },
+  {
+    "id": 9183,
+    "type": "kana_vocabulary",
+    "level": 3,
+    "characters": "こんにちは",
+    "meanings": [
+      {
+        "meaning": "Hello",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Good afternoon",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "<reading>Connie Chihua</reading>hua (こんにちは) says <vocabulary>hello</vocabulary>. Connie Chihuahua is an amazing talking chihuahua. She can only say \"hello\", but that alone is pretty impressive.\n\nこんにちは is a formal way to say \"hello\". It’s generally used during the daytime, from late morning to early evening. Watch out for the は on the end, which is always pronounced わ.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "こんにちは"
+  },
+  {
+    "id": 9212,
+    "type": "kana_vocabulary",
+    "level": 3,
+    "characters": "もしもし",
+    "meanings": [
+      {
+        "meaning": "Hello",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Telephone Hello",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Excuse Me",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "Woah, this place is <reading>mossy</reading>, <reading>mossy</reading> (もしもし)! This moss needs clearing up, so you call up the person in charge. <vocabulary>Hello</vocabulary>, says the person on the phone.\n\nもしもし is a <vocabulary>telephone hello</vocabulary>, the standard way to answer the phone in Japan!",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "もしもし"
+  },
+  {
+    "id": 9185,
+    "type": "kana_vocabulary",
+    "level": 4,
+    "characters": "どれ",
+    "meanings": [
+      {
+        "meaning": "Which One",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Which",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "<reading>Do re</reading> (どれ) mi fa sol la ti... <vocabulary>which one</vocabulary> of these notes are you going to start singing from?\n\nThe question word どれ is used to ask <vocabulary>which one</vocabulary> out of three or more choices.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "どれ"
+  },
+  {
+    "id": 9190,
+    "type": "kana_vocabulary",
+    "level": 4,
+    "characters": "さようなら",
+    "meanings": [
+      {
+        "meaning": "Goodbye",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "I <reading>saw your Nara</reading> (さようなら), but I then had to say <vocabulary>goodbye</vocabulary>. It was just a short trip, but at least I saw your Nara.\n\nさようなら is a formal way to say goodbye, so a good word to use with colleagues and teachers.\n\nA quick tip before I say goodbye: さようなら often drops its middle う, becoming さよなら.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "さようなら"
+  },
+  {
+    "id": 9191,
+    "type": "kana_vocabulary",
+    "level": 4,
+    "characters": "こんばんは",
+    "meanings": [
+      {
+        "meaning": "Good Evening",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "<reading>Con ban, wah!</reading> (こんばんは) cries your friend, just as you say <vocabulary>good evening</vocabulary>. There's a report on the evening news about a con ban (yes, that's a ban on conning people). Wah! Exciting stuff.\n\nYou can use こんばんは as a greeting from around 5pm or 6pm, in both formal and informal situations.　Watch out for that は on the end, which is pronounced わ here too.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "こんばんは"
+  },
+  {
+    "id": 9198,
+    "type": "kana_vocabulary",
+    "level": 4,
+    "characters": "この",
+    "meanings": [
+      {
+        "meaning": "This",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "These",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "Remember how これ means \"this one\"? Well, この simply means <vocabulary>this</vocabulary>. The difference is that これ is used on its own, whereas この goes before a noun. For example, この人 means \"this person\".\n\nNotice how words like this starting with こ are close to you? We'll be learning a few more of these, and they all follow the same pattern!",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "この"
+  },
+  {
+    "id": 9201,
+    "type": "kana_vocabulary",
+    "level": 4,
+    "characters": "どの",
+    "meanings": [
+      {
+        "meaning": "Which",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "Remember how どれ means \"which one\"? どの has a very similar meaning: <vocabulary>which</vocabulary>. Whereas どれ is used on its own, どの is used before a noun to ask \"which\" out of three or more options. So for example, どの本 is \"which book (out of that pile)?\".\n\nNotice how question words often start with a ど? We'll be seeing more of these!",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "どの"
+  },
+  {
+    "id": 9211,
+    "type": "kana_vocabulary",
+    "level": 4,
+    "characters": "どこ",
+    "meanings": [
+      {
+        "meaning": "Where",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "Remember how words beginning with ど are often question words, and words ending in こ refer to places? This one's no exception, so どこ means <vocabulary>where</vocabulary>. ",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "どこ"
+  },
+  {
+    "id": 9220,
+    "type": "kana_vocabulary",
+    "level": 4,
+    "characters": "しかし",
+    "meanings": [
+      {
+        "meaning": "However",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "<reading>She cashe</reading>s (しかし) in on everything. <vocabulary>However</vocabulary>, this time you're going to stop her. No more cashing in.\n\nしかし is used at the beginning of a sentence, just like \"however.\" It's pretty formal, and you'll see it much more in written Japanese than spoken Japanese.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "しかし"
+  },
+  {
+    "id": 9182,
+    "type": "kana_vocabulary",
+    "level": 5,
+    "characters": "コーヒー",
+    "meanings": [
+      {
+        "meaning": "Coffee",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "コーヒー is the katakana version of the English word <vocabulary>coffee</vocabulary>. \n\nJust watch out for the second syllable, which changes to ヒー in Japanese.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "コーヒー"
+  },
+  {
+    "id": 9193,
+    "type": "kana_vocabulary",
+    "level": 5,
+    "characters": "コンビニ",
+    "meanings": [
+      {
+        "meaning": "Convenience Store",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "コンビニ comes from the English word <vocabulary>convenience store</vocabulary>, but who has time for all those syllables? That's why they cut it down to \"conveni\". So much more convenient that way.\n\nWatch out for the “v” sound, which usually becomes “b” in Japanese, and this word is no exception.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "コンビニ"
+  },
+  {
+    "id": 9195,
+    "type": "kana_vocabulary",
+    "level": 5,
+    "characters": "すみません",
+    "meanings": [
+      {
+        "meaning": "Excuse Me",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "I'm Sorry",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Sorry",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "<reading>Sue me, Ma Sen!</reading> (すみません), you yell at Ma Sen, before quickly adding \"<vocabulary>Excuse me</vocabulary>…<vocabulary>I'm sorry</vocabulary>, so <vocabulary> sorry</vocabulary>!\" You shouldn't have shouted at Ma Sen like that. You hope she won’t actually sue you.\n\nYou can use すみません both to apologize and to get someone’s attention. This expression is really common in Japan, and dropping it in wherever you can will help you blend right in!",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "すみません"
+  },
+  {
+    "id": 9224,
+    "type": "kana_vocabulary",
+    "level": 5,
+    "characters": "もう",
+    "meanings": [
+      {
+        "meaning": "Already",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Soon",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Yet",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Anymore",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "You've <reading>mow</reading>ed your lawn (もう) <vocabulary>already</vocabulary>? Wow, you're ahead on your mowing. Good work. You'll have to do it again <vocabulary>soon</vocabulary>, though.\n\nThis can also mean <vocabulary>yet</vocabulary> in a question, and <vocabulary>anymore</vocabulary> with a negative.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "もう"
+  },
+  {
+    "id": 9194,
+    "type": "kana_vocabulary",
+    "level": 6,
+    "characters": "デパート",
+    "meanings": [
+      {
+        "meaning": "Department Store",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "デパート comes from  <vocabulary>department store</vocabulary>. Yet another shortened loanword! There's an extra \"o\" sound on the end of this one, since a word can't end in \"t\" in Japanese.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "デパート"
+  },
+  {
+    "id": 9200,
+    "type": "kana_vocabulary",
+    "level": 6,
+    "characters": "ドル",
+    "meanings": [
+      {
+        "meaning": "Dollar",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "ドル is the Japanese version of the English word <vocabulary>dollar</vocabulary>. \n\nThe dollar symbol $ is also common in Japanese, and the pronunciation is still ドル.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "ドル"
+  },
+  {
+    "id": 9202,
+    "type": "kana_vocabulary",
+    "level": 6,
+    "characters": "ない",
+    "meanings": [
+      {
+        "meaning": "Not There",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Not Exist",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "The <reading>kni</reading>fe (ない) is <vocabulary>not there</vocabulary>. It's not here and it's not there. It’s missing. It's nowhere to be found, so don't bother looking for it!",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "ない"
+  },
+  {
+    "id": 9203,
+    "type": "kana_vocabulary",
+    "level": 6,
+    "characters": "カバン",
+    "meanings": [
+      {
+        "meaning": "Bag",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "If there's a <reading>ca</reading>r <reading>ban</reading> (カバン), you'll need a nice <vocabulary>bag</vocabulary> to carry all your stuff in. You can't just throw it all in the car, so get yourself a nice bag instead.\n\nカバン is used for bags that you can close and that have a fairly rigid structure, like satchels or briefcases, but not more flimsy bags that don't close, like plastic or paper shopping bags.\n\nThis word can also be written in hiragana and kanji. All versions are pretty common, but you'll probably see it in katakana the most. ",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "カバン"
+  },
+  {
+    "id": 9205,
+    "type": "kana_vocabulary",
+    "level": 6,
+    "characters": "その",
+    "meanings": [
+      {
+        "meaning": "That",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Those",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "Remember how それ means \"that one\"? その has a very similar meaning: <vocabulary>that</vocabulary>. It's used before a noun that's either close to the person you're talking to, or fairly close to both of you. For example, その本 is \"that book\", and the book in question might be in the hand of the person you're talking to, or it might be on a shelf not far from you both.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "その"
+  },
+  {
+    "id": 9206,
+    "type": "kana_vocabulary",
+    "level": 7,
+    "characters": "あの",
+    "meanings": [
+      {
+        "meaning": "That Over There",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Those Over There",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "Remember how あれ means \"that one over there\"? Well, あの means <vocabulary>that</vocabulary>, and goes before a noun to point out something that is far away from both you and the person you're talking to, such as あの本 (that book over there) or あの子犬 (that puppy over there).\n\nNotice how these words starting with あ are far away from you? We'll be learning a few more of these, and they all follow the same pattern! What's more, you’ll notice that words ending in の tend to go before a noun.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "あの"
+  },
+  {
+    "id": 9178,
+    "type": "kana_vocabulary",
+    "level": 8,
+    "characters": "ホテル",
+    "meanings": [
+      {
+        "meaning": "Hotel",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "ホテル comes from the English word <vocabulary>hotel</vocabulary> and the meaning is exactly the same!\n\nThe only thing to watch out for is that the \"l\" on the end becomes ル, because that's the closest sound in Japanese.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "ホテル"
+  },
+  {
+    "id": 9179,
+    "type": "kana_vocabulary",
+    "level": 8,
+    "characters": "これ",
+    "meanings": [
+      {
+        "meaning": "This One",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "These Ones",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "<reading>Colle</reading>ct (これ) <vocabulary>this one</vocabulary> right here! Go ahead, collect this one.\n\nYou can use これ to talk about anything that's close to you. Things that are close to you are easy to collect, after all!",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "これ"
+  },
+  {
+    "id": 9184,
+    "type": "kana_vocabulary",
+    "level": 8,
+    "characters": "いつ",
+    "meanings": [
+      {
+        "meaning": "When",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "He <reading>eats</reading> (いつ) and eats and eats. <vocabulary>When</vocabulary> does this guy not eat?\n\nいつ is a question word that is used to ask <vocabulary>when</vocabulary>.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "いつ"
+  },
+  {
+    "id": 9210,
+    "type": "kana_vocabulary",
+    "level": 8,
+    "characters": "おやつ",
+    "meanings": [
+      {
+        "meaning": "Snack",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "<reading>Oh yah! Two</reading> (おやつ) <vocabulary>snack</vocabulary>s, just for you. Imagine your two snacks. What are they? I bet they're delicious. Oh yah!\n\nおやつ can be anything from candy to cookies to onigiri. Basically, it's anything fairly light that’s eaten between meals.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "おやつ"
+  },
+  {
+    "id": 9216,
+    "type": "kana_vocabulary",
+    "level": 8,
+    "characters": "あそこ",
+    "meanings": [
+      {
+        "meaning": "Over There",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "Remember how words beginning with あ show that whatever you're talking about is far away from both you and the person you're talking to? And how words ending in こ refer to places? So what do you think this means? That right, it's <vocabulary>over there</vocabulary>.\n\nNote that even though あそこ means \"over there,\" it's still used to refer to a specific, concrete place, as opposed to a word like 向こう which means \"over there\" in a broader, more general sense.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "あそこ"
+  },
+  {
+    "id": 9221,
+    "type": "kana_vocabulary",
+    "level": 8,
+    "characters": "パン",
+    "meanings": [
+      {
+        "meaning": "Bread",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "パン is the katakana version of the Portuguese word \"pão\" and means <vocabulary>bread</vocabulary> in English.\n\nIf you know the Portuguese, Spanish, or French word for bread, you shouldn't have trouble remembering this word. If not, here's a mnemonic to help you:\n\nYou use a <reading>pan</reading> (パン) to make all your <vocabulary>bread</vocabulary>. It's your special bread pan, and all the bread you make with it is delicious.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "パン"
+  },
+  {
+    "id": 9222,
+    "type": "kana_vocabulary",
+    "level": 8,
+    "characters": "とても",
+    "meanings": [
+      {
+        "meaning": "Very",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "Look at this <reading>totem, oh</reading> (とても)! It's <vocabulary>very</vocabulary>, very, very, very lucky, as all totems should be. \n\nThis word has a slightly formal feel to it, and you’ll come across it most in writing.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "とても"
+  },
+  {
+    "id": 9192,
+    "type": "kana_vocabulary",
+    "level": 9,
+    "characters": "それ",
+    "meanings": [
+      {
+        "meaning": "That One",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Those Ones",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "<reading>Sorry</reading> (それ), can you grab <vocabulary>that one</vocabulary> for me? Yeah, <vocabulary>that</vocabulary>, thanks!\n\nYou can use それ for things that are close to the person you're talking to, or fairly close to both of you.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "それ"
+  },
+  {
+    "id": 9196,
+    "type": "kana_vocabulary",
+    "level": 9,
+    "characters": "いいえ",
+    "meanings": [
+      {
+        "meaning": "No",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "<reading>Eeh! Eh?</reading> (いいえ) <vocabulary>No</vocabulary>! You’re so surprised by whatever the question was, you can only manage \"Eeh! Eh? No!\" in response.\n\nいいえ is a formal word for \"no\", so you can use it to answer politely in the negative.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "いいえ"
+  },
+  {
+    "id": 9199,
+    "type": "kana_vocabulary",
+    "level": 9,
+    "characters": "あれ",
+    "meanings": [
+      {
+        "meaning": "That One Over There",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Those Ones Over There",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "You need <reading>a le</reading>ns (あれ)? How about <vocabulary>that one over there</vocabulary>? You’re in a camera shop picking out a new lens, and that one over there looks good.\n\nUse あれ to refer to something that's far from both you and the person you're talking to.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "あれ"
+  },
+  {
+    "id": 9208,
+    "type": "kana_vocabulary",
+    "level": 9,
+    "characters": "まだ",
+    "meanings": [
+      {
+        "meaning": "Still",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Not Yet",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "You've been getting <reading>madder</reading> (まだ) and madder, and you’re <vocabulary>still</vocabulary> mad. You’re <vocabulary>not yet</vocabulary> as mad as you could be, though.\n\nYou can use まだ to talk about a situation that started in the past and continues into the present. Wait! Where are you going? I'm still explaining this! I'm not done yet!",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "まだ"
+  },
+  {
+    "id": 9217,
+    "type": "kana_vocabulary",
+    "level": 9,
+    "characters": "キロ",
+    "meanings": [
+      {
+        "meaning": "Kilo",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Kilogram",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Kilometer",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Kilowatt",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "キロ comes from <vocabulary>kilo</vocabulary>, and it can mean <vocabulary>kilogram</vocabulary>, <vocabulary>kilometer</vocabulary>, or any unit that starts with \"kilo\" in English.\n\nYou can also use abbreviations like \"kg\" and \"km\" in Japanese, and they're often just pronounced キロ too.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "キロ"
+  },
+  {
+    "id": 9197,
+    "type": "kana_vocabulary",
+    "level": 10,
+    "characters": "あなた",
+    "meanings": [
+      {
+        "meaning": "You",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Darling",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "\"<reading>A gnat, ah!</reading> (あなた). I’m going to get <vocabulary>you</vocabulary>! Yes YOU,\" you shout as you swat at that pesky gnat buzzing around your head.\n\nあなた is a lot less common than “you” in English, but you’ll come across it in adverts, online forums, and textbooks, where it’s used to address a general, anonymous audience. Some people also use it with their significant other, in which case it sounds intimate, like \"darling\". In casual conversations, though, it can come off as standoffish, so it's better to use someone's name or social title (like \"teacher\") instead.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "あなた"
+  },
+  {
+    "id": 9204,
+    "type": "kana_vocabulary",
+    "level": 10,
+    "characters": "タクシー",
+    "meanings": [
+      {
+        "meaning": "Taxi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Cab",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "タクシー is the katakana version of the English word <vocabulary>taxi</vocabulary>. The \"xi\" sound becomes クシー to fit better with Japanese pronunciation.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "タクシー"
+  },
+  {
+    "id": 9209,
+    "type": "kana_vocabulary",
+    "level": 10,
+    "characters": "ここ",
+    "meanings": [
+      {
+        "meaning": "Here",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "Remember how words beginning with こ are close to you? It ends with こ too, which is a clue that we’re talking about a place. So ここ means <vocabulary>here</vocabulary>.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "ここ"
+  },
+  {
+    "id": 9218,
+    "type": "kana_vocabulary",
+    "level": 10,
+    "characters": "タバコ",
+    "meanings": [
+      {
+        "meaning": "Tobacco",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Cigarette",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "タバコ is the Japanese version of the Portuguese word \"tabaco.\" You probably won’t be shocked to learn that タバコ means <vocabulary>tobacco</vocabulary> or <vocabulary>cigarette</vocabulary> in English!\n\nWatch out for the first syllable, which is タ and not ト. タバコ can also be written in hiragana, and even in kanji, but katakana is the most common by far.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "タバコ"
+  },
+  {
+    "id": 9219,
+    "type": "kana_vocabulary",
+    "level": 10,
+    "characters": "サービス",
+    "meanings": [
+      {
+        "meaning": "Service",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Freebie",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Giving A Freebie",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "This is the equivalent of the English word <vocabulary>service</vocabulary>. By extension, it's often used to mean a <vocabulary>freebie</vocabulary>. Though it's generally used as a standard noun, it can also be a verbal noun used with する. In this case, it means <vocabulary>giving a freebie</vocabulary>.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "サービス"
+  },
+  {
+    "id": 9226,
+    "type": "kana_vocabulary",
+    "level": 13,
+    "characters": "ワンピース",
+    "meanings": [
+      {
+        "meaning": "Dress",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "ワンピース comes from the English word one-piece, but it generally refers to a casual <vocabulary>dress</vocabulary> in Japanese.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "ワンピース"
+  },
+  {
+    "id": 9227,
+    "type": "kana_vocabulary",
+    "level": 13,
+    "characters": "マンション",
+    "meanings": [
+      {
+        "meaning": "Apartment Building",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Apartment",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "マンション comes from the English word \"mansion,\" but it just means an ordinary <vocabulary>apartment building</vocabulary> in Japanese. Depending on context, it can also mean an individual <vocabulary>apartment</vocabulary>. Either way, it’s definitely not a big, luxurious house in Japanese!",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "マンション"
+  },
+  {
+    "id": 9228,
+    "type": "kana_vocabulary",
+    "level": 15,
+    "characters": "オノマトペ",
+    "meanings": [
+      {
+        "meaning": "Onomatopoeia",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Mimetic Word",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "オノマトペ comes from the French word “onomatopée” which, as you can probably guess, means <vocabulary>onomatopoeia</vocabulary>.\n\nオノマトペ has a wider meaning than its English equivalent, and it also covers <vocabulary>mimetic word</vocabulary>s, which are words that evoke ideas and actions rather than sounds.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "オノマトペ"
+  },
+  {
+    "id": 9229,
+    "type": "kana_vocabulary",
+    "level": 15,
+    "characters": "トランプ",
+    "meanings": [
+      {
+        "meaning": "Deck Of Cards",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Playing Cards",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Cards",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "トランプ comes from the English word \"trump\", as in \"a trump card\", but it means <vocabulary>deck of cards</vocabulary> or <vocabulary>playing cards</vocabulary> in Japanese.\n\nThe Japanese meaning probably comes from card games played by English-speaking Westerners back in the day. Japanese people heard the word \"trump\" a lot, and assumed it meant a deck of cards.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "トランプ"
+  },
+  {
+    "id": 9213,
+    "type": "kana_vocabulary",
+    "level": 16,
+    "characters": "ほとんど",
+    "meanings": [
+      {
+        "meaning": "Most",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Almost All",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Hardly",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "What can be eaten <reading>hot on dough</reading> (ほとんど)? <vocabulary>Most</vocabulary> things can. <vocabulary>Almost all</vocabulary> things, in fact. <vocabulary>Hardly</vocabulary> anything tastes bad when it's hot and served on dough.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "ほとんど"
+  },
+  {
+    "id": 9230,
+    "type": "kana_vocabulary",
+    "level": 16,
+    "characters": "ふわふわ",
+    "meanings": [
+      {
+        "meaning": "Fluffy",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Floating Lightly",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Light-Headed",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "<reading>Who are who are</reading> (ふわふわ) <vocabulary>fluffy</vocabulary>? I’m thinking puppies, but ask yourself, \"who are the fluffiest creatures I know?\"\n\nThis is an オノマトペ meaning fluffy, like a puppy, a cloud, or a cotton ball. It can also describe the movement of a dandelion puffball or a jellyfish, <vocabulary>floating lightly</vocabulary> in the air or the water. And if you’re <vocabulary>feeling lightheaded</vocabulary>, that’s called ふわふわ too. Basically, anything with light or fluffy vibe!",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "ふわふわ"
+  },
+  {
+    "id": 9231,
+    "type": "kana_vocabulary",
+    "level": 17,
+    "characters": "ペラペラ",
+    "meanings": [
+      {
+        "meaning": "Fluent",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Paper Thin",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Leafing Through A Book",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "<reading>Parrot, parrot</reading> (ペラペラ), your speaking is so <vocabulary>fluent</vocabulary>!\n\nペラペラ is an オノマトペ that describes someone speaking a language fluently, or simply being a real chatterbox.\n\nRelated to this, ペラペラ also means <vocabulary>leafing through a book</vocabulary>. And in an extension of that meaning, it can describe something <vocabulary>paper thin</vocabulary> or flimsy, like a piece of paper from that book you're leafing through.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "ペラペラ"
+  },
+  {
+    "id": 9232,
+    "type": "kana_vocabulary",
+    "level": 18,
+    "characters": "ドキドキ",
+    "meanings": [
+      {
+        "meaning": "Racing Heart",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Excited",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Nervous",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "<reading>Doc, Doc</reading> (ドキドキ), listen to my <vocabulary>racing heart</vocabulary>. I'm so <vocabulary>excited</vocabulary>, but I'm also a bit <vocabulary>nervous</vocabulary>.\n\nドキドキ is an オノマトペ used to describe the feeling of your heart beating fast. When does your heart race? When you get excited or nervous, so ドキドキ also expresses those feelings!",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "ドキドキ"
+  },
+  {
+    "id": 9223,
+    "type": "kana_vocabulary",
+    "level": 19,
+    "characters": "ビル",
+    "meanings": [
+      {
+        "meaning": "Building",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "ビル is the Japanese version of the English word <vocabulary>building</vocabulary>. It usually refers to buildings that are taller than they are wide, most commonly apartment blocks and office buildings.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "ビル"
+  },
+  {
+    "id": 9214,
+    "type": "kana_vocabulary",
+    "level": 20,
+    "characters": "ガラス",
+    "meanings": [
+      {
+        "meaning": "Glass",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Pane of Glass",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "This comes from the word <vocabulary>glass</vocabulary>, and it refers to the stuff used to make Cinderella's slippers, and windows, in which case it can also mean a <vocabulary>pane of glass</vocabulary>.\n\nWe'll learn how to say the other meanings of \"glass\" later!",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "ガラス"
+  },
+  {
+    "id": 9187,
+    "type": "kana_vocabulary",
+    "level": 24,
+    "characters": "うん",
+    "meanings": [
+      {
+        "meaning": "Yep",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Yeah",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Yes",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "Wanna play <reading>Un</reading>o (うん)? <vocabulary>Yep</vocabulary>! 'Course I do. I always wanna play Uno.\n\nうん is a casual way to say <vocabulary>yes</vocabulary>, or <vocabulary>yeah</vocabulary>, so you’d generally use it with friends and family, and in other informal situations.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "うん"
+  },
+  {
+    "id": 9235,
+    "type": "kana_vocabulary",
+    "level": 25,
+    "characters": "まぐれ",
+    "meanings": [
+      {
+        "meaning": "Fluke",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Chance",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "Somebody tried to <reading>mug Re</reading>mi (まぐれ), your friend, but by <vocabulary>chance</vocabulary> they managed to escape! Their escape was a <vocabulary>fluke</vocabulary>, but what a relief they didn't get mugged.\n\nThis word can be written in kanji, but the kana version is way more common. In fact, it'd be quite a fluke if you saw it in kanji.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "まぐれ"
+  },
+  {
+    "id": 9233,
+    "type": "kana_vocabulary",
+    "level": 30,
+    "characters": "バイキング",
+    "meanings": [
+      {
+        "meaning": "Buffet",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Smorgasbord",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Viking",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "バイキング comes from the English word <vocabulary>Viking</vocabulary>, but in Japanese, it often refers to a <vocabulary>buffet</vocabulary>.\n\nバイキング came to mean \"buffet\" thanks to Japan’s first all-you-can-eat restaurant, \"Viking\", which was named after a feast scene from a movie called (you guessed it) \"Viking\".",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "バイキング"
+  },
+  {
+    "id": 9234,
+    "type": "kana_vocabulary",
+    "level": 36,
+    "characters": "レントゲン",
+    "meanings": [
+      {
+        "meaning": "X-ray",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "レントゲン comes from the German word \"Röntgen\" meaning <vocabulary>X-ray</vocabulary>, named after their inventor Wilhelm Conrad Röntgen.\n\nIf that’s news to you, here’s a mnemonic to help you remember: \n\nYou’re planning to <reading>rent a Gen</reading>ji (レントゲン), but you ask Genji to get an <vocabulary>X-ray</vocabulary> first, just to make sure he’s in good health before signing the rental contract.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "レントゲン"
+  },
+  {
+    "id": 9236,
+    "type": "kana_vocabulary",
+    "level": 48,
+    "characters": "ホッチキス",
+    "meanings": [
+      {
+        "meaning": "Stapler",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "This word means <vocabulary>stapler</vocabulary>. It comes from the name of the company that first imported staplers into Japan: Hotchkiss! Here’s a mnemonic to help you remember it:\n\nEver given a <reading>hot kiss</reading> (ホッチキス) to a <vocabulary>stapler</vocabulary>? Imagine what that feels like, and you'll remember this word forever. Just keep in mind that sometimes it's written as ホチキス, but ホッチキス is more common. ",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [],
+    "slug": "ホッチキス"
+  }
+]

@@ -1,0 +1,6401 @@
+[
+  {
+    "id": 409,
+    "type": "radical",
+    "level": 50,
+    "characters": "名",
+    "meanings": [
+      {
+        "meaning": "Name",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "This radical is the same as the kanji. It means <radical>name</radical>.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      2098
+    ],
+    "character_images": [
+      "assets/character-images/409.svg"
+    ],
+    "slug": "name"
+  },
+  {
+    "id": 410,
+    "type": "radical",
+    "level": 50,
+    "characters": "禺",
+    "meanings": [
+      {
+        "meaning": "Splinter",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "Although a little bit modified, there is a turtle shell that's on a mustache with this radical. The only thing with a mustache that hangs around turtles is Splinter, the giant rat from Teenage Mutant Ninja Turtles. So this radical is <radical>Splinter</radical> (the giant rat).",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      2109,
+      2136,
+      2176,
+      2239
+    ],
+    "character_images": [
+      "assets/character-images/410.svg"
+    ],
+    "slug": "splinter"
+  },
+  {
+    "id": 8797,
+    "type": "radical",
+    "level": 50,
+    "characters": null,
+    "meanings": [
+      {
+        "meaning": "Psychopath",
+        "primary": true
+      }
+    ],
+    "readings": [],
+    "meaning_mnemonic": "Inside this guy's forehead you have a spoon and a bunch of hair, not to mention whatever that is in the top left. That's the mind of a <radical>psychopath</radical> right there.",
+    "reading_mnemonic": null,
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [],
+    "amalgamation_subject_ids": [
+      2090
+    ],
+    "character_images": [
+      "assets/character-images/8797.svg"
+    ],
+    "slug": "psychopath"
+  },
+  {
+    "id": 2084,
+    "type": "kanji",
+    "level": 50,
+    "characters": "峰",
+    "meanings": [
+      {
+        "meaning": "Summit",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ほう",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "みね",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "At the top of the <radical>mountain</radical> is a <radical>signpost</radical> to tell you you've reached the <kanji>summit</kanji>. Literally every mountain that humans have reached the top of has one of these summit signs.",
+    "reading_mnemonic": "At the <kanji>summit</kanji>, you decide to build your new <reading>ho</reading>me (ほう). It's been destroyed so many times, and you're sick of it. Maybe if you build you home at the summit of this mountain it will be safer.",
+    "meaning_hint": "If that signpost wasn't there how would you know you reached the summit? Like, if you were on top of Everest and there was a bad storm... you'd just topple off the other side. Those summit signposts are important!",
+    "reading_hint": "Picture your beautiful summit home. You know, George Washington had one of these too. So. That's cool, I guess.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      20,
+      381
+    ],
+    "amalgamation_subject_ids": [
+      7364,
+      7365
+    ],
+    "slug": "峰"
+  },
+  {
+    "id": 2085,
+    "type": "kanji",
+    "level": 50,
+    "characters": "巧",
+    "meanings": [
+      {
+        "meaning": "Adept",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "こう",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "うま",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      },
+      {
+        "reading": "たく",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "The <radical>construction</radical> of an under<radical>ground</radical> <radical>prison</radical> will be done by someone who is <kanji>adept</kanji> at it.\n\n",
+    "reading_mnemonic": "<kanji>Adept</kanji> at constructing underground prisons, you've caught the eye of Emperor <reading>こう</reading>いち, the royal underground prison enthusiast.",
+    "meaning_hint": "And that adept person is you! You're an expert when it comes to constructing underground prisons, so you've been hired for this job. Good luck!",
+    "reading_hint": "With a dignified nod, Emperor こういち entrusts you with the grand project of constructing an underground prison, confident that the adept builder will make prisoners feel right at home in their new subterranean digs.\n\nHint: When you see 工 in a kanji it will often take the こう reading.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      25,
+      1,
+      14
+    ],
+    "amalgamation_subject_ids": [
+      7366,
+      7367
+    ],
+    "slug": "巧"
+  },
+  {
+    "id": 2086,
+    "type": "kanji",
+    "level": 50,
+    "characters": "邪",
+    "meanings": [
+      {
+        "meaning": "Wicked",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "じゃ",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "よこしま",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "A <radical>fang</radical> on a <radical>building</radical> shows that it's <kanji>wicked</kanji>. Something wicked probably lives in the building too.",
+    "reading_mnemonic": "You peek inside the <kanji>wicked</kanji> building and a wicked <reading>ja</reading>guar (じゃ) suddenly pounces at you! You let out a sigh of relief when it's stopped by the window, but then... the window opens?! What a wicked building! It's letting the jaguar get you!",
+    "meaning_hint": "Not like, wicked cool, but like wicked evil. I see you, New Englanders.",
+    "reading_hint": "Imagine being chased around the outside of this wicked fanged building as the wicked fanged jaguar tries to eat you. Ahhh!",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      333,
+      176
+    ],
+    "amalgamation_subject_ids": [
+      7368,
+      7369,
+      7370,
+      7727
+    ],
+    "slug": "邪"
+  },
+  {
+    "id": 2087,
+    "type": "kanji",
+    "level": 50,
+    "characters": "駄",
+    "meanings": [
+      {
+        "meaning": "Burdensome",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "だ",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "た",
+        "type": "onyomi",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <radical>horse</radical> that is <radical>fat</radical> is a <kanji>burdensome</kanji> animal.",
+    "reading_mnemonic": "But you have to be nice to the <kanji>burdensome</kanji> horse because this horse is your <reading>da</reading>d (だ).",
+    "meaning_hint": "A fat horse. So burdensome. Not to mention the burden on the horse on top of the fatness.",
+    "reading_hint": "Go visit your dad the burdensome horse because you have to visit your dad. It's weird because you're a human and he's a horse.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      165,
+      411
+    ],
+    "amalgamation_subject_ids": [
+      7371,
+      7372,
+      7373
+    ],
+    "slug": "駄"
+  },
+  {
+    "id": 2088,
+    "type": "kanji",
+    "level": 50,
+    "characters": "唐",
+    "meanings": [
+      {
+        "meaning": "China",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Sudden",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "とう",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "から",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "Under a <radical>canopy</radical>, <radical>Wolverine</radical> opens his <radical>mouth</radical> and says, \"<kanji>China</kanji>!\" Why would he say China? It's all very <kanji>sudden</kanji>.",
+    "reading_mnemonic": "This <kanji>sudden</kanji> urge to shout \"<kanji>China</kanji>\" also came about because Wolverine woke up in <reading>とう</reading>きょう. Outside of his pagoda-shaped canopy, Wolverine noticed the kanji and assumed he was in China.",
+    "meaning_hint": "Picture Wolverine shouting \"China!\" in his canopy all of a sudden. Okay, he only said \"China\" because someone asked him to name a country, and when he looked at his canopy, it reminded him of a pagoda.",
+    "reading_hint": "In Wolverine's defense, he hasn't been learning Japanese like you have, so we can almost forgive him for his mishap. He could do better though. Pretty bad in this day and age to get China and Tokyo mixed up…",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      62,
+      105,
+      16
+    ],
+    "amalgamation_subject_ids": [
+      7374,
+      9311
+    ],
+    "slug": "唐"
+  },
+  {
+    "id": 2089,
+    "type": "kanji",
+    "level": 50,
+    "characters": "廷",
+    "meanings": [
+      {
+        "meaning": "Courts",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "てい",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The <radical>Yoga</radical> <radical>King</radical> presides over all <kanji>courts</kanji>: law, imperial, and so forth. In this case, you've met him in the court of law, where he is judge, jury, and executioner.",
+    "reading_mnemonic": "The <kanji>court</kanji> of the Yoga King is against you. You have to turn this around, so you start pushing <reading>ta</reading>ter (てい) tots into his tater-tot-hole shaped mouth.",
+    "meaning_hint": "Picture him sitting above you in the judge's chair in court. He's about to make his judgement.",
+    "reading_hint": "\"I hereby sentence you to...\" *ploop* \"Ooh, this is really good. I hereby sentence...\" *ploop* \"Wow, are these tater tots? Court dismissed.\"",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      206,
+      48
+    ],
+    "amalgamation_subject_ids": [
+      7375,
+      7376
+    ],
+    "slug": "廷"
+  },
+  {
+    "id": 2090,
+    "type": "kanji",
+    "level": 50,
+    "characters": "鬱",
+    "meanings": [
+      {
+        "meaning": "Gloom",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Depression",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "うつ",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <radical>tree</radical> <radical>can</radical> be a <radical>tree</radical>, but it can also be a <radical>psychopath</radical>. The tree goes from being a regular tree to being a psychopath. Such mood swings are so rough. Especially when the tree slips to <kanji>gloom</kanji>.",
+    "reading_mnemonic": "Then the tree switches from <kanji>gloom</kanji> to being super excited (these moodswings!). The super excited tree starts doing dubstep. <reading>Uts</reading> (うつ) uts uts uts uts ♬.",
+    "meaning_hint": "Imagine all the mood swings of this tree. Psychopath tree! Also very gloomy sometimes.",
+    "reading_hint": "Sing along with the moody tree. Gloom to dubstep. Such a big change.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      23,
+      392,
+      8797
+    ],
+    "amalgamation_subject_ids": [
+      7363,
+      7450,
+      8203
+    ],
+    "slug": "鬱"
+  },
+  {
+    "id": 2091,
+    "type": "kanji",
+    "level": 50,
+    "characters": "鰐",
+    "meanings": [
+      {
+        "meaning": "Alligator",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Crocodile",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "わに",
+        "type": "kunyomi",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <radical>fish</radical> with two <radical>mouth</radical>s has the number <radical>two</radical> on it because it's in <radical>prison</radical> (that's its prison number). Who put the poor two-mouthed fish in prison? An <kanji>alligator</kanji>. Because alligators hate two-mouthed fish.",
+    "reading_mnemonic": "The reading is the same as the わに in \"WaniKani.\" Ever heard of it?",
+    "meaning_hint": "How the alligator wishes it had a second mouth like the fish with two mouths, prisoner number 2! It believes that with another mouth, it would be the most talked-about predator, so it imprisons the two-mouthed fish out of jealousy.",
+    "reading_hint": "So long as you've ever used WaniKani, you probably know the reading of the word alligator.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      150,
+      16,
+      7,
+      14
+    ],
+    "amalgamation_subject_ids": [
+      7362,
+      7860
+    ],
+    "slug": "鰐"
+  },
+  {
+    "id": 2092,
+    "type": "kanji",
+    "level": 50,
+    "characters": "蟹",
+    "meanings": [
+      {
+        "meaning": "Crab",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "かに",
+        "type": "kunyomi",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "This is an animal with an <radical>angle</radical>d <radical>sword</radical> claw that's filled with <radical>cow</radical> meat but looks like an <radical>insect</radical>. What kind of animal is that? It's a <kanji>crab</kanji>.",
+    "reading_mnemonic": "The reading is the same as the <reading>かに</reading> in WaniKani.",
+    "meaning_hint": "If you think about the different parts you can see why this is a crab. A delicious, delicious crab.",
+    "reading_hint": "If you've used WaniKani before, you probably know this reading, hopefully. All praise the great allicrab!",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      281,
+      24,
+      126,
+      89
+    ],
+    "amalgamation_subject_ids": [
+      7361,
+      7860
+    ],
+    "slug": "蟹"
+  },
+  {
+    "id": 2093,
+    "type": "kanji",
+    "level": 50,
+    "characters": "簿",
+    "meanings": [
+      {
+        "meaning": "Record Book",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ぼ",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <radical>bamboo</radical> <radical>tsunami</radical> uses its <radical>drop</radical>s to carry out its <radical>specialty</radical>, which is turning itself into <kanji>record book</kanji>s. ",
+    "reading_mnemonic": "A <kanji>record book</kanji> is a <reading>bo</reading>ok (ぼ), when it comes down to it.",
+    "meaning_hint": "The bamboo tsunami hits the ground and drops of bamboo turn into sheets of paper. The sheets of paper combine to become record books that record what happened here, on this day.",
+    "reading_hint": "Bamboo can also become <reading>bo</reading> staffs too, if they don't turn into record books.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      85,
+      103,
+      3,
+      317
+    ],
+    "amalgamation_subject_ids": [
+      7377,
+      7378
+    ],
+    "slug": "簿"
+  },
+  {
+    "id": 2094,
+    "type": "kanji",
+    "level": 50,
+    "characters": "彰",
+    "meanings": [
+      {
+        "meaning": "Clear",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "しょう",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "You want to write a <radical>chapter</radical> about <radical>hair</radical> in your new book so you have to make sure it's really <kanji>clear</kanji>. Clear enough so that ANYbody can read it.",
+    "reading_mnemonic": "Your <kanji>clear</kanji> writing got the attention of the <reading>Shou</reading>gun (しょう) and now he's at your door once again. Although, this time he's angrier than usual. His hair also looks awful. He took your advice after reading the book and cut his entire ponytail off.",
+    "meaning_hint": "Your writing is so clear and concise that just about everyone does read it. Well, everyone with hair that is.",
+    "reading_hint": "Picture the Shougun angrily yelling at you about his hair disaster! The only good thing he can say about your book is that it gave clear directions.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      8828,
+      38
+    ],
+    "amalgamation_subject_ids": [
+      7379,
+      8173
+    ],
+    "slug": "彰"
+  },
+  {
+    "id": 2095,
+    "type": "kanji",
+    "level": 50,
+    "characters": "漫",
+    "meanings": [
+      {
+        "meaning": "Comic",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "まん",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <radical>tsunami</radical> crashes into the <radical>sun</radical>, which is then caught in a <radical>net</radical> and tied to a <radical>stool</radical>! Wait a second... this doesn't sound realistic, it sounds really <kanji>comic</kanji>! That's because it's from that comic book about a pirate you're always reading!",
+    "reading_mnemonic": "<kanji>Comic</kanji>s are <reading>man</reading>ga (まん) in Japan, whether they're comic or serious.",
+    "meaning_hint": "Imagine reading this issue of your favorite stretchy pirate boy comic. Lumpy uses his long arms as a net, traps the sun and ties it to the stool right as the tsunami hits. What kind of crazy trouble is he getting into this time?!",
+    "reading_hint": "You've known about Japanese comics or manga for a long time, and now you can read them too. Look how far you've come. Wow, what a journey. I'm just so proud of you, kiddo.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      103,
+      22,
+      163,
+      30
+    ],
+    "amalgamation_subject_ids": [
+      7380,
+      7381
+    ],
+    "slug": "漫"
+  },
+  {
+    "id": 2096,
+    "type": "kanji",
+    "level": 50,
+    "characters": "訂",
+    "meanings": [
+      {
+        "meaning": "Revise",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "てい",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "What you <radical>say</radical> on the <radical>street</radical> needs to be <kanji>revise</kanji>d. Your words need to be polished, you can't publish improv. Revise your street word inspiration before you share it again.",
+    "reading_mnemonic": "You want to <kanji>revise</kanji> the song you wrote about <reading>ta</reading>ter (てい) tots at lunch today. But it needs a lot of revising.",
+    "meaning_hint": "Think about all the stupid things you said on the streets today. Do you want those exact phrases, mistakes, and mouth sounds following you around forever? Revise it before you write it down!",
+    "reading_hint": "\"Tater tots, tater tots, tater tots, man.\nBake me a tater tot as fast as you banana.\"\n\nWell that's bad. Better revise this so it rhymes.\n\n\"Tater tots, tater tots, tater tots, man.\nBake me a tater tot as fast as you want.\"\n\nNope, still bad. Revise!\n\n\"Tater tots, tater tots, tater tots, man.\nBake me a tater tot as fast as you clam.\"\n\nYes. It's gold.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      117,
+      27
+    ],
+    "amalgamation_subject_ids": [
+      7382,
+      7383
+    ],
+    "slug": "訂"
+  },
+  {
+    "id": 2097,
+    "type": "kanji",
+    "level": 50,
+    "characters": "諮",
+    "meanings": [
+      {
+        "meaning": "Consult",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "し",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "はか",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "Watch what you <radical>say</radical> <radical>next</radical> from your <radical>mouth</radical> when someone comes to <kanji>consult</kanji> with you.",
+    "reading_mnemonic": "After they <kanji>consult</kanji> with you, the person decides to buy a <reading>shee</reading>p (し).",
+    "meaning_hint": "This person wants to consult you about something important, so whatever you say next from your mouth better be really smart-sounding and helpful. Make this person glad they consulted you.",
+    "reading_hint": "They were on the fence about buying one, which is why they consulted with you. You think sheep are the ultimate safe-haven asset, so you told them not to be <em>sheepish</em> and advised them to invest in one.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      117,
+      278,
+      16
+    ],
+    "amalgamation_subject_ids": [
+      7384,
+      7385
+    ],
+    "slug": "諮"
+  },
+  {
+    "id": 2098,
+    "type": "kanji",
+    "level": 50,
+    "characters": "銘",
+    "meanings": [
+      {
+        "meaning": "Inscription",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "めい",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <radical>gold</radical> <radical>name</radical> on this piece of wood is the <kanji>inscription</kanji> that shows the artist's signature.",
+    "reading_mnemonic": "The inscription is a name written on something, right? Remember the kanji for \"name\"? It is 名, and it shares the reading with this kanji as well, making both names <reading>めい</reading>.",
+    "meaning_hint": "This inscription refers to a signature or something similar. This is an artisan's signature in the form of an inscription.",
+    "reading_hint": "If you need to review 名 go ahead and do that. It will help you to remember this kanji.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      118,
+      409
+    ],
+    "amalgamation_subject_ids": [
+      7386,
+      7387,
+      7388
+    ],
+    "slug": "銘"
+  },
+  {
+    "id": 2099,
+    "type": "kanji",
+    "level": 50,
+    "characters": "堰",
+    "meanings": [
+      {
+        "meaning": "Dam",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "せき",
+        "type": "kunyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "えん",
+        "type": "onyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "A <radical>woman</radical> is making a <radical>dirt</radical> <radical>cage</radical> in the <radical>sun</radical>. She's using it to trap water, making this a dirt <kanji>dam</kanji>. If you think about it, dams are just dirt cages anyway.",
+    "reading_mnemonic": "Something about the woman working hard to build this <kanji>dam</kanji> makes her super <reading>sexy</reading> (せき) to you. Maybe it's because the sun is so bright, making her shine, or maybe it's because hard work is attractive. Who knows.",
+    "meaning_hint": "Picture the woman working tirelessly in the hot sun, moving and shaping the dirt around this river into a dam to make a pond.",
+    "reading_hint": "If you wanna be sexy maybe you should build a dam too.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      17,
+      217,
+      22,
+      19
+    ],
+    "amalgamation_subject_ids": [
+      7389
+    ],
+    "slug": "堰"
+  },
+  {
+    "id": 2100,
+    "type": "kanji",
+    "level": 50,
+    "characters": "堤",
+    "meanings": [
+      {
+        "meaning": "Embankment",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "てい",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "つつみ",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "The <radical>correct</radical> way to block the <radical>sun</radical> with <radical>dirt</radical> is with an <kanji>embankment</kanji>. Build a huge, sloping embankment correctly and the sun won't be able to bother you ever again!",
+    "reading_mnemonic": "Unfortunately, building a correct <kanji>embankment</kanji> doesn't just take dirt, but <reading>ta</reading>ter (てい) tots too. You pile up the dirt and the tater tots so the embankment can be nice and high.",
+    "meaning_hint": "Imagine an embankment made of dirt, in the correct place, blocking the sun from your eyes.",
+    "reading_hint": "Picture an embankment made of dirt and tater tots. Not like, tater tots just thrown in the embankment, you probably see those all the time. But dirt AND tater tots in the embankment itself.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      17,
+      22,
+      229
+    ],
+    "amalgamation_subject_ids": [
+      7390,
+      7391
+    ],
+    "slug": "堤"
+  },
+  {
+    "id": 2101,
+    "type": "kanji",
+    "level": 50,
+    "characters": "漂",
+    "meanings": [
+      {
+        "meaning": "Drift",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ひょう",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "ただよ",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "If a <radical>tsunami</radical> hits your <radical>helicopter</radical> while you are <radical>jackhammer</radical>ing, it will <kanji>drift</kanji> out to sea. What were you doing with a jackhammer at a time like this? Now your helicopter is drifting away!",
+    "reading_mnemonic": "As it <kanji>drift</kanji>s away you shout, \"<reading>Heyooo</reading>! (ひょう).\" You know the helicopter probably can't hear you (or understand you) but maybe it will turn on and stop drifting away if you shout it enough.",
+    "meaning_hint": "Picture your helicopter as it drifts out to sea with the tsunami. ",
+    "reading_hint": "\"Heyoooo stop drifting awaaaay!!\"",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      103,
+      424,
+      207
+    ],
+    "amalgamation_subject_ids": [
+      7392,
+      7393,
+      7394
+    ],
+    "slug": "漂"
+  },
+  {
+    "id": 2102,
+    "type": "kanji",
+    "level": 50,
+    "characters": "翻",
+    "meanings": [
+      {
+        "meaning": "Flip",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ほん",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "ひるがえ",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "You have a <radical>number</radical>ed <radical>feather</radical>. Pick your favorite number and put it on the feather. Then, put the numbered feather on your head. When you put it on, you're able to <kanji>flip</kanji> and <kanji>flip</kanji> over and over.",
+    "reading_mnemonic": "You're pretty good at your <kanji>flip</kanji> technique, but you're not that good. You really need to practice and <reading>hone</reading> (ほん) your skills and get better.",
+    "meaning_hint": "Imagine yourself doing flips with this feather on your head. Flip flip flip.",
+    "reading_hint": "Or, maybe you get so good that you write a 本 (ほん) about doing a flip. Wow, you're good!",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      280,
+      213
+    ],
+    "amalgamation_subject_ids": [
+      7395,
+      7396,
+      7397
+    ],
+    "slug": "翻"
+  },
+  {
+    "id": 2103,
+    "type": "kanji",
+    "level": 50,
+    "characters": "軌",
+    "meanings": [
+      {
+        "meaning": "Rut",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "き",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "There are <radical>nine</radical> <radical>car</radical>s all driving in the same place. With so many cars driving in the same place, they create a <kanji>rut</kanji>.",
+    "reading_mnemonic": "To get out of the rut you have to put in a second <reading>key</reading> (き) that turns on the thrusters. You put in the key and press the \"take off\" button.",
+    "meaning_hint": "Imagine the cars spinning out in the rut. Spin spin spin. The rut gets bigger. Nine is too many cars.",
+    "reading_hint": "Imagine turning the thrusters key, then feeling the car lift off the ground. You'll finally get out of this <kanji>rut</kanji>!",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      93,
+      11
+    ],
+    "amalgamation_subject_ids": [
+      7398,
+      7399
+    ],
+    "slug": "軌"
+  },
+  {
+    "id": 2104,
+    "type": "kanji",
+    "level": 50,
+    "characters": "后",
+    "meanings": [
+      {
+        "meaning": "Empress",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "こう",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "ご",
+        "type": "onyomi",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "reading": "きさき",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "You walk out on a <radical>cliff</radical>, where you find in the <radical>ground</radical> a <radical>mouth</radical> poking out. It speaks: \"It is me, the <kanji>empress</kanji> of these lands!\"",
+    "reading_mnemonic": "When you finish unburying the <kanji>empress</kanji>, the first thing she says to you is: \"Please, you must hurry and take me to Emperor <reading>こう</reading>いち.\"",
+    "meaning_hint": "She was buried in the cliff down to her mouth so nobody would find her! You pull her out of the ground and soon what was just a mouth becomes a whole empress!",
+    "reading_hint": "It's only natural the empress would want to see her emperor. And right now, the emperor of these lands is Emperor こういち.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      116,
+      1,
+      16
+    ],
+    "amalgamation_subject_ids": [
+      7400,
+      9405
+    ],
+    "slug": "后"
+  },
+  {
+    "id": 2105,
+    "type": "kanji",
+    "level": 50,
+    "characters": "奮",
+    "meanings": [
+      {
+        "meaning": "Stirred Up",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ふん",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "ふる",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "A <radical>big</radical> <radical>turkey</radical> in the <radical>rice paddy</radical> is getting all <kanji>stirred up</kanji>. He's kicking up all the rice. Who stirred him up?",
+    "reading_mnemonic": "While the turkey is <kanji>stirred up</kanji>, it also looks like it's having a lot of <reading>fun</reading> (ふん). ",
+    "meaning_hint": "He is a really big turkey too. Like, 12 feet tall, or something. Don't want to stir up a turkey that's that big.",
+    "reading_hint": "Is it laughing? Oh no, this is bad, it's enjoying being stirred up, now we'll never stop it.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      18,
+      240,
+      51
+    ],
+    "amalgamation_subject_ids": [
+      7401,
+      7402
+    ],
+    "slug": "奮"
+  },
+  {
+    "id": 2106,
+    "type": "kanji",
+    "level": 50,
+    "characters": "亭",
+    "meanings": [
+      {
+        "meaning": "Restaurant",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Inn",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Pavilion",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "てい",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The <radical>restaurant</radical> radical and the <kanji>restaurant</kanji> kanji are the same! The meaning of this kanji also extends other resting places, like an <kanji>inn</kanji> or a <kanji>pavilion</kanji>.",
+    "reading_mnemonic": "This <kanji>restaurant</kanji> only serves <reading>tater</reading> (てい) tots. Really, would you ever want to go to a restaurant that didn't have tater tots? No.",
+    "meaning_hint": "Know your radicals, yo!",
+    "reading_hint": "Imagine going to a restaurant and seeing a menu of all different types and styles of tater tots and nothing else. Even the drinks are tater tot based. Mmm mm.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      290
+    ],
+    "amalgamation_subject_ids": [
+      7403
+    ],
+    "slug": "亭"
+  },
+  {
+    "id": 2107,
+    "type": "kanji",
+    "level": 50,
+    "characters": "仰",
+    "meanings": [
+      {
+        "meaning": "Look Up To",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ぎょう",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "こう",
+        "type": "onyomi",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "reading": "あお",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "The <radical>leader</radical> <radical>cat pirate</radical> is the greatest cat pirate of them all. It leads all the cat pirate leaders, even! This is truly a cat pirate <kanji>to look up to</kanji>.",
+    "reading_mnemonic": "Your job is to bring this leader of cat pirates (whom you <kanji>look up to</kanji>) its favorite food: <reading>gyo</reading>za (ぎょう). ",
+    "meaning_hint": "Imagine this majestic cat pirate leader of leaders. Feel in your heart that you look up to this cat pirate, truly.",
+    "reading_hint": "Of course, the gyoza is filled with fish, because we're talking about cat pirates, here.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      75,
+      340
+    ],
+    "amalgamation_subject_ids": [
+      7404,
+      7405,
+      7406,
+      7407
+    ],
+    "slug": "仰"
+  },
+  {
+    "id": 2108,
+    "type": "kanji",
+    "level": 50,
+    "characters": "伯",
+    "meanings": [
+      {
+        "meaning": "Chief",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "はく",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "お",
+        "type": "onyomi",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The <radical>leader</radical> all in <radical>white</radical> is the <kanji>chief</kanji>. All the other leaders are wearing some other color, but that's how you tell the chief apart from the other leaders.",
+    "reading_mnemonic": "The reading is the same as 白, which is included in this kanji. The other reading is お, and it's like the honorific 御, in a way. You'd want to be polite to someone who is the chief ______, right? That's why it could be お, too.",
+    "meaning_hint": "Imagine all the leaders standing around, then the chief person standing there all in white.",
+    "reading_hint": "You'll learn more about which reading to use when the vocabulary roll around. In the meantime, try to remember both of them the best you can!",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      75,
+      52
+    ],
+    "amalgamation_subject_ids": [
+      7408,
+      7409,
+      7613
+    ],
+    "slug": "伯"
+  },
+  {
+    "id": 2109,
+    "type": "kanji",
+    "level": 50,
+    "characters": "偶",
+    "meanings": [
+      {
+        "meaning": "Accidentally",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ぐう",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "たま",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "The <radical>leader</radical>, Master <radical>Splinter</radical> (the rat from Ninja Turtles) isn't even supposed to exist. He exists because someone <kanji>accidentally</kanji> poured ooze on him.",
+    "reading_mnemonic": "But really, if you do something <kanji>accidentally</kanji>, it's probably a <reading>goo</reading>d (ぐう) thing in a way. You learn a bit about how you can improve yourself so you don't do it again, or in Splinter's case, it's just a good mistake!",
+    "meaning_hint": "Imagine someone accidentally spilling ooze on a rat, then watch the rat turn into a sentient rat martial artist.",
+    "reading_hint": "However you look at it, try to make this accident be a good accident.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      75,
+      410
+    ],
+    "amalgamation_subject_ids": [
+      7410,
+      7411,
+      7412
+    ],
+    "slug": "偶"
+  },
+  {
+    "id": 2110,
+    "type": "kanji",
+    "level": 50,
+    "characters": "淀",
+    "meanings": [
+      {
+        "meaning": "Eddy",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "よど",
+        "type": "kunyomi",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <radical>tsunami</radical> hits a <radical>roof</radical> and then <radical>correct</radical>s itself. This causes it to swirl around, creating an <kanji>eddy</kanji>.",
+    "reading_mnemonic": "There is a person trying to create an <kanji>eddy</kanji> with a tsunami, and when their roof correction device is shown to be effective, they sing: \"This is how <reading>you do</reading> (よど) it.\"",
+    "meaning_hint": "An eddy requires water to change direction and then twirl around, and when the tsunami hits the roof, that's exactly what it does.",
+    "reading_hint": "Imagine them singing this, emphasizing the \"you do\" part of the song as they watch the eddy being formed.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      103,
+      78,
+      229
+    ],
+    "amalgamation_subject_ids": [
+      7413
+    ],
+    "slug": "淀"
+  },
+  {
+    "id": 2111,
+    "type": "kanji",
+    "level": 50,
+    "characters": "墳",
+    "meanings": [
+      {
+        "meaning": "Tomb",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ふん",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Sticking out of the <radical>dirt</radical>, there's a <radical>cross</radical> adorned with <radical>flowers</radical> and <radical>shellfish</radical> shells. This is a <kanji>tomb</kanji>. The flowers and shellfish were put here as decorations and to honor the dead that currently lie under the dirt. And the cross marks the tomb, obviously.",
+    "reading_mnemonic": "This is a <kanji>tomb</kanji>, but it feels really <reading>fun</reading> (ふん). Decorated with flowers and shellfish shells, it’s not a sad place at all. It's a fun place to remember all the fun times with people you loved.",
+    "meaning_hint": "Can you picture this big dirt tomb, with flowers and shellfish decorating it and a cross right on top?",
+    "reading_hint": "See this tomb, and you'll remember all the fun you had. It's decorated to make sure you feel that fun.\n\nFun fact: when you see 賁 in a kanji, the reading is probably going to be ふん.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      17,
+      15,
+      90,
+      94
+    ],
+    "amalgamation_subject_ids": [
+      7414,
+      7415
+    ],
+    "slug": "墳"
+  },
+  {
+    "id": 2112,
+    "type": "kanji",
+    "level": 50,
+    "characters": "壮",
+    "meanings": [
+      {
+        "meaning": "Robust",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "そう",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <radical>samurai</radical> who can fight with <radical>icicle</radical>s on him is more <kanji>robust</kanji> than regular samurai. Can you imagine how robust you'd have to be to fight in weather cold enough to form icicles on your body?",
+    "reading_mnemonic": "You may think it's just his <kanji>robust</kanji> body, but it's actually the samurai's robust <reading>sou</reading>l (そう) that keeps him fighting through the cold and the icicles.",
+    "meaning_hint": "Picture samurai standing in a line. One, two, three... woah. You look up. This guy has icicles growing off him and he's the size of a bus. Now that's a robust samurai.",
+    "reading_hint": "Physical robustness is just a reflection of the strength of your soul!",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      8826,
+      97
+    ],
+    "amalgamation_subject_ids": [
+      7416,
+      7417,
+      7418
+    ],
+    "slug": "壮"
+  },
+  {
+    "id": 2113,
+    "type": "kanji",
+    "level": 50,
+    "characters": "把",
+    "meanings": [
+      {
+        "meaning": "Bundle",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Grasp",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "は",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "わ",
+        "type": "onyomi",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Why would you put your <radical>fingers</radical> on a <radical>bed</radical>? To <kanji>bundle</kanji> up the sheets — maybe because you need to do laundry or something. <kanji>Grasp</kanji> that bundle of sheets tightly, and be careful not to let it unfurl as you carry it on over to the washing machine.",
+    "reading_mnemonic": "As you <kanji>bundle</kanji> up your sheets and <kanji>grasp</kanji> them tightly, you triumphantly exclaim, \"<reading>Hah</reading> (は)!\" to all your imaginary naysayers. In your mind, everyone doubted that you could actually bundle up your own sheets and launder them yourself.",
+    "meaning_hint": "Imagine pressing your fingers into the bed, grasping tightly and ripping the sheets free. Now bundle them up, tight as you can!",
+    "reading_hint": "Hah! Take that naysayers! Who's bundling their own sheets now? Me, that's who! Hah!",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      63,
+      100
+    ],
+    "amalgamation_subject_ids": [
+      7419,
+      7420
+    ],
+    "slug": "把"
+  },
+  {
+    "id": 2114,
+    "type": "kanji",
+    "level": 50,
+    "characters": "搬",
+    "meanings": [
+      {
+        "meaning": "Transport",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "はん",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "With your <radical>fingers</radical> you put some <radical>weapon</radical>s in a <radical>boat</radical> for <kanji>transport</kanji>. This is a transport boat and its your job to get these weapons from one place to another.",
+    "reading_mnemonic": "Hey! You're <kanji>transport</kanji>ing weapons just like <reading>Han</reading> (はん) Solo! I mean, it was a spaceship, not technically a boat, but he definitely used the Millennium Falcon as a transport.",
+    "meaning_hint": "Imagine loading a bunch of weapons into a boat and sailing off to transport them somewhere else.",
+    "reading_hint": "Picture yourself as a cool smuggler, transporting stolen... I mean... totally legitimate weapons from one place to another. Just like Han Solo!",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      63,
+      149,
+      160
+    ],
+    "amalgamation_subject_ids": [
+      7421,
+      7422,
+      7423
+    ],
+    "slug": "搬"
+  },
+  {
+    "id": 2116,
+    "type": "kanji",
+    "level": 50,
+    "characters": "洞",
+    "meanings": [
+      {
+        "meaning": "Cave",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "どう",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "ほら",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "A <radical>tsunami</radical> is the <radical>same</radical> as a <kanji>cave</kanji>. Because, if a wave is big enough, it will curl over on itself, creating a sort of cave within the wave. That's why it's the same as a cave!",
+    "reading_mnemonic": "Best way to remember the reading for this kanji is to think about how the shape of a cave is the shape of a <reading>dou</reading>ghnut (どう).",
+    "meaning_hint": "Also, imagine a tsunami hitting a cave, becoming the same as the cave (since a cave will shape it).",
+    "reading_hint": "Also note that the 同 part of this kanji gives away the reading as well. 同 and 洞 have the same readings!",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      103,
+      341
+    ],
+    "amalgamation_subject_ids": [
+      7426,
+      7427,
+      7428
+    ],
+    "slug": "洞"
+  },
+  {
+    "id": 2117,
+    "type": "kanji",
+    "level": 50,
+    "characters": "涯",
+    "meanings": [
+      {
+        "meaning": "Horizon",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "がい",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "はて",
+        "type": "kunyomi",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "meaning_mnemonic": "There is a <radical>tsunami</radical> coming up over a <radical>cliff</radical> made of <radical>dirt</radical>. You can see this happening very far away because it's right on the <kanji>horizon</kanji>.",
+    "reading_mnemonic": "You squint into the <kanji>horizon</kanji> and see something else. There's some <reading>guy</reading> (がい) up there. And he's... he's being swept away by the tsunami. The guy disappears into the horizon. The guy is gone.",
+    "meaning_hint": "Picture the tsunami breaking over the cliff on the horizon. It would be beautiful if it wasn't so frightening.",
+    "reading_hint": "You wonder who that guy was. You wonder why he was there. You wonder if he's still alive out there, past the horizon.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      103,
+      116,
+      17
+    ],
+    "amalgamation_subject_ids": [
+      7429
+    ],
+    "slug": "涯"
+  },
+  {
+    "id": 2118,
+    "type": "kanji",
+    "level": 50,
+    "characters": "疫",
+    "meanings": [
+      {
+        "meaning": "Epidemic",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "えき",
+        "type": "onyomi",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Turn a <radical>sick</radical>ness into a <radical>weapon</radical> and it becomes an <kanji>epidemic</kanji>. This sickness spreads to everyone and it's all your fault because you put it in the water supply.",
+    "reading_mnemonic": "These <kanji>epidemic</kanji>s spread by <reading>駅</reading> (えき). Each train takes the sickness and shoots off in a different direction, spreading it further.",
+    "meaning_hint": "Imagine if countries decided to make sick weapons that would spread epidemics like this all over part of the world. Let's hope they don't...",
+    "reading_hint": "Picture a single 駅 on a map, bright red. Now watch the red spread to all of the other 駅 on the map, dyeing them red and spreading the epidemic all over your country.",
+    "parts_of_speech": null,
+    "patterns_of_use": null,
+    "context_sentences": null,
+    "component_subject_ids": [
+      187,
+      160
+    ],
+    "amalgamation_subject_ids": [
+      7430,
+      7431,
+      7432
+    ],
+    "slug": "疫"
+  },
+  {
+    "id": 4085,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "公告",
+    "meanings": [
+      {
+        "meaning": "Public Notice",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Public Announcement",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "こうこく",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <kanji>public</kanji> <kanji>announcement</kanji> is a <vocabulary>public notice</vocabulary>.\n\n公告 looks and sounds a lot like 広告, but the meanings are different. You might remember 広告 is for advertisements, but 公告 here is for the kind of official statements that companies or governments put out for the public, especially shareholders, creditors, or other stakeholders.\n\nYou can remember 公告 is a public notice because the kanji for \"public\" is 公, and it's not covered by a canopy like the other one. It's uncovered, all out in the open for everyone to see — public!",
+    "reading_mnemonic": "This is a jukugo word, which usually means on'yomi readings from the kanji. If you know the readings of your kanji you'll know how to read this as well.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "verbal noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Did you already see Tofugu's public, financial announcement?",
+        "ja": "トーフグの決算公告、もう見ましたか。"
+      },
+      {
+        "en": "Tofugu decided to put up an important public notice about Koichi in an official telegram.",
+        "ja": "トーフグは、日本政府の官報にコウイチについての重大な公告をのせることにしました。"
+      },
+      {
+        "en": "There is a law in Japan called the Electronic Public Notice Regulation. Do you have anything like that in your country?",
+        "ja": "日本には、電子公告規則という法律がありますが、あなたの国はどうですか？"
+      }
+    ],
+    "component_subject_ids": [
+      499,
+      1031
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "公告"
+  },
+  {
+    "id": 4611,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "律動",
+    "meanings": [
+      {
+        "meaning": "Rhythm",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "りつどう",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The <kanji>law</kanji> of <kanji>move</kanji>ment is governed by <vocabulary>rhythm</vocabulary>. Imagine moving around to a boss beat. As you move, you start to feel the rhythm in your step. Go ahead and walk around your room and feel this rhythm. \n\nNote that リズム is a much more common word to use for \"rhythm,\" but you may see the kanji version sometimes in formal writing. One thing you will see more often is 律動的 which means \"rhythmic.\"",
+    "reading_mnemonic": "This is a jukugo word, which usually means on'yomi readings from the kanji. If you know the readings of your kanji you'll know how to read this as well.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "verbal noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "This music is very rhythmic.",
+        "ja": "この音楽はとても律動的ですね。"
+      },
+      {
+        "en": "Out of the Tofugu team, Kanae was doing the radio gymnastics the most rhythmically.",
+        "ja": "トーフグチームの中で、一番律動的にラジオ体操をしていたのは、カナエです。"
+      },
+      {
+        "en": "This morning, I saw a lot of rabbits jumping rhythmically in my garden.",
+        "ja": "今朝、たくさんのウサギが庭で律動的に飛び跳ねているのを見ました。"
+      }
+    ],
+    "component_subject_ids": [
+      1197,
+      827
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "律動"
+  },
+  {
+    "id": 4974,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "貯える",
+    "meanings": [
+      {
+        "meaning": "To Set Aside",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Store Up",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Save Up",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "たくわえる",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Because the hiragana ends with an う sound, you know this word is a verb. Notice how it shares its reading with 蓄える and its kanji with 貯める? It also has a similar meaning — <vocabulary>to set aside</vocabulary>.\n\nNote that 貯える is less common in modern writing, and often feels a little old-fashioned. But you might still see it in contexts where it means <vocabulary>to store up</vocabulary> food and supplies for future needs (like 蓄える) or <vocabulary>to save up</vocabulary> money (like 貯める).",
+    "reading_mnemonic": "This shares a reading with 蓄える, which makes sense since their meanings are so similar! Here's a mnemonic just in case you don't remember the reading:\n\nYou need <vocabulary>to set aside</vocabulary> some things, so you <reading>take one</reading> (たくわ) and set it aside, then take one more and set it aside again. Repeat this process <vocabulary>to store up</vocabulary> lots of things over time.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "transitive verb",
+      "ichidan verb"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "We're poor, but we intend to save for our child's education somehow.",
+        "ja": "貧乏ですが、何とか子供の学資は貯えるつもりです。"
+      },
+      {
+        "en": "We've been setting aside food and water in the warehouse in case an earthquake happens.",
+        "ja": "地震が起きた時のために、倉庫に食料品や水を貯えてるんです。"
+      },
+      {
+        "en": "We need to save up some funds before we can start a big business.",
+        "ja": "大きなビジネスを始める前に、元手を貯える必要がある。"
+      }
+    ],
+    "component_subject_ids": [
+      1290
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "貯える"
+  },
+  {
+    "id": 6994,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "歳暮",
+    "meanings": [
+      {
+        "meaning": "Year-End Gift",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "せいぼ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Here, 歳 means <kanji>year</kanji> and 暮 comes from 暮れる (to end). So 歳暮 literally means \"end of the year,\" but in modern Japanese, this almost always refers to a <vocabulary>year-end gift</vocabulary>, which is basically a way to say thanks before the year wraps up.\n\n歳暮 is almost always used with the honorific お, as in お歳暮. It's a formal gift, like nicely-wrapped boxed sweets or coffee sent to bosses, clients, or people who have helped you during the year.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You haven't learned this reading for 歳 yet, so here's a mnemonic to help you out:\n\nThere's one <vocabulary>year-end gift</vocabulary> that always makes people happy: a <reading>sa</reading>ber (せい). Who wouldn't be stoked to get a saber as an end-of-year gift? It might be a little tricky to wrap, though…",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Are you sure you have the proper year-end gift for your boss?",
+        "ja": "本当にちゃんと上司へのお歳暮持ったの？"
+      }
+    ],
+    "component_subject_ids": [
+      1953,
+      1527
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "歳暮"
+  },
+  {
+    "id": 7192,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "騎馬",
+    "meanings": [
+      {
+        "meaning": "Riding A Horse",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Mounted",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Equestrian",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "きば",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <kanji>horse riding</kanji> <kanji>horse</kanji> is what you need for <vocabulary>riding a horse</vocabulary>.\n\nThis is a formal word and it’s typically used at the beginning of compounds where you'll see it translated as things like <vocabulary>mounted</vocabulary>, as in \"mounted police,\" or <vocabulary>equestrian</vocabulary>, as in “equestrian peoples.” It's working like an adjective there, but it's still a noun in Japanese.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I have to wake up early tomorrow morning to practice for the athletic meet’s mock cavalry battle.",
+        "ja": "運動会の騎馬戦の練習があるので、明日は早起きしなくてはいけません。"
+      },
+      {
+        "en": "\"I saw a police officer riding a horse earlier!\" \"Oh, you mean mounted police. Do you not have them in Japan?”",
+        "ja": "「さっき馬に乗った警察官を見たよ！」「ああ、騎馬警官って言うんだよ。日本にはいないの？」"
+      },
+      {
+        "en": "The people of Mongolia and Kazakhstan are known as equestrian peoples.",
+        "ja": "モンゴルやカザフスタンの人々は、騎馬民族として知られている。"
+      }
+    ],
+    "component_subject_ids": [
+      2025,
+      692
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "騎馬"
+  },
+  {
+    "id": 7194,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "騎兵",
+    "meanings": [
+      {
+        "meaning": "Cavalry",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "きへい",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <kanji>horse riding</kanji> <kanji>soldier</kanji> is a member of the <vocabulary>cavalry</vocabulary>.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "That photo of the cavalries reminds me a bit of my youth.",
+        "ja": "その騎兵の写真、なんだか若かりし頃を思い出すな。"
+      }
+    ],
+    "component_subject_ids": [
+      2025,
+      1000
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "騎兵"
+  },
+  {
+    "id": 7334,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "桑原",
+    "meanings": [
+      {
+        "meaning": "Mulberry Field",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Kuwabara",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "くわばら",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <kanji>mulberry</kanji> <kanji>field</kanji> is a <vocabulary>mulberry field</vocabulary>.\n\nBased on an old belief that lightning does not strike mulberry fields, 桑原 (often recited twice, as in \"桑原桑原\") can also be used as a charm to ward off undesirable events, though it's pretty old-fashioned.\n\nApart from that use, 桑原 now mainly refers to the family name <vocabulary>Kuwabara</vocabulary>, like one of the main protagonists of the anime and manga series 幽遊白書.",
+    "reading_mnemonic": "These are both the kun'yomi readings, but you haven't learned this for 原 yet. It's actually the rendaku'd version, so let's just use a mnemonic to remember it instead:\n\nYou know you're in a <vocabulary>mulberry field</vocabulary> when you see a bunch of capy<reading>bara</reading>s (ばら) rolling around in there with you. Capybaras love mulberries! Picture a whole family of capybaras munching on mulberries. Mm Mmm!",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "proper noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Let's ask Kuwabara-san!",
+        "ja": "桑原さんに聞いてみましょう！"
+      },
+      {
+        "en": "Wha-, how scary! Knock on wood that that won’t happen!",
+        "ja": "えっ、こわっ！桑原桑原！"
+      },
+      {
+        "en": "People started calling this place \"Kuwabara\" because there used to be a lot of mulberry fields here.",
+        "ja": "かつては桑畑がたくさんあったため、この場所は「桑原」と呼ばれるようになりました。"
+      }
+    ],
+    "component_subject_ids": [
+      2075,
+      995
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "桑原",
+    "collocations": [
+      {
+        "ja": "桑原さん",
+        "en": "Mr. Kuwabara, Ms. Kuwabara"
+      },
+      {
+        "ja": "桑原先生",
+        "en": "Doctor Kuwabara, Professor Kuwabara"
+      },
+      {
+        "ja": "桑原桑原",
+        "en": "a charm spoken to ward off undesirable events"
+      },
+      {
+        "ja": "桑原に雷が落ちなくなる",
+        "en": "lightning no longer strikes mulberry fields"
+      },
+      {
+        "ja": "桑原に出会う",
+        "en": "to meet someone named Kuwabara"
+      }
+    ]
+  },
+  {
+    "id": 7356,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "皇太子妃",
+    "meanings": [
+      {
+        "meaning": "Crown Princess",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Crown Princess Consort",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "こうたいしひ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Remember how 皇太子 is \"crown prince\"? Well, when a crown prince gets married his royal consort is the <vocabulary>crown princess</vocabulary>.\n\n皇太子妃 specifically refers to the wife of the Crown Prince, rather than a woman who is the heir to the throne herself. Technically speaking, she is a <vocabulary>crown princess consort</vocabulary>.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "There ain't no way the Crown Princess would volunteer for the army.",
+        "ja": "皇太子妃が軍に志願するはずねぇだろうが。"
+      },
+      {
+        "en": "The Crown Princess's words had the mysterious power to end quarrels.",
+        "ja": "皇太子妃の言葉は、争いを収める不思議な力を持っていた。"
+      },
+      {
+        "en": "The Crown Princess read books until late each night to learn the customs of the new land.",
+        "ja": "皇太子妃は新しい国の風習を学ぶため、毎夜遅くまで書を読んだ。"
+      },
+      {
+        "en": "The Crown Princess wordlessly saw the Crown Prince off as he left on campaign.",
+        "ja": "皇太子妃は遠征に出る皇太子の背を、言葉なく見送った。"
+      },
+      {
+        "en": "The Crown Princess' final words are still spoken of as a palace mystery.",
+        "ja": "皇太子妃が最後に残した言葉は、今も宮廷の謎として語られている。"
+      }
+    ],
+    "component_subject_ids": [
+      1531,
+      505,
+      462,
+      2082
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "皇太子妃",
+    "collocations": [
+      {
+        "ja": "皇太子妃がいる",
+        "en": "the Crown Princess is present, there is a Crown Princess"
+      },
+      {
+        "ja": "皇太子妃がする",
+        "en": "the Crown Princess does"
+      },
+      {
+        "ja": "皇太子妃が来る",
+        "en": "the Crown Princess comes"
+      },
+      {
+        "ja": "皇太子妃になる",
+        "en": "to become Crown Princess"
+      },
+      {
+        "ja": "皇太子妃にする",
+        "en": "to make someone Crown Princess"
+      },
+      {
+        "ja": "皇太子妃に迎える",
+        "en": "to take someone as one's Crown Princess"
+      }
+    ]
+  },
+  {
+    "id": 7358,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "溶ける",
+    "meanings": [
+      {
+        "meaning": "To Melt",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Dissolve",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Thaw",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "とける",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "溶かす is \"to melt something\" and that makes 溶ける <vocabulary>to melt</vocabulary> (where something just melts, and you're not doing the melting).",
+    "reading_mnemonic": "The reading comes from 溶かす.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "intransitive verb",
+      "ichidan verb"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Imagine that the glittering stars are all melting into the night sky.",
+        "ja": "あの光り輝く星々が、夜空に溶けるのを想像してみてください。"
+      }
+    ],
+    "component_subject_ids": [
+      2030
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "溶ける"
+  },
+  {
+    "id": 7359,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "悪賢い",
+    "meanings": [
+      {
+        "meaning": "Devious",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Cunning",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Crafty",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Wily",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "わるがしこい",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Someone who is <kanji>bad</kanji> but also <kanji>clever</kanji> (賢い) is someone who is using their cleverness for evil. When you refer to clever evil people, usually you describe them not as \"clever\" but as <vocabulary>devious</vocabulary>, <vocabulary>cunning</vocabulary>, or other things.",
+    "reading_mnemonic": "The reading is 悪い and 賢い combined together into one word. Be careful of the rendaku.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "い adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "He’s such a cunning guy and he’s very good at feigning innocence too.",
+        "ja": "あいつは悪賢い男で、猫かぶりが大のお得意なんだ。"
+      }
+    ],
+    "component_subject_ids": [
+      829,
+      2033
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "悪賢い"
+  },
+  {
+    "id": 7360,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "輝き",
+    "meanings": [
+      {
+        "meaning": "Radiance",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Brightness",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Sparkle",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "かがやき",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "If 輝く is \"to shine\" or \"to glitter\" think about the noun version of this. This would be <vocabulary>radiance</vocabulary>. Radiance can come in the form of shining and glittering.",
+    "reading_mnemonic": "The reading comes from 輝く.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I was disoriented by the radiance of the diamond.",
+        "ja": "私はそのダイヤモンドの輝きに目がくらんでしまいました。"
+      }
+    ],
+    "component_subject_ids": [
+      2034
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "輝き"
+  },
+  {
+    "id": 7361,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "蟹",
+    "meanings": [
+      {
+        "meaning": "Crab",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "かに",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The meaning is the same as the kanji's meaning, <kanji>crab</kanji>. If you know this word, and you know the word 鰐 as well... then, well, you know something, though I'm not sure what that something is.",
+    "reading_mnemonic": "The reading is the same as the one you learned with the kanji. But you knew that already, didn't you?",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I’m getting hungry. I’m looking forward to having crab for dinner.",
+        "ja": "お腹がすいてきた。晩ご飯の蟹が楽しみだ。"
+      }
+    ],
+    "component_subject_ids": [
+      2092
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "蟹"
+  },
+  {
+    "id": 7362,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "鰐",
+    "meanings": [
+      {
+        "meaning": "Alligator",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Crocodile",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "わに",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The great <kanji>alligator</kanji>! This can mean both <vocabulary>alligator</vocabulary> or <vocabulary>crocodile</vocabulary>, because really, they're not so different, are they? No crabigator, that's for sure.",
+    "reading_mnemonic": "The reading is a reading you've known your whole life. It's like you were born with the reading, whispering in your ear, ready to emerge at just the right moment... and that moment is now.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "の adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "This alligator statue is in the way.",
+        "ja": "この鰐の置物、邪魔なんだけど。"
+      },
+      {
+        "en": "You can handwrite the kanji for WaniKani without looking at anything? That's amazing!",
+        "ja": "鰐蟹って漢字、何も見ずに手書きで書けるの？すごいね！"
+      },
+      {
+        "en": "I have a stuffed alligator displayed in my room.",
+        "ja": "鰐の剥製が部屋に飾ってあります。"
+      }
+    ],
+    "component_subject_ids": [
+      2091
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "鰐"
+  },
+  {
+    "id": 7363,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "鬱陶しい",
+    "meanings": [
+      {
+        "meaning": "Gloomy",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Depressing",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Annoying",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "うっとうしい",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "<kanji>Gloom</kanji> <kanji>pottery</kanji> is... well, it's <vocabulary>gloomy</vocabulary> and <vocabulary>depressing</vocabulary>!\n\nThis word can also mean <vocabulary>annoying</vocabulary>. If something or someone always makes you feel gloomy, you'll probably think it's annoying, right?",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own. Be careful of the shortening, and don't be tricked by the hiragana sticking out. The readings of the kanji don't change.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "い adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "\"This girl is so annoying.\" \"Yo, don't worry about it.\"",
+        "ja": "「この女マジ鬱陶しいんだけど。」「よー。気にすんなって。」"
+      },
+      {
+        "en": "The gloomy rain has been persisting, hasn't it?",
+        "ja": "鬱陶しい雨が続いてるね。"
+      },
+      {
+        "en": "Yeah, it's been depressing with the constant overcast skies.",
+        "ja": "うん。ずっと曇り空ばかりで鬱陶しいよ。"
+      }
+    ],
+    "component_subject_ids": [
+      2090,
+      2070
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "鬱陶しい"
+  },
+  {
+    "id": 7364,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "峰",
+    "meanings": [
+      {
+        "meaning": "Summit",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Peak",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Ridge",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "みね",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The kanji and the word are exactly the same. That means they share meanings as well. Can also be <vocabulary>peak</vocabulary> or <vocabulary>ridge</vocabulary>.",
+    "reading_mnemonic": "Look up at the <vocabulary>summit</vocabulary>. It's such a <reading>mean</reading> (みね) summit. So big, so stormy, so mean.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "My sister and I climbed up to the peak of Mt. Fuji, rising up above the clouds.",
+        "ja": "妹と私は、雲の上にそびえる富士山の峰に登頂しました。"
+      }
+    ],
+    "component_subject_ids": [
+      2084
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "峰"
+  },
+  {
+    "id": 7365,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "連峰",
+    "meanings": [
+      {
+        "meaning": "Mountain Range",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "れんぽう",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "<kanji>Take along</kanji> this <kanji>summit</kanji> and move it across a range, visiting more summits. One summit after another you take the summit along to. By covering this many summits, you notice there's a string of mountains. This is a <vocabulary>mountain range</vocabulary>!",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own. Watch out for the rendaku.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Today’s mountain range cleared up nicely and the view is great.",
+        "ja": "今日の連峰はよく晴れていて見晴らしがいいです。"
+      }
+    ],
+    "component_subject_ids": [
+      1084,
+      2084
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "連峰"
+  },
+  {
+    "id": 7366,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "巧い",
+    "meanings": [
+      {
+        "meaning": "Adept",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Skillful",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Clever",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "うまい",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "You're so <kanji>adept</kanji>! That makes you <vocabulary>adept</vocabulary> at that thing. <vocabulary>Skillful</vocabulary> and <vocabulary>clever</vocabulary> are other ways to do it too.",
+    "reading_mnemonic": "Remember 旨い, which means \"delicious\"? Remember how it also means \"skillful\" and \"clever\"? It's the same with this word, and the reading is the same as well.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "い adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "It’s too good to be true. What are you scheming?",
+        "ja": "話が巧すぎるぜ。何か企んでるだろ？"
+      }
+    ],
+    "component_subject_ids": [
+      2085
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "巧い"
+  },
+  {
+    "id": 7367,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "巧妙",
+    "meanings": [
+      {
+        "meaning": "Clever",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Ingenious",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Skillful",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "こうみょう",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Something that is <kanji>adept</kanji> but <kanji>peculiar</kanji> in how adept it is would have to be something truly <vocabulary>clever</vocabulary> and <vocabulary>ingenious</vocabulary>. Like a clever scam or trick.\n\n巧妙 is typically used to describe deceptive actions, techniques, or methods that are not only <vocabulary>skillful</vocabulary> but also somewhat sly or crafty. It indicates a level of sophistication, often involving clever scheming or manipulation. ",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "な adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "The evil witch cleverly pretended to approach the girl by mere chance.",
+        "ja": "ある邪悪な魔法使いが、巧妙に偶然を装って女性に近づきました。"
+      }
+    ],
+    "component_subject_ids": [
+      2085,
+      1364
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "巧妙"
+  },
+  {
+    "id": 7368,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "風邪",
+    "meanings": [
+      {
+        "meaning": "Cold",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Common Cold",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "かぜ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <kanji>wind</kanji> that is <kanji>wicked</kanji> comes and blows on you. It's so cold, and ends up getting you sick. You now have a <vocabulary>cold</vocabulary>.",
+    "reading_mnemonic": "Strangely, the reading for this word is the same as the vocab reading of 風 (かぜ). That's probably going to be the easiest way to remember this, especially since otherwise the reading would be one big horrible exception.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "\"Why aren’t you coming to your mom’s funeral?\" \"’Cause I caught a cold.\"",
+        "ja": "「なんで母親の葬式に来ないの？」「風邪ひいてるからだよ。」"
+      }
+    ],
+    "component_subject_ids": [
+      853,
+      2086
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "風邪"
+  },
+  {
+    "id": 7369,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "邪魔",
+    "meanings": [
+      {
+        "meaning": "Hindrance",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Intrusion",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "じゃま",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <kanji>wicked</kanji> <kanji>devil</kanji>! Ugh, I hate those things. They're always a <vocabulary>hindrance</vocabulary> and <vocabulary>intrusion</vocabulary>. Just imagine a wicked devil hanging out in your house, eating your food, and sleeping on your bed. What a hindrance.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "verbal noun",
+      "な adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Don’t stand in my way. I can do it by myself!",
+        "ja": "私の邪魔をするな。一人で出来るよ！"
+      }
+    ],
+    "component_subject_ids": [
+      2086,
+      1945
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "邪魔"
+  },
+  {
+    "id": 7370,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "邪",
+    "meanings": [
+      {
+        "meaning": "Wicked",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Evil",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "よこしま",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The kanji and the word are exactly the same. That means they share meanings as well.",
+    "reading_mnemonic": "This is a long reading for such a short word! Think of something being <vocabulary>wicked</vocabulary>. <vocabulary>Evil</vocabulary>, even! But what is wicked? It's the side of the island... but only the side. It's the <reading>横島</reading> (よこしま).",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "な adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "God saw through my wicked heart.",
+        "ja": "神様は私の邪な心を見透かしていらっしゃったんだわ。"
+      }
+    ],
+    "component_subject_ids": [
+      2086
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "邪"
+  },
+  {
+    "id": 7371,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "下駄",
+    "meanings": [
+      {
+        "meaning": "Geta",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Japanese Wooden Clogs",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "げた",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Look <kanji>below</kanji> you. These things carry your <kanji>burdensome</kanji> weight. All of it. These are the shoes you wear, though in this case they are specifically <vocabulary>geta</vocabulary>, or <vocabulary>Japanese wooden clogs</vocabulary>. The clogs themselves are kind of burdensome and hard to wear too, actually, so you can think of it that way as well.",
+    "reading_mnemonic": "The reading for 駄 is the secondary kanji reading. Instead of だ it's た. Hopefully you've heard of \"geta\" before. This will make it really easy for you to remember the reading of this vocab word.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "These wooden clogs come in two colors.",
+        "ja": "こちらの下駄は二色のお色をご用意しております。"
+      }
+    ],
+    "component_subject_ids": [
+      451,
+      2087
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "下駄"
+  },
+  {
+    "id": 7372,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "駄目",
+    "meanings": [
+      {
+        "meaning": "Not Good",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Hopeless",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Cannot",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Not Allowed",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "だめ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "If something is <kanji>burdensome</kanji> to the <kanji>eye</kanji> (when you look at it), you know that that thing is <vocabulary>not good</vocabulary> or <vocabulary>hopeless</vocabulary>. Just look at that burdensome thing with your eye. This can also mean <vocabulary>not allowed</vocabulary>. Parents say this to their kids all the time.",
+    "reading_mnemonic": "The readings are the readings you learned with the kanji.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "な adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "You absolutely cannot go on a trip with a boy!",
+        "ja": "男の子と旅行に行くのは、絶対に駄目ですからね！"
+      }
+    ],
+    "component_subject_ids": [
+      2087,
+      492
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "駄目"
+  },
+  {
+    "id": 7373,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "無駄",
+    "meanings": [
+      {
+        "meaning": "Futility",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Uselessness",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Pointlessness",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "むだ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "<kanji>Nothing</kanji> but <kanji>burdensome</kanji>. That's all you get out of doing this task. The <vocabulary>futility</vocabulary> of it is ridiculous. The <vocabulary>uselessness</vocabulary> is huge.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "な adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Just saying it is useless. Fugu never listens to advice.",
+        "ja": "言うだけ無駄だよ。フグは決して忠告には耳を貸さないんだから。"
+      }
+    ],
+    "component_subject_ids": [
+      1008,
+      2087
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "無駄"
+  },
+  {
+    "id": 7374,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "唐突",
+    "meanings": [
+      {
+        "meaning": "Abrupt",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Unexpected",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Sudden",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "とうとつ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <kanji>sudden</kanji> <kanji>stab</kanji> is <vocabulary>abrupt</vocabulary> and <vocabulary>unexpected</vocabulary>. Quick, dodge!!\n\n唐突 describes sudden actions or events that catch people off guard.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "な adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "She suddenly asked me to repair her car.",
+        "ja": "彼女、唐突に車の修理をしてほしいって俺に頼んできたんだよ。"
+      }
+    ],
+    "component_subject_ids": [
+      2088,
+      1304
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "唐突"
+  },
+  {
+    "id": 7375,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "法廷",
+    "meanings": [
+      {
+        "meaning": "Court",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Courtroom",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ほうてい",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The <kanji>law</kanji> <kanji>courts</kanji> are the <vocabulary>court</vocabulary>s you visit to get law distributed. The room in which you do this in is a <vocabulary>courtroom</vocabulary>.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "の adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Do you know how much longer we will be in this courtroom?",
+        "ja": "あとどれくらい私達がこの法廷にいることになるか分かりますか？"
+      }
+    ],
+    "component_subject_ids": [
+      949,
+      2089
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "法廷"
+  },
+  {
+    "id": 7376,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "宮廷",
+    "meanings": [
+      {
+        "meaning": "Imperial Court",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Royal Court",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "きゅうてい",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "<kanji>Shinto shrine</kanji> <kanji>courts</kanji> are the courts of the Shinto shrines. Shinto is often associated with the emperor, which is why this the <vocabulary>imperial court</vocabulary>. <vocabulary>Royal court</vocabulary> will do as well.",
+    "reading_mnemonic": "The reading for 宮 is one you haven't seen before. Just think about how <reading>cu</reading>te (きゅう) this imperial court is. It's a My Little Pony imperial court, or something.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "の adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "A chest cold is going around the Imperial Court.",
+        "ja": "宮廷では咳風邪が流行っています。"
+      }
+    ],
+    "component_subject_ids": [
+      1161,
+      2089
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "宮廷"
+  },
+  {
+    "id": 7377,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "名簿",
+    "meanings": [
+      {
+        "meaning": "Register Of Names",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "List Of Names",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Roll",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "めいぼ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <kanji>name</kanji> <kanji>record book</kanji> is a book that contains names. That is a <vocabulary>register of names</vocabulary> or a <vocabulary>list of names</vocabulary>. Is your name on the list?",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "He laid face up and looked through all the names in the register.",
+        "ja": "彼は仰向けに寝転がって、名簿の全ての名前に目を通した。"
+      }
+    ],
+    "component_subject_ids": [
+      544,
+      2093
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "名簿"
+  },
+  {
+    "id": 7378,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "帳簿",
+    "meanings": [
+      {
+        "meaning": "Account Book",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Register",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Ledger",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ちょうぼ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <kanji>notebook</kanji> that is also a <kanji>record book</kanji> is an <vocabulary>account book</vocabulary> or <vocabulary>register</vocabulary>, showing the records of all the transactions that have gone through.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I didn’t think of the idea to burn the account book.",
+        "ja": "帳簿を燃やしてしまうという考えは思いつきませんでした。"
+      }
+    ],
+    "component_subject_ids": [
+      2012,
+      2093
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "帳簿"
+  },
+  {
+    "id": 7379,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "表彰",
+    "meanings": [
+      {
+        "meaning": "Public Acknowledgement",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Public Recognition",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Commendation",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ひょうしょう",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "You want people to <kanji>express</kanji> how they feel about you in a <kanji>clear</kanji> manner, so you demand they give you <vocabulary>public acknowledgement</vocabulary>. You want clear, concise <vocabulary>public recognition</vocabulary> for all of your amazing talents, skills, and for reaching level 50 of WaniKani. Maybe they'll throw you a parade!",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "verbal noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I came home without attending the awards ceremony.",
+        "ja": "表彰式には出席せずに帰ってきてしまいました。"
+      }
+    ],
+    "component_subject_ids": [
+      720,
+      2094
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "表彰"
+  },
+  {
+    "id": 7380,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "漫画",
+    "meanings": [
+      {
+        "meaning": "Manga",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Japanese Comics",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "まんが",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "<kanji>Comic</kanji> <kanji>drawing</kanji>s are <vocabulary>manga</vocabulary>, a.k.a. <vocabulary>Japanese comics</vocabulary>.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "There are various styles in manga.",
+        "ja": "漫画には色々な形式があります。"
+      }
+    ],
+    "component_subject_ids": [
+      2095,
+      629
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "漫画"
+  },
+  {
+    "id": 7381,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "漫才",
+    "meanings": [
+      {
+        "meaning": "Comic Dialogue",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Comedy Double Act",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "まんざい",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <kanji>comic</kanji> <kanji>talent</kanji>! And not just one, but two comic talents, because this means a <vocabulary>comic dialogue</vocabulary> or a <vocabulary>comedy double act</vocabulary>. \n\nMore specifically, 漫才 refers to a double act that features a \"funny man\" (ボケ) and \"straight man\" (ツッコミ) in a comic dialogue routine. 漫才 is one of the most popular forms of comedy in Japan.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own. Watch out for the rendaku.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Watching comedy double acts and laughing loudly relieves my stress.",
+        "ja": "漫才を見て大声で笑うことはストレス解消になる。"
+      }
+    ],
+    "component_subject_ids": [
+      2095,
+      468
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "漫才"
+  },
+  {
+    "id": 7382,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "訂正",
+    "meanings": [
+      {
+        "meaning": "Correction",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Revision",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ていせい",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "When you <kanji>revise</kanji> something to make it <kanji>correct</kanji> you are doing a <vocabulary>correction</vocabulary> and <vocabulary>revision</vocabulary>.\n\n訂正 refers to officially correcting mistakes in written or spoken content, like documents, reports, or statements. It can describe both the act of correcting and the correction itself.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "verbal noun",
+      "の adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "If I make a mistake in Japanese would you mind correcting it on the spot for me?",
+        "ja": "もし私の日本語に間違いがあれば、その場で訂正してもらってもいいですか？"
+      }
+    ],
+    "component_subject_ids": [
+      2096,
+      488
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "訂正"
+  },
+  {
+    "id": 7383,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "改訂版",
+    "meanings": [
+      {
+        "meaning": "Revised Edition",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "かいていばん",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The <kanji>renew</kanji>ed and <kanji>revise</kanji>d <kanji>edition</kanji> of something is the <vocabulary>revised edition</vocabulary>.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own. Watch out for the rendaku.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "If the bus schedule was revised, I need the revised edition.",
+        "ja": "バスの時刻が改訂されたなら、改訂版の時刻表をもらわなきゃ。"
+      }
+    ],
+    "component_subject_ids": [
+      1082,
+      2096,
+      1421
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "改訂版"
+  },
+  {
+    "id": 7384,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "諮問",
+    "meanings": [
+      {
+        "meaning": "Consultation",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Consulting",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Formal Request For Advice",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "しもん",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "When you need to <kanji>consult</kanji> someone on a <kanji>problem</kanji>, you schedule a <vocabulary>consultation</vocabulary> with them. \n\n諮問 is a very formal word for consultation or seeking advice, usually in the context of a government body or authority asking a council for their opinion. \n政府が委員会に諮問する means the government refers a matter to a committee for deliberation or advice, for example. This also appears in names for advisory committees (諮問委員会).",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "verbal noun",
+      "の adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "The Council on Economic and Fiscal Policy plans to hold a meeting on the same day.",
+        "ja": "その日は経済財政諮問会議が開催される予定です。"
+      }
+    ],
+    "component_subject_ids": [
+      2097,
+      859
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "諮問"
+  },
+  {
+    "id": 7385,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "諮る",
+    "meanings": [
+      {
+        "meaning": "To Consult With",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Confer With",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "はかる",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Because the hiragana ends with an う sound, you know this word is a verb. The kanji itself means <kanji>consult</kanji> and the verb vocab version is <vocabulary>to consult with</vocabulary> or <vocabulary>to confer with</vocabulary>.\n\n諮る is a very formal word that refers to consulting someone for advice or approval — usually a group, council, or authority. You'll see it in political or business contexts, like 計画を審議会に諮る (to submit a plan to the committee for consideration). ",
+    "reading_mnemonic": "You need <vocabulary>to consult with</vocabulary> a <reading>hacker</reading> (はか) to solve your hacking problem. Imagine what kind of hacking problem you need to discuss, then imagine consulting with a hacker — whatever a hacker looks like in your mind.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "transitive verb",
+      "godan verb"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "We need to discuss this problem at the board of directors meeting.",
+        "ja": "この問題は取締役会に諮る必要があります。"
+      }
+    ],
+    "component_subject_ids": [
+      2097
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "諮る"
+  },
+  {
+    "id": 7386,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "感銘",
+    "meanings": [
+      {
+        "meaning": "Deep Impression",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "かんめい",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <kanji>feeling</kanji> of <kanji>inscription</kanji> is the feeling one gets when something so strong happens that it's like the feeling gets inscribed into your soul. This is something that left a very <vocabulary>deep impression</vocabulary>.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "verbal noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "We were deeply impressed by his piano performance.",
+        "ja": "私達は彼のピアノの演奏に深く感銘を受けました。"
+      }
+    ],
+    "component_subject_ids": [
+      862,
+      2098
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "感銘"
+  },
+  {
+    "id": 7387,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "銘柄",
+    "meanings": [
+      {
+        "meaning": "Brand",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Make",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "めいがら",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The <kanji>inscription</kanji>'s <kanji>pattern</kanji> shows what <vocabulary>brand</vocabulary> or <vocabulary>make</vocabulary> this item is. If the pattern of the inscription is an apple, you'll know the brand is Apple. If it's a Window, you know it's Microsoft. Etc.",
+    "reading_mnemonic": "This word uses the on'yomi reading for the first kanji and the kun'yomi reading for the second. Luckily, you've learned them both already so you should be able to slap them together and know the reading of this word!",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "How much longer will it take you to decide which brand to recommend to your customer?",
+        "ja": "後どれくらいでお客さんに推奨する銘柄が決まりそうですか。"
+      }
+    ],
+    "component_subject_ids": [
+      2098,
+      1823
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "銘柄"
+  },
+  {
+    "id": 7388,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "銘々",
+    "meanings": [
+      {
+        "meaning": "Each",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Individual",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "めいめい",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "You look at this <kanji>inscription</kanji> then you look at that <kanji>inscription</kanji> and you notice that <vocabulary>each</vocabulary> one is an <vocabulary>individual</vocabulary> inscription.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Each member of my family has this photo.",
+        "ja": "うちの家族の銘々がその写真を持っています。"
+      }
+    ],
+    "component_subject_ids": [
+      2098,
+      856
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "銘々"
+  },
+  {
+    "id": 7389,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "堰",
+    "meanings": [
+      {
+        "meaning": "Dam",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "せき",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The kanji and the word are exactly the same. That means they share meanings as well.",
+    "reading_mnemonic": "The reading is the same as the one you learned with the kanji.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "One day, my son suddenly started speaking Japanese fluently, as if a dam in him had been broken.",
+        "ja": "私の息子は、ある日突然、堰を切ったように日本語をペラペラ話し始めたんです。"
+      }
+    ],
+    "component_subject_ids": [
+      2099
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "堰"
+  },
+  {
+    "id": 7390,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "堤",
+    "meanings": [
+      {
+        "meaning": "Embankment",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Bank",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Dike",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "つつみ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The kanji and the word are exactly the same. That means they share meanings as well.",
+    "reading_mnemonic": "The reading is like the reading of 包み, which means \"bundle\" or \"package.\" Try to think of an <vocabulary>embankment</vocabulary> that's made purely from bundles and packages. These <reading>包み</reading>(つつみ) are the only thing holding the water in!",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "The village head decided to bury a human sacrifice in the embankment to prevent it from collapsing.",
+        "ja": "村長は、堤が切れるのを防ぐため、堤に人柱を埋めることを決意しました。"
+      }
+    ],
+    "component_subject_ids": [
+      2100
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "堤"
+  },
+  {
+    "id": 7391,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "堤防",
+    "meanings": [
+      {
+        "meaning": "Embankment",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Bank",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Levee",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ていぼう",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The <kanji>embankment</kanji> <kanji>prevent</kanji>s the water from going over the edge. It's an <vocabulary>embankment</vocabulary>.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "verbal noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "The water is almost running over the embankment, so you should be careful.",
+        "ja": "水が堤防を越えそうになっているから、近づかない方がいいですよ。"
+      }
+    ],
+    "component_subject_ids": [
+      2100,
+      1117
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "堤防"
+  },
+  {
+    "id": 7392,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "漂う",
+    "meanings": [
+      {
+        "meaning": "To Drift",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Waft",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ただよう",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Because the hiragana ends with an う sound, you know this word is a verb. The kanji itself means <kanji>drift</kanji> and the verb vocab version is <vocabulary>to drift</vocabulary> or <vocabulary>to waft</vocabulary>.",
+    "reading_mnemonic": "You're going <vocabulary>to drift</vocabulary> away. Drifting drifting drifting. Then, you turn into a yo-yo and yell \"<reading>ta-da yo</reading>-yo (ただよ)! Not sure why drifting turns you into a yo-yo, but imagine it and don't question it.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "intransitive verb",
+      "godan verb"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I was awakened by the smell of delicious miso soup in the air.",
+        "ja": "美味しいみそ汁の匂いが漂ってきて、目が覚めました。"
+      },
+      {
+        "en": "Don't you think some tragic feeling is drifting from Mr. Asada, today?",
+        "ja": "今日、浅田さんからなんかヤバイ悲壮感漂ってない？"
+      },
+      {
+        "en": "Farts after eating roasted sweet potatoes seem to hang in the air longer than normal farts.",
+        "ja": "焼き芋を食べた後のおならは、他のおならよりも長い間空気中を漂う気がするよ。"
+      }
+    ],
+    "component_subject_ids": [
+      2101
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "漂う"
+  },
+  {
+    "id": 7393,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "漂流",
+    "meanings": [
+      {
+        "meaning": "Drifting",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Drift",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ひょうりゅう",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "<kanji>Drifting</kanji> down the <kanji>stream</kanji>. Something that is doing this is <vocabulary>drifting</vocabulary>. It could also be the <vocabulary>drift</vocabulary> of something.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "verbal noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "When the mast broke and my yacht started drifting out to sea, I got a little pessimistic.",
+        "ja": "帆が折れて、ヨットが海に漂流し始めた時は、ちょっと悲観的でしたね。"
+      }
+    ],
+    "component_subject_ids": [
+      2101,
+      818
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "漂流"
+  },
+  {
+    "id": 7394,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "漂着",
+    "meanings": [
+      {
+        "meaning": "Drifting Ashore",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ひょうちゃく",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Something has <kanji>drift</kanji>ed to the point where it has <kanji>arrive</kanji>d. Where do drifting things arrive? They arrive on shore (as they drift on top of water). That makes this word <vocabulary>drifting ashore</vocabulary>.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "verbal noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Imagine a wounded baby whale drifting ashore onto a sandy beach.",
+        "ja": "傷ついた赤ちゃん鯨が、とある砂浜に漂着するところを想像してみてください。"
+      }
+    ],
+    "component_subject_ids": [
+      2101,
+      846
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "漂着"
+  },
+  {
+    "id": 7395,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "翻意",
+    "meanings": [
+      {
+        "meaning": "Change One's Mind",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Change Your Mind",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ほんい",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "When you <kanji>flip</kanji> your <kanji>idea</kanji> of something, you're changing how you think about it. That's why this word is <vocabulary>change one's mind</vocabulary>.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "verbal noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I swear, I will absolutely not change my mind about this marriage.",
+        "ja": "この結婚について、絶対に翻意することがないことを誓います。"
+      }
+    ],
+    "component_subject_ids": [
+      2102,
+      811
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "翻意"
+  },
+  {
+    "id": 7396,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "翻訳",
+    "meanings": [
+      {
+        "meaning": "Translation",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ほんやく",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "<kanji>Flip</kanji> the <kanji>translation</kanji> of a word from one language to another. That is the <vocabulary>translation</vocabulary> of that word (or phrase, etc.).",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "verbal noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I was just looking over your translation.",
+        "ja": "ちょうど君の翻訳を見させてもらってたところだよ。"
+      }
+    ],
+    "component_subject_ids": [
+      2102,
+      1511
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "翻訳"
+  },
+  {
+    "id": 7397,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "翻る",
+    "meanings": [
+      {
+        "meaning": "To Billow",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Flutter",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Suddenly Change",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ひるがえる",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Because the hiragana ends with an う sound, you know this word is a verb. While the kanji means <kanji>flip</kanji>, the verb vocab version is <vocabulary>to billow</vocabulary> or <vocabulary>to flutter</vocabulary>, as in some kind of material (maybe a dress or a flag) billowing or fluttering in the wind. It can also mean <vocabulary>to suddenly change</vocabulary> your mind, or your attitude, etc.",
+    "reading_mnemonic": "For something <vocabulary>to billow</vocabulary> and <vocabulary>to flutter</vocabulary>, you'll need to ask the <reading>here guy</reading> (ひるがえ) - that's guy who's here right now - to open the window and let in the breeze.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "intransitive verb",
+      "godan verb"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I know her skirt billowed in the wind, but rendering how he felt at the time is too difficult.",
+        "ja": "彼女のスカートが風で翻ったのは分かるんですが、その時の彼の心象を翻訳するのは私には難しすぎます。"
+      }
+    ],
+    "component_subject_ids": [
+      2102
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "翻る"
+  },
+  {
+    "id": 7398,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "軌跡",
+    "meanings": [
+      {
+        "meaning": "Track",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Trajectory",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Trace",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Path One Has Taken",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "きせき",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "<kanji>Rut</kanji> <kanji>traces</kanji> left in the road are <vocabulary>track</vocabulary>s that mark the <vocabulary>trajectory</vocabulary> of a vehicle’s wheels.\n\nThis can also be used figuratively to refer to leaving or following some sort of trace, or to describe someone’s or something’s trajectory, among other things.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "In this video, we will trace the trajectory of WaniKani from its birth until the present.",
+        "ja": "このビデオでは、ワニカニ誕生からこれまでの軌跡をたどります。"
+      },
+      {
+        "en": "A swarm of fireflies was flying above the rice fields, leaving beautiful trails of light.",
+        "ja": "田んぼの上を、蛍の群れが美しい光の軌跡を描いて飛んでいた。"
+      },
+      {
+        "en": "When a car turns, the trajectories of the front wheels and rear wheels are different. As a result, there are cases where even if the front wheels avoid a collision, the rear wheels may still collide, leading to an accident.",
+        "ja": "車が曲がる時、前輪と後輪では軌跡が違います。これによって、前輪にはぶつからなくても、後輪に巻き込まれて事故になるケースがあります。"
+      }
+    ],
+    "component_subject_ids": [
+      2103,
+      1661
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "軌跡",
+    "collocations": [
+      {
+        "ja": "軌跡を描く",
+        "en": "to trace a path, to draw a trajectory"
+      },
+      {
+        "ja": "軌跡をたどる",
+        "en": "to follow in someone's footsteps, to follow a path"
+      },
+      {
+        "ja": "軌跡を残す",
+        "en": "to leave a trace"
+      },
+      {
+        "ja": "心の軌跡",
+        "en": "emotional journey"
+      },
+      {
+        "ja": "人生の軌跡",
+        "en": "course of life"
+      },
+      {
+        "ja": "成長の軌跡",
+        "en": "trajectory of growth"
+      },
+      {
+        "ja": "活動の軌跡",
+        "en": "track record of activities"
+      },
+      {
+        "ja": "ボールの軌跡",
+        "en": "trajectory of the ball"
+      },
+      {
+        "ja": "軌跡がある",
+        "en": "to have a trajectory, to leave a trace"
+      },
+      {
+        "ja": "軌跡が描かれる",
+        "en": "a trail is drawn"
+      },
+      {
+        "ja": "軌跡が物語る",
+        "en": "the trajectory tells a story"
+      },
+      {
+        "ja": "歩んできた軌跡",
+        "en": "the journey one has taken"
+      },
+      {
+        "ja": "たどってきた軌跡",
+        "en": "the path one followed"
+      },
+      {
+        "ja": "生きてきた軌跡",
+        "en": "the trajectory of one's life"
+      }
+    ]
+  },
+  {
+    "id": 7399,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "軌道",
+    "meanings": [
+      {
+        "meaning": "Orbit",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Trajectory",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "きどう",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <kanji>rut</kanji> in the <kanji>road</kanji> is for some reason an <vocabulary>orbit</vocabulary> or <vocabulary>trajectory</vocabulary>. Maybe imagine a big ol' rut in the road. You drive at it at very high speeds, hit it, and fly into the sky at a <vocabulary>trajectory</vocabulary> that will send you into <vocabulary>orbit</vocabulary>. Now you're up in space, circling the earth, wishing you didn't drive so fast.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Everyone was delighted to hear the news that the rocket entered orbit.",
+        "ja": "ロケットが軌道に入ったというニュースを聞いて、誰もが喜びました。"
+      }
+    ],
+    "component_subject_ids": [
+      2103,
+      700
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "軌道"
+  },
+  {
+    "id": 7400,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "皇后",
+    "meanings": [
+      {
+        "meaning": "Japanese Empress",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "こうごう",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The <kanji>emperor</kanji> <kanji>empress</kanji> is the emperor's wife. That's the <vocabulary>Japanese Empress</vocabulary>, specifically, since 皇 usually refers to the Japanese emperor.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own. Be careful of the rendaku.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "の adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "He accidentally killed his mother, the Japanese Empress.",
+        "ja": "彼は誤って皇后であった母親を殺害してしまいました。"
+      }
+    ],
+    "component_subject_ids": [
+      1531,
+      2104
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "皇后"
+  },
+  {
+    "id": 7401,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "興奮",
+    "meanings": [
+      {
+        "meaning": "Excitement",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Stimulation",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "こうふん",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "My <kanji>interest</kanji> is <kanji>stirred up</kanji>! I'm feeling <vocabulary>excitement</vocabulary> and <vocabulary>stimulation</vocabulary> from all this stirring up, in fact!",
+    "reading_mnemonic": "The reading for 興奮 is one you didn't learn with the kanji, though it's similar. Instead of きょう it's こう, so just think of how whenever you feel excitement, it's thanks to <reading>こう</reading>いち. So just think of こういち exciting you in some way to remember this vocab's reading.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "verbal noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Every time I ignore a stop sign I get excited.",
+        "ja": "止まれの標識を無視する度に、興奮するんです。"
+      }
+    ],
+    "component_subject_ids": [
+      1491,
+      2105
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "興奮"
+  },
+  {
+    "id": 7402,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "奮起",
+    "meanings": [
+      {
+        "meaning": "Rousing",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Rousing Someone",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ふんき",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "I'm getting all <kanji>stirred up</kanji>, which has caused me to <kanji>wake up</kanji> (figuratively). I'm <vocabulary>rousing</vocabulary> myself to tackle this challenge!\n\n奮起 is a formal word for <vocabulary>rousing someone</vocabulary> or oneself to action in challenging situations. It describes a moment when someone decides to gather their strength and face a task or problem head-on. ",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "verbal noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Her one word roused him to study for the test.",
+        "ja": "彼女の一言が、彼を奮起させ、受験勉強をさせた。"
+      }
+    ],
+    "component_subject_ids": [
+      2105,
+      740
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "奮起"
+  },
+  {
+    "id": 7403,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "〜亭",
+    "meanings": [
+      {
+        "meaning": "Restaurant",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Traditional Japanese Restaurant",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Inn",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Pavilion",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Tea House",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "てい",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "If you see the kanji <kanji>restaurant</kanji> attached to a place name, there's a good chance that it's a <vocabulary>restaurant</vocabulary>, especially a <vocabulary>traditional Japanese restaurant</vocabulary>. It also crops up on the end of other places where you can rest, like <vocabulary>inn</vocabulary>s, those traditional <vocabulary>pavilion</vocabulary>s you see in Japanese parks and temple grounds, and <vocabulary>tea house</vocabulary>s.",
+    "reading_mnemonic": "The reading is the same as the one you learned with the kanji.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "suffix"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Many people think that Koichi would name his first restaurant Tofugutei.",
+        "ja": "多くの人が、コウイチは最初のレストランを「トーフグ亭」と名付けるのではないかと踏んでいる。"
+      }
+    ],
+    "component_subject_ids": [
+      2106
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "〜亭"
+  },
+  {
+    "id": 7404,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "仰ぐ",
+    "meanings": [
+      {
+        "meaning": "To Look Up At",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Look Up To",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "あおぐ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Because the hiragana ends with an う sound, you know this word is a verb. The kanji itself means <kanji>look up to</kanji> and the verb vocab version is <vocabulary>to look up at</vocabulary> or <vocabulary>to look up to</vocabulary>.",
+    "reading_mnemonic": "Personally, I look up to the color <reading>青</reading> (あお). Literally and figuratively. I love the color blue, so I look up to it and respect it. Also, I look up at the sky and it's blue.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "transitive verb",
+      "godan verb"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I was told by various people that if I looked to him for guidance it could be trusted, but that was clearly a mistake.",
+        "ja": "色んな人から、彼の指導を仰げば間違いないと言われましたが、それは明らかに間違いでした。"
+      }
+    ],
+    "component_subject_ids": [
+      2107
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "仰ぐ"
+  },
+  {
+    "id": 7405,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "仰々しい",
+    "meanings": [
+      {
+        "meaning": "Pompous",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Exaggerated",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Excessively Grand",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ぎょうぎょうしい",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Someone tries to make you <kanji>look up to</kanji> them... twice. That's too many times to look up to someone. When this happens, this person must be <vocabulary>pompous</vocabulary>.\n\n仰々しい is a relatively formal word often used to describe something that feels <vocabulary>exaggerated</vocabulary> or <vocabulary>excessively grand</vocabulary>. It can refer to a speech, ceremony, or behavior that comes across as overly formal, showy, or dramatic.",
+    "reading_mnemonic": "The reading is the same as the one you learned with the kanji, x2 with a しい added on for good measure.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "い adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I hate people who use pompous wording.",
+        "ja": "仰々しい言葉遣いをする人は嫌いです。"
+      }
+    ],
+    "component_subject_ids": [
+      2107,
+      856
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "仰々しい"
+  },
+  {
+    "id": 7406,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "仰天",
+    "meanings": [
+      {
+        "meaning": "Taken Aback",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Amazed",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Horrified",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Flabbergasted",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ぎょうてん",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "I <kanji>look up to</kanji> <kanji>heaven</kanji>, and I am <vocabulary>taken aback</vocabulary> and <vocabulary>amazed</vocabulary> by it. It's just so amazing.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "verbal noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I was astonished at how quickly Mami could eat bacon.",
+        "ja": "私は真美がどれだけ速くベーコンを食べれるのかってことにびっくり仰天しました。"
+      }
+    ],
+    "component_subject_ids": [
+      2107,
+      473
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "仰天"
+  },
+  {
+    "id": 7407,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "信仰",
+    "meanings": [
+      {
+        "meaning": "Religious Faith",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "しんこう",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "I <kanji>believe</kanji> and <kanji>look up to</kanji> a higher power, for I have <vocabulary>religious faith</vocabulary>.",
+    "reading_mnemonic": "The reading for the 仰 portion is an exceptional one. Instead of ぎょう it's こう. Just remember, when it comes to religious faith, all you need to believe in is <reading>こう</reading>いち.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "verbal noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I believe in Christianity and I have unwavering faith in God.",
+        "ja": "私はキリスト教を信仰していて、神への揺るぎない思いを持っています。"
+      }
+    ],
+    "component_subject_ids": [
+      940,
+      2107
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "信仰"
+  },
+  {
+    "id": 7408,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "伯",
+    "meanings": [
+      {
+        "meaning": "Chief",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Count",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Earl",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "はく",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The <kanji>chief</kanji> of this district is that guy, the <vocabulary>count</vocabulary>. He's also the <vocabulary>earl</vocabulary> of another district, and the <vocabulary>chief</vocabulary> of yet another.",
+    "reading_mnemonic": "The reading is the はく reading you learned with the kanji.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "How about giving Fugu the title of an earl, and calling him Count Fugu?",
+        "ja": "フグの爵位を伯爵にして、フグ伯って呼ぶことにするのはどうかな。"
+      }
+    ],
+    "component_subject_ids": [
+      2108
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "伯"
+  },
+  {
+    "id": 7409,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "伯母",
+    "meanings": [
+      {
+        "meaning": "Aunt",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "おば",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Who is the <kanji>chief</kanji> <kanji>mother</kanji>? That's your <vocabulary>aunt</vocabulary>. And this aunt is the older sister of your mom or dad because she is the chief mother. An aunt who is a younger sister of your parent is 叔母, which is another word for \"aunt\" you already know!",
+    "reading_mnemonic": "The reading for this word is an exception. But you already learned the 叔母 which means aunt too. Well they have the same reading! So if you know one aunt, you know them all.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I wonder why my aunt didn’t come to our wedding ceremony.",
+        "ja": "伯母はどうして私達の結婚式に来ようとしなかったんだろう。"
+      }
+    ],
+    "component_subject_ids": [
+      2108,
+      524
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "伯母"
+  },
+  {
+    "id": 7410,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "偶に",
+    "meanings": [
+      {
+        "meaning": "Occasionally",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Once In A While",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "たまに",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Something you do <kanji>accidentally</kanji> is hopefully something you do <vocabulary>occasionally</vocabulary> or <vocabulary>once in a while</vocabulary>.\n\nAlso note that this word is usually written in hiragana. You'll only <em>occasionally</em> see it in kanji.",
+    "reading_mnemonic": "Since this word consists of a kanji with hiragana attached, you can bet that it will use the kun'yomi reading. You haven't learned this reading yet, so here's a mnemonic to help you:\n\n<vocabulary>Occasionally</vocabulary> <reading>Tama</reading>ra (たま), the local ball girl, will take a break from her duties. But it's really only once in a while, because Tamara is such a hard worker.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "adverb"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I strain my back every once in a while.",
+        "ja": "偶にぎっくり腰になるんですよね。"
+      }
+    ],
+    "component_subject_ids": [
+      2109
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "偶に"
+  },
+  {
+    "id": 7411,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "偶然",
+    "meanings": [
+      {
+        "meaning": "By Chance",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Unexpectedly",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Coincidence",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ぐうぜん",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Something that happened <kanji>accidentally</kanji> by <kanji>nature</kanji> probably happened <vocabulary>by chance</vocabulary> or <vocabulary>unexpectedly</vocabulary>. It was just a <vocabulary>coincidence</vocabulary>!",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "adverb",
+      "noun",
+      "な adjective",
+      "の adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I couldn't help but laugh at the coincidence.",
+        "ja": "偶然の一致に思わず笑ってしまった。"
+      },
+      {
+        "en": "It was an accidental shot, but it turned out to be a good photo.",
+        "ja": "偶然なショットだけど、いい写真が撮れた。"
+      },
+      {
+        "en": "I unexpectedly ran into a friend from high school at the airport.",
+        "ja": "空港で偶然、高校時代の友人に会ったんですよ。"
+      }
+    ],
+    "component_subject_ids": [
+      2109,
+      881
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "偶然"
+  },
+  {
+    "id": 7412,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "配偶者",
+    "meanings": [
+      {
+        "meaning": "Spouse",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Partner",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "はいぐうしゃ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "<kanji>Distribute</kanji> yourself <kanji>accidentally</kanji> to <kanji>someone</kanji>. That person ended up becoming your <vocabulary>spouse</vocabulary>. You distributed yourself to one person a little too much, it seems.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I’ve been thinking about looking for a new spouse.",
+        "ja": "新しい配偶者を探そうかとずっと考えているんです。"
+      }
+    ],
+    "component_subject_ids": [
+      742,
+      2109,
+      690
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "配偶者"
+  },
+  {
+    "id": 7413,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "淀川",
+    "meanings": [
+      {
+        "meaning": "Yodogawa",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "よどがわ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The <kanji>eddy</kanji> <kanji>river</kanji> isn't so much a thing as it is a famous place. We're talking about <vocabulary>Yodogawa</vocabulary>. It might be better to look at the reading to learn the meaning. Look up this Osaka Prefecture river if you'd like more info.",
+    "reading_mnemonic": "The reading is 淀 plus 川. Be careful of the rendaku.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "proper noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "The dirty water didn’t stop her swimming in the Yodogawa.",
+        "ja": "汚い水にも怯まず、彼女は淀川で泳いだ。"
+      }
+    ],
+    "component_subject_ids": [
+      2110,
+      456
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "淀川"
+  },
+  {
+    "id": 7414,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "古墳",
+    "meanings": [
+      {
+        "meaning": "Ancient Tomb",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Kofun",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "こふん",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "An <kanji>old</kanji> <kanji>tomb</kanji> is an <vocabulary>ancient tomb</vocabulary>. They're mostly from the <vocabulary>Kofun</vocabulary> period, and indeed that's where the period gets its name.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "The number of people visiting the ancient tomb has been increasing in recent years.",
+        "ja": "近年その古墳を訪れる人が増えています。"
+      },
+      {
+        "en": "In this cafe, you can eat cakes in the shape of ancient tombs.",
+        "ja": "このカフェでは、古墳の形をしたケーキが食べれます。"
+      },
+      {
+        "en": "Furukawa-kun is ancient tomb enthusiast.",
+        "ja": "古川君は、古墳マニアなんですよ。"
+      },
+      {
+        "en": "The Kofun period refers to the period from around the end of the 3rd century to the 7th century.",
+        "ja": "古墳時代は、三世紀末頃から七世紀頃までの時代を言います。"
+      }
+    ],
+    "component_subject_ids": [
+      519,
+      2111
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "古墳"
+  },
+  {
+    "id": 7415,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "墳墓",
+    "meanings": [
+      {
+        "meaning": "Grave",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Tomb",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ふんぼ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <kanji>tomb</kanji> <kanji>grave</kanji> is a <vocabulary>grave</vocabulary>... or it could be a <vocabulary>tomb</vocabulary>. Or maybe both.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "You should definitely visit the tomb of Tutankhamen.",
+        "ja": "ツタンカーメンの墳墓は絶対に訪れた方がいいよ。"
+      }
+    ],
+    "component_subject_ids": [
+      2111,
+      1474
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "墳墓"
+  },
+  {
+    "id": 7416,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "壮大",
+    "meanings": [
+      {
+        "meaning": "Magnificent",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Grand",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Epic",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "そうだい",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "It's so <kanji>robust</kanji> and <kanji>big</kanji>! Things like this are <vocabulary>magnificent</vocabulary>, <vocabulary>grand</vocabulary>, and <vocabulary>epic</vocabulary>!",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "な adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "This is such a magnificent song. I’m so impressed.",
+        "ja": "なんて壮大な曲なんだ。凄く感動しています。"
+      }
+    ],
+    "component_subject_ids": [
+      2112,
+      453
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "壮大"
+  },
+  {
+    "id": 7417,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "壮年",
+    "meanings": [
+      {
+        "meaning": "Prime Of Life",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "そうねん",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Your <kanji>robust</kanji> <kanji>year</kanji>s are the best years of your life! This is the <vocabulary>prime of life</vocabulary>.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "His older brother had a heart attack and passed away in the prime of life.",
+        "ja": "彼のお兄さんは壮年期に心臓発作を起こして亡くなりました。"
+      }
+    ],
+    "component_subject_ids": [
+      2112,
+      546
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "壮年"
+  },
+  {
+    "id": 7418,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "壮行",
+    "meanings": [
+      {
+        "meaning": "Send-Off",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Farewell",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "そうこう",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "You want to make someone feel <kanji>robust</kanji> when they <kanji>go</kanji> away somewhere, so you give them a <vocabulary>send-off</vocabulary>. It's just a nice way to say <vocabulary>farewell</vocabulary>!\n\n壮行 is usually for celebratory send-offs and appears in words like 壮行会 (farewell party) or 壮行式 (pep rally).",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "の adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "We are planning a farewell party for him on Friday. Are you available?",
+        "ja": "彼のために金曜日壮行会を予定してるんですが、ご都合は如何ですか？"
+      }
+    ],
+    "component_subject_ids": [
+      2112,
+      580
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "壮行"
+  },
+  {
+    "id": 7419,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "〜把",
+    "meanings": [
+      {
+        "meaning": "Counter For Bundles",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Counter for Bunches",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "わ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The kanji refers to a <kanji>bundle</kanji>, but this refers to a <vocabulary>counter for bundles</vocabulary>. Put this on a number, and you have \"1 bundle\" or \"2 bundles\" or even three, oh my!",
+    "reading_mnemonic": "Saying \"1 bundle\" and \"2 bundle\" takes too long, so you decide to call these bundles what they look like: わ for <reading>wa</reading>lrus (わ)!",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "counter"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Wow! A bunch of spinach is only ninety-eight yen!",
+        "ja": "わっ！ほうれん草一把で九十八円だって。"
+      }
+    ],
+    "component_subject_ids": [
+      2113
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "〜把"
+  },
+  {
+    "id": 7420,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "把握",
+    "meanings": [
+      {
+        "meaning": "Grasp",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Understand",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "はあく",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Using the <kanji>grasp</kanji> meaning of 把 and combining it with <kanji>grip</kanji>, you can tell you're grasping at something and then gripping it. I usually grasp then grip at things flying at me, which makes this word mean <vocabulary>grasp</vocabulary> or <vocabulary>understand</vocabulary>.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "verbal noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Honestly, I haven’t even been able to grasp the overall situation yet.",
+        "ja": "正直、まだ事態の把握すら出来ていない状況です。"
+      }
+    ],
+    "component_subject_ids": [
+      2113,
+      1816
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "把握"
+  },
+  {
+    "id": 7421,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "運搬",
+    "meanings": [
+      {
+        "meaning": "Transport",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Carriage",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "うんぱん",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "To <kanji>carry</kanji> you and <kanji>transport</kanji> you. That's a form of <vocabulary>transport</vocabulary>. Could also be a <vocabulary>carriage</vocabulary>, which is also a form of transport.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own. Watch out for the rendaku.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "verbal noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "There is a mini elevator used to transport food and other small things in this restaurant.",
+        "ja": "このレストランには、食事やその他の細々したものを運搬するためのミニエレベータがあります。"
+      }
+    ],
+    "component_subject_ids": [
+      752,
+      2114
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "運搬"
+  },
+  {
+    "id": 7422,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "搬送",
+    "meanings": [
+      {
+        "meaning": "Transportation",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "はんそう",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Things that <kanji>transport</kanji> and <kanji>send</kanji> you places are forms of <vocabulary>transportation</vocabulary>.\n\n搬送 is most often used in medical contexts to refer to the transportation of patients.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "transitive verb",
+      "verbal noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I dislocated my left shoulder when I was doing conveyance work.",
+        "ja": "搬送作業時に左肩を脱臼してしまいました。"
+      }
+    ],
+    "component_subject_ids": [
+      2114,
+      734
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "搬送"
+  },
+  {
+    "id": 7423,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "搬出",
+    "meanings": [
+      {
+        "meaning": "Carry Out",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "はんしゅつ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "<kanji>Transport</kanji> and <kanji>exit</kanji> these goods from here (by transporting them). Take it away. It's time to <vocabulary>carry out</vocabulary>.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "verbal noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "By 7pm on Sunday, we need to take out all of our work pieces.",
+        "ja": "日曜の夜七時までに全ての作品を搬出する必要があります。"
+      }
+    ],
+    "component_subject_ids": [
+      2114,
+      483
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "搬出"
+  },
+  {
+    "id": 7426,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "洞",
+    "meanings": [
+      {
+        "meaning": "Cave",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Den",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ほら",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "The kanji and the word are exactly the same. That means they share meanings as well.",
+    "reading_mnemonic": "<reading>Hoe Ra</reading> (ほら), the version of Ra who carries a hoe around, is using said hoe to dig out a <vocabulary>cave</vocabulary> for himself, to provide shade from the sun (despite being the god of sun). He digs digs digs and then sits in his nice cave, hoe in hand.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "The eerie cave stood silently on the village's northern outskirts.",
+        "ja": "その薄気味悪い洞は、村の北外れにひっそりとたたずんでいました。"
+      }
+    ],
+    "component_subject_ids": [
+      2116
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "洞"
+  },
+  {
+    "id": 7427,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "空洞",
+    "meanings": [
+      {
+        "meaning": "Hollow",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Cavity",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Cave",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "くうどう",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <kanji>sky</kanji> <kanji>cave</kanji> is a cave with sky (open space) in it. This is a <vocabulary>hollow</vocabulary>, but can also refer to a <vocabulary>cavity</vocabulary>.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "A polar bear was snoozing in the hollow of a tree and a lumberjack soon came along.",
+        "ja": "白熊が木の空洞の中でうたた寝をしていると、近くに木こりがやって来ました。"
+      }
+    ],
+    "component_subject_ids": [
+      601,
+      2116
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "空洞"
+  },
+  {
+    "id": 7428,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "洞穴",
+    "meanings": [
+      {
+        "meaning": "Cave",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Den",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "どうけつ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "reading": "ほらあな",
+        "type": null,
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <kanji>cave</kanji> <kanji>hole</kanji> is a <vocabulary>cave</vocabulary> or <vocabulary>den</vocabulary>.",
+    "reading_mnemonic": "The reading of 洞 is one you've learned. The reading of 穴 isn't one you've learned, though. So, think about how you go inside this <vocabulary>cave</vocabulary>, only to find yourself covered by some red goopy liquid. You think it's blood, but luckily it just turns out to be <reading>ketsu</reading>p (けつ). If you want to be less formal, you can also use the kun'yomi and say ほらあな, but then you'd never learn that reading for 穴, and where's the fun in that?",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I stumbled in the cave and sprained my ankle.",
+        "ja": "その洞穴でつまずいて、足首を捻挫しました。"
+      }
+    ],
+    "component_subject_ids": [
+      2116,
+      1118
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "洞穴"
+  },
+  {
+    "id": 7429,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "生涯",
+    "meanings": [
+      {
+        "meaning": "One's Lifetime",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "One's Career",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "しょうがい",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <kanji>life</kanji> <kanji>horizon</kanji> is your life, which you're looking out over, all the way to the very end. This is <vocabulary>one's lifetime</vocabulary>, though it could also refer to <vocabulary>one's career</vocabulary>. Basically, at the end of it something dies.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I don’t want to stay single my whole life.",
+        "ja": "生涯ずっと独身なんて嫌だよう。"
+      }
+    ],
+    "component_subject_ids": [
+      850,
+      2117
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "生涯"
+  },
+  {
+    "id": 7430,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "検疫",
+    "meanings": [
+      {
+        "meaning": "Quarantine",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "けんえき",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "We have to <kanji>examine</kanji> you during this <kanji>epidemic</kanji>... soooo, if you could come over here and just stay here for a long time, that'd be great. Yeah, it's kind of a <vocabulary>quarantine</vocabulary>, sorry about that.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "verbal noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Australia’s quarantine laws are very strict, so you shouldn’t take any food there.",
+        "ja": "オーストラリアの検疫法はすっごく厳しいから、食べ物は何も持って行かない方が身のためだよ。"
+      }
+    ],
+    "component_subject_ids": [
+      1143,
+      2118
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "検疫"
+  },
+  {
+    "id": 7431,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "免疫",
+    "meanings": [
+      {
+        "meaning": "Immunity",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Immunization",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "めんえき",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "To <kanji>excuse</kanji> yourself from the <kanji>epidemic</kanji>, you'll have to have <vocabulary>immunity</vocabulary> or <vocabulary>immunization</vocabulary> from the disease.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I went to the doctor because I always have a slight fever and terrible headache, and I was told that my immune system is weakening.",
+        "ja": "いつも微熱とひどい頭痛があるのでお医者さんに行ったら、免疫機能が弱ってきていると言われました。"
+      }
+    ],
+    "component_subject_ids": [
+      1722,
+      2118
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "免疫"
+  },
+  {
+    "id": 7432,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "疫病",
+    "meanings": [
+      {
+        "meaning": "Infectious Disease",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Plague",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Epidemic",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "えきびょう",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "An <kanji>epidemic</kanji> of <kanji>sick</kanji>ness is going to come from an <vocabulary>infectious disease</vocabulary>. Perhaps a <vocabulary>plague</vocabulary> or <vocabulary>epidemic</vocabulary> of some kind?",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "の adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Everyone in that village died from the plague.",
+        "ja": "その村の人々は、全員疫病で亡くなりました。"
+      }
+    ],
+    "component_subject_ids": [
+      2118,
+      773
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "疫病"
+  },
+  {
+    "id": 7436,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "脅す",
+    "meanings": [
+      {
+        "meaning": "To Threaten",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "おどす",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Because the hiragana ends with an う sound, you know this word is a verb. The kanji itself means <kanji>threaten</kanji> and the verb vocab version is <vocabulary>to threaten</vocabulary>.",
+    "reading_mnemonic": "I'm going <vocabulary>to threaten</vocabulary> you with your life if you have a bad <reading>odo</reading>r (おど). Imagine someone with a bad odor, then threaten them.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "transitive verb",
+      "godan verb"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "That teacher was fired because he threatened some male students with a knife.",
+        "ja": "その教師は何名かの男子生徒を刃物で脅したとして解雇されました。"
+      }
+    ],
+    "component_subject_ids": [
+      2035
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "脅す"
+  },
+  {
+    "id": 7437,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "飢え",
+    "meanings": [
+      {
+        "meaning": "Hunger",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Starvation",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "うえ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "You've seen that 飢える is \"to starve.\" The noun version is <vocabulary>hunger</vocabulary> or <vocabulary>starvation</vocabulary>.",
+    "reading_mnemonic": "The reading comes from 飢える.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "My heart aches whenever I see the pictures of those starving children.",
+        "ja": "飢えに苦しむ子どもたちの写真を見る度に胸が痛みます。"
+      }
+    ],
+    "component_subject_ids": [
+      2021
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "飢え"
+  },
+  {
+    "id": 7438,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "尽くす",
+    "meanings": [
+      {
+        "meaning": "To Exhaust Something",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Run Out",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Do To Exhaustion",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Devote Oneself",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "つくす",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "尽きる is \"to be exhausted\". 尽くす is when you're doing the exhausting of something, which makes it <vocabulary>to exhaust something</vocabulary> or <vocabulary>to run out</vocabulary>. It can also mean <vocabulary>to devote oneself</vocabulary> to a certain cause.",
+    "reading_mnemonic": "The reading comes from 尽きる.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "intransitive verb",
+      "transitive verb",
+      "godan verb"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "\"Can you do this by tomorrow?\" \"I see, I’ll give it my best.\"",
+        "ja": "「これ、明日までにできるかな？」「わかりました。最善を尽くします。」"
+      },
+      {
+        "en": "We ate up all the emergency food stocks.",
+        "ja": "食料の備蓄を食べ尽くしてしまった。"
+      },
+      {
+        "en": "Viet knows everything about the yakuza world.",
+        "ja": "ビエトはヤクザ界のことを知り尽くしている。"
+      }
+    ],
+    "component_subject_ids": [
+      2027
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "尽くす"
+  },
+  {
+    "id": 7439,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "彩り",
+    "meanings": [
+      {
+        "meaning": "Coloring",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Color Scheme",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Makeup",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "いろどり",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "This is the noun version of the kanji and has the same meaning as well: <vocabulary>coloring</vocabulary>.",
+    "reading_mnemonic": "The reading has いろ (like 色) in it, then a ど, so think about an <reading>色 do</reading>g, running around coloring things, because that's what an 色 dog does.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "verbal noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I didn’t like my dad’s bento because he never really took coloring into account and all of it was brown.",
+        "ja": "父の弁当は、彩りについて全く考慮がされておらず、全部茶色だったので嫌でしたね。"
+      }
+    ],
+    "component_subject_ids": [
+      2028
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "彩り"
+  },
+  {
+    "id": 7440,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "悔やむ",
+    "meanings": [
+      {
+        "meaning": "To Regret",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Mourn",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Lament",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "くやむ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Because the hiragana ends with an う sound, you know this word is a verb. The kanji itself means <kanji>regret</kanji> and the verb vocab version is <vocabulary>to regret</vocabulary> or <vocabulary>to mourn</vocabulary>.",
+    "reading_mnemonic": "The reading comes from 悔しい.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "transitive verb",
+      "godan verb"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Whenever I wake up with a pounding headache, I lament drinking too much the night before.",
+        "ja": "ガンガン響く頭と共に目を覚ます度に、前日の夜飲み過ぎたことを悔やみます。"
+      }
+    ],
+    "component_subject_ids": [
+      2040
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "悔やむ"
+  },
+  {
+    "id": 7441,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "殴り合い",
+    "meanings": [
+      {
+        "meaning": "Fistfight",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Fist Fight",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "なぐりあい",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Remember 殴る, which means \"to punch\"? Well, add on 合う and you've got <vocabulary>punches</vocabulary> that have <vocabulary>come together</vocabulary> with other punches. By \"come together\" I mean your fist is coming in contact with someone's face, and their fist is coming in contact with your kidneys. In other words, this is a <vocabulary>fistfight</vocabulary>.",
+    "reading_mnemonic": "The readings come from 殴る and 合う, punched together.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "My man is in the middle of the fist fight in the club.",
+        "ja": "俺の連れは今クラブで殴り合いの喧嘩の真っ最中さ。"
+      }
+    ],
+    "component_subject_ids": [
+      2046,
+      852
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "殴り合い"
+  },
+  {
+    "id": 7442,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "殴り込み",
+    "meanings": [
+      {
+        "meaning": "Raid",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "なぐりこみ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "<kanji>Punch</kanji> your way <kanji>into</kanji> a place, and you're launching a <vocabulary>raid</vocabulary>. \n\n殴り込み usually means a raid by gang members or delinquents, where they barge into someone's home or enemy territory to start a fight.",
+    "reading_mnemonic": "The reading comes from the word 殴る and the kanji 込.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "We had an early lunch before the raid.",
+        "ja": "殴り込みの前に早めの昼食を取りました。"
+      }
+    ],
+    "component_subject_ids": [
+      2046,
+      1504
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "殴り込み"
+  },
+  {
+    "id": 7444,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "遂げる",
+    "meanings": [
+      {
+        "meaning": "To Accomplish",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Achieve",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Carry Out",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "とげる",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Because the hiragana ends with an う sound, you know this word is a verb. The kanji itself means <kanji>accomplish</kanji> and the verb vocab version is <vocabulary>to accomplish</vocabulary>.",
+    "reading_mnemonic": "Everything you've accomplished can be stored in your single little pinky <reading>toe</reading> (と)... you haven't accomplished that much, apparently.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "transitive verb",
+      "ichidan verb"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Don’t give up! Accomplish it! You can do it!",
+        "ja": "諦めないで！やり遂げるんだ！お前なら出来るよ！"
+      }
+    ],
+    "component_subject_ids": [
+      2042
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "遂げる"
+  },
+  {
+    "id": 7445,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "麻布",
+    "meanings": [
+      {
+        "meaning": "Hemp Cloth",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Linen",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "あさぬの",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <kanji>hemp</kanji> <kanji>cloth</kanji> is a <vocabulary>hemp cloth</vocabulary>.",
+    "reading_mnemonic": "The reading is the individual vocab readings of 麻 and 布 combined together.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I like clothes made of hemp cloth, but they’re rather expensive.",
+        "ja": "麻布の服が好きなんだけど、結構お値段が高いんだよね。"
+      }
+    ],
+    "component_subject_ids": [
+      2036,
+      1062
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "麻布"
+  },
+  {
+    "id": 7450,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "鬱気",
+    "meanings": [
+      {
+        "meaning": "Gloomy Mood",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Feeling Downcast",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Gloom",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "うっき",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "A <kanji>gloomy</kanji> <kanji>energy</kanji> has filled the room. This puts you in a <vocabulary>gloomy mood</vocabulary>. You are now <vocabulary>feeling downcast</vocabulary>.\n\nThis word is formal, so you'll mostly just see it in literature.",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own. Careful of the shortening of 鬱 or you'll feel gloomy.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "My uncle's been home feeling melancholy.",
+        "ja": "伯父は、鬱気で家でふさぎ込んでいる。"
+      },
+      {
+        "en": "This song can really blow the gloom away.",
+        "ja": "鬱気を吹き飛ばしてくれるような歌ですね。"
+      },
+      {
+        "en": "My depression's bothering me today and I can't get myself to study Japanese.",
+        "ja": "今日は鬱気が邪魔をして、日本語を勉強する気になれません。"
+      }
+    ],
+    "component_subject_ids": [
+      2090,
+      548
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "鬱気"
+  },
+  {
+    "id": 7613,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "伯父",
+    "meanings": [
+      {
+        "meaning": "Uncle",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "おじ",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Who is the <kanji>chief</kanji> <kanji>father</kanji>? That's your <vocabulary>uncle</vocabulary>. And this uncle is the older brother of your mom or dad because he is the chief father. An uncle who is a younger brother of your parent is 叔父, which is another word for \"uncle\" you already know!",
+    "reading_mnemonic": "The reading for this word is an exception. But you already learned the 叔父 which means uncle too. Well they have the same reading! So if you know one uncle, you know them all.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "My uncle is a banker. ",
+        "ja": "伯父は銀行員です。"
+      }
+    ],
+    "component_subject_ids": [
+      2108,
+      512
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "伯父"
+  },
+  {
+    "id": 7667,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "灯る",
+    "meanings": [
+      {
+        "meaning": "To Burn",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Be Lighted",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Be Lit",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Be Burning",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ともる",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "This word consists of kanji with hiragana attached. Because the hiragana ends with an う sound, you know this word is a verb. The kanji itself means <kanji>lamp</kanji>, so the verb version is <vocabulary>to burn</vocabulary> or <vocabulary>to be lit</vocabulary>. Just like what you'd do with a lamp.",
+    "reading_mnemonic": "Since this word consists of a kanji with hiragana attached, you can bet that it will use the kun'yomi reading. You haven't learned this reading yet, so here's a mnemonic to help you:\n\nWho wanted the candle <vocabulary>to be lit</vocabulary>? <reading>Tom</reading> (とも) Cruise. He's afraid of the dark so he always wants all the lights and candles in the house to be burning at all times.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "intransitive verb",
+      "godan verb"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "I can see light burning in that room.",
+        "ja": "あの部屋に明かりが灯るのを見たんだ。"
+      }
+    ],
+    "component_subject_ids": [
+      2037
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "灯る"
+  },
+  {
+    "id": 7727,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "無邪気",
+    "meanings": [
+      {
+        "meaning": "Innocence",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Simple Mindedness",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Innocent",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Simple Minded",
+        "primary": false,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "Naive",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "むじゃき",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "If there is <kanji>nothing</kanji> <kanji>wicked</kanji> about your <kanji>spirit</kanji> at all, you are a going to be an <vocabulary>innocent</vocabulary> and <vocabulary>simple minded</vocabulary> person. ",
+    "reading_mnemonic": "This is a jukugo word that uses the on'yomi readings of the kanji. You should be able to read this on your own.",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun",
+      "な adjective"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "The children laughed innocently.",
+        "ja": "子供達は無邪気に笑い合っていた。"
+      }
+    ],
+    "component_subject_ids": [
+      1008,
+      2086,
+      548
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "無邪気"
+  },
+  {
+    "id": 8950,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "煮える",
+    "meanings": [
+      {
+        "meaning": "To Be Boiled",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "To Be Cooked",
+        "primary": false,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "にえる",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "This word consists of kanji with hiragana attached. Because the hiragana ends with an う sound, you know this word is a verb.\n\nYou already learned 煮る, which is used for when you purposefully boil something. This verb, on the other hand, is intransitive, meaning that it refers to when something is getting boiled or cooked up, with no emphasis on who put the thing in the pot. That's why this verb means <vocabulary>to be boiled</vocabulary> or <vocabulary>to be cooked</vocabulary>. ",
+    "reading_mnemonic": "Since this word has okurigana (hiragana attached to the kanji) you know that it's probably going to be the kun'yomi reading. You learned this reading with the kanji. Good for you!",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "intransitive verb",
+      "ichidan verb"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "en": "Are the beans cooked well?",
+        "ja": "豆、ちゃんと煮えてる？"
+      },
+      {
+        "en": "Well, it's about time that the potatoes should be cooked through.",
+        "ja": "さて、そろそろジャガ芋が煮えるころだ。"
+      },
+      {
+        "en": "There was a mysterious soup gurgling and boiling in the pot.",
+        "ja": "鍋の中には怪しげなスープがグツグツと煮えていた。"
+      }
+    ],
+    "component_subject_ids": [
+      2067
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "煮える"
+  },
+  {
+    "id": 900501,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "伯父; 叔父さん",
+    "meanings": [
+      {
+        "meaning": "uncle",
+        "primary": true,
+        "accepted_answer": true
+      },
+      {
+        "meaning": "middle-aged man",
+        "primary": false,
+        "accepted_answer": false
+      }
+    ],
+    "readings": [
+      {
+        "reading": "おじさん",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "Think of your **uncle** as an \"old geezer\" or \"oji-san\". It's a slightly playful way to remember the sound for a middle-aged man or uncle.",
+    "reading_mnemonic": "The reading is おじさん (ojisan). Imagine your **uncle** is a bit of a \"jisan\" (geezer), and you call him \"Oh, gee, San!\"",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "ja": "私のおじさんはとても面白い人です。",
+        "en": "My uncle is a very interesting person."
+      },
+      {
+        "ja": "あの帽子をかぶっているおじさんは誰ですか？",
+        "en": "Who is that middle-aged man wearing the hat?"
+      }
+    ],
+    "component_subject_ids": [
+      2108,
+      2617,
+      2404
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "伯父; 叔父さん"
+  },
+  {
+    "id": 900519,
+    "type": "vocabulary",
+    "level": 50,
+    "characters": "伯母さん; 叔母さん",
+    "meanings": [
+      {
+        "meaning": "aunt",
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "readings": [
+      {
+        "reading": "おばさん",
+        "type": null,
+        "primary": true,
+        "accepted_answer": true
+      }
+    ],
+    "meaning_mnemonic": "This is your **Obasan**, your aunt. She's always there with a warm hug and maybe some cash. She's the 'Oh, bah, it's my aunt!' kind of person.",
+    "reading_mnemonic": "Imagine your **Obasan** (aunt) is so busy, she just says 'Oh, bah!' and runs off. Oh, bah, sahn!",
+    "meaning_hint": null,
+    "reading_hint": null,
+    "parts_of_speech": [
+      "noun"
+    ],
+    "patterns_of_use": null,
+    "context_sentences": [
+      {
+        "ja": "私のおばさんは料理がとても上手です。",
+        "en": "My aunt is very good at cooking."
+      },
+      {
+        "ja": "先日、おばさんの家を訪ねました。",
+        "en": "The other day, I visited my aunt's house."
+      }
+    ],
+    "component_subject_ids": [
+      2108,
+      2639,
+      2404
+    ],
+    "amalgamation_subject_ids": [],
+    "slug": "伯母さん; 叔母さん"
+  }
+]
